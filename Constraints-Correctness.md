@@ -15,7 +15,7 @@ scenario (I)
         Input (before clicking pay): the product that the buyer chose (clicked on).
         Output: the system does not charge the buyer.
 
- scenario (II) -
+        scenario (II)
 	1. The buyer enters to the system.
 	2. The buyer searches for the product that he wants.
 	3. The buyer finds the product that costs x$ and adds it to the cart.
