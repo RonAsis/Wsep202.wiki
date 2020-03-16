@@ -1,7 +1,7 @@
 # General
 In this We go to present the Architecture Design of Tradition System of all the System.
 
-![Architecture Design - Tradition System ](https://ibb.co/GTKFsZR)
+![Architecture Diagram - Trading System](https://user-images.githubusercontent.com/37269047/76768855-4baabe80-67a4-11ea-9852-411058b6c3e0.jpg)
 
 The Architecture divide into five Layers:
 ## Pretension Layer
