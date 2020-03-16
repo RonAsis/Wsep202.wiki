@@ -1,5 +1,5 @@
 For each correctness constraint we’ll show how we will ensure its existence:
-1.	At least one system administrator. Administrator must be registered (meaning he has been through registration process) – as shown in the class diagram the class TradingSystem holds at least one SystemAdministrator class (1..*).
+1.	At least one system administrator. Administrator must be registered (meaning he has been through registration process) – as shown in the class diagram the class TradingSystemManagement holds at least one SystemAdministrator class (1..*).
 In addition as shown in the class diagram we used the Decorator design pattern in order to ensure that the SystemAdministrator must be a RegisteredUser.
 
 2.	A store owner or store manager must be a registered – as shown in the class diagram we used the Decorator design pattern in order to ensure that the Owner and StoreManager must be a RegisteredUser.
@@ -32,8 +32,8 @@ In addition, the buyers shopping cart is represented as a list of shopping bags 
 
 6.	Buyer's shopping cart (guest or registered) is his exclusive property and is not alterable by any other user – as we said in the previous constraint (constraint number 5), the shopping cart is represented as a list of shopping bags in the Guest class. For that reason, no user can change another user’s shopping cart.
 
-7.	There needs to be at least one connection to the charging system – as shown in the class diagram the class TradingSystem holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the ChargeSystem. 
+7.	There needs to be at least one connection to the charging system – as shown in the class diagram the class TradingSystemManagement holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the ChargeSystem. 
 
-8.	There needs to be at least one connection to the suppling system – as shown in the class diagram the class TradingSystem holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the SupplySystem. 
+8.	There needs to be at least one connection to the suppling system – as shown in the class diagram the class TradingSystemManagement holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the SupplySystem. 
 
 
