@@ -55,3 +55,75 @@ the rule of this service its to take care with all the operations that the Tradi
 * Watch and response to user complaints.
 * View the history of the purchases of buyers and stores.
 * Watch data of system management.
+
+## Business Logic Layer
+All the complicated operations management system takes place here
+
+This Layer divide into 3 main packages patrs:
+* Trading system  kit
+* User kit
+* Store kit
+
+### **Trading system  kit **
+
+### Trading System Management
+This is the manager of the system.
+* it responsible to pass notification for all the users according by the event.
+* Most of the operation of the manager Trading Administrator Are done through this.
+* Its the center of the system.
+* All purchases are managed from here.
+
+### Inquiry System
+* All the user that want send inquiry to the Trading Administrator Are done through this.
+
+### Eternal Service Management
+* its responsible for manage all requests and responses from external systems.
+
+### **User kit **
+
+### User Management
+This is the manager of all the operation that can do with the user:
+* registration to system.
+* Switch to another user type.
+* remove user
+* edit user details.
+* reset password.
+
+### User Security 
+This is responsible for security of secret details of the user:
+* Encrypt the password
+
+### **Store kit **
+
+### Store Management
+This responsible of the management of all stores:
+* open new store.
+* close store.
+
+### Policy Management
+This responsible of the management of creation and update of store policy.
+
+## Data Access Layer
+all the daos of the system be here. the the rule of the daos is access to DB
+
+## Data Layer
+The DB of the system. There are some of entity in the system:
+### Users 
+its include all the details of the users in the system.
+
+### products 
+its include all the details of the products in the system.
+
+### System History
+its include all the details of the operations in the system.
+
+### Stores History
+its include all the details of the operations in the system.
+
+## External System:
+Supply System 
+Charge System 
+These is out system that can be replaced with other systems.
+There is a two-way dependence between these:
+1. That Trading system can send requests.
+2. That Supply and Charge system can know the objects to be passed to there for calculation.
