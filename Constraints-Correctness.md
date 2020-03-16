@@ -16,6 +16,7 @@ scenario (I)
         Output: the system does not charge the buyer.
 
  scenario (II)
+
 	1. The buyer enters to the system.
 	2. The buyer searches for the product that he wants.
 	3. The buyer finds the product that costs x$ and adds it to the cart.
