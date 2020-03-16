@@ -16,24 +16,24 @@ Input (before clicking pay): the product that the buyer chose (clicked on).
 Output: the system does not charge the buyer.
 
  scenario (II)
-	The buyer enters to the system.
-	The buyer searches for the product that he wants.
-	The buyer finds the product that costs x$ and adds it to the cart.
-	The buyer clicks on the cart and clicks on ‘pay’.
-	The buyer inserts the necessary information, including credit card details. 
-	The buyer ensures that the shown amount is x$ and clicks ‘confirm’.
+	1. The buyer enters to the system.
+	2. The buyer searches for the product that he wants.
+	3. The buyer finds the product that costs x$ and adds it to the cart.
+	4. The buyer clicks on the cart and clicks on ‘pay’.
+	5. The buyer inserts the necessary information, including credit card details. 
+	6. The buyer ensures that the shown amount is x$ and clicks ‘confirm’.
 Input (after clicking pay): the buyer inserts his credit card details. 
 Output: the system will return a confirmation message that his credit card will be charged x$.
   
-	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store holds at least one Owner class (1..*). 
+4.	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store holds at least one Owner class (1..*). 
 
-	The buyer has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bag – as shown in the class diagram the classes Store, Guest and ShoppingBag have a trinary relation of 1 to 1, for each store and guest there is only one shopping bag. 
+5.	The buyer has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bag – as shown in the class diagram the classes Store, Guest and ShoppingBag have a trinary relation of 1 to 1, for each store and guest there is only one shopping bag. 
 In addition, the buyers shopping cart is represented as a list of shopping bags in the Guest class.
 
-	Buyer's shopping cart (guest or registered) is his exclusive property and is not alterable by any other user – as we said in the previous constraint (constraint number 5), the shopping cart is represented as a list of shopping bags in the Guest class. For that reason, no user can change another user’s shopping cart.
+6.	Buyer's shopping cart (guest or registered) is his exclusive property and is not alterable by any other user – as we said in the previous constraint (constraint number 5), the shopping cart is represented as a list of shopping bags in the Guest class. For that reason, no user can change another user’s shopping cart.
 
-	There needs to be at least one connection to the charging system – as shown in the class diagram the class TradingSystem holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the ChargeSystem. 
+7.	There needs to be at least one connection to the charging system – as shown in the class diagram the class TradingSystem holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the ChargeSystem. 
 
-	There needs to be at least one connection to the suppling system – as shown in the class diagram the class TradingSystem holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the SupplySystem. 
+8.	There needs to be at least one connection to the suppling system – as shown in the class diagram the class TradingSystem holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the SupplySystem. 
 
 
