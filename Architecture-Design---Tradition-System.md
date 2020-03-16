@@ -64,7 +64,7 @@ This Layer divide into 3 main packages patrs:
 * User kit
 * Store kit
 
-### **Trading system  kit **
+### Trading system kit
 
 ### Trading System Management
 This is the manager of the system.
@@ -79,7 +79,7 @@ This is the manager of the system.
 ### Eternal Service Management
 * its responsible for manage all requests and responses from external systems.
 
-### **User kit **
+### User kit
 
 ### User Management
 This is the manager of all the operation that can do with the user:
@@ -93,7 +93,7 @@ This is the manager of all the operation that can do with the user:
 This is responsible for security of secret details of the user:
 * Encrypt the password
 
-### **Store kit **
+### Store kit
 
 ### Store Management
 This responsible of the management of all stores:
