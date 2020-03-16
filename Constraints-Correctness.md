@@ -1,8 +1,8 @@
 For each correctness constraint we’ll show how we will ensure its existence:
 1.	At least one system administrator. Administrator must be registered (meaning he has been through registration process) – as shown in the class diagram the class TradingSystemManagement holds at least one Administrator class (1..*).
-In addition as shown in the class diagram we used the Decorator design pattern in order to ensure that the Administrator must be a RegisteredUser.
+In addition as shown in the class diagram we used the Decorator design pattern in order to ensure that the Administrator must be a BuyerRegisteredUser.
 
-2.	A store owner or store manager must be a registered – as shown in the class diagram we used the Decorator design pattern in order to ensure that the Owner and StoreManager must be a RegisteredUser.
+2.	A store owner or store manager must be a registered – as shown in the class diagram we used the Decorator design pattern in order to ensure that the StoreOwner and StoreManager must be a BuyerRegisteredUser.
 
 3.	Integrity – for example we will show scenario a:
 	(I) Buyers cannot be charged for transactions that they didn’t make, nor (II) can they be charged a different amount than what they are supposed to be charged –  
@@ -25,15 +25,15 @@ scenario (I)
         Input (after clicking pay): the buyer inserts his credit card details. 
         Output: the system will return a confirmation message that his credit card will be charged x$.
   
-4.	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store holds at least one Owner class (1..*). 
+4.	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store holds at least one StoreOwner class (1..*). 
 
 5.	The buyer has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bag – as shown in the class diagram the classes Store, Guest and ShoppingBag have a trinary relation of 1 to 1, for each store and guest there is only one shopping bag. 
 In addition, the buyers shopping cart is represented as a list of shopping bags in the Guest class.
 
 6.	Buyer's shopping cart (guest or registered) is his exclusive property and is not alterable by any other user – as we said in the previous constraint (constraint number 5), the shopping cart is represented as a list of shopping bags in the Guest class. For that reason, no user can change another user’s shopping cart.
 
-7.	There needs to be at least one connection to the charging system – as shown in the class diagram the class TradingSystemManagement holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the ChargeSystem. 
+7.	There needs to be at least one connection to the charging system – as shown in the class diagram the class TradingSystemManagement holds a 1 to 1 connection to ExternalServiceManagement class. The ExternalServiceManagement holds a 1 to 1 connection to the ChargeSystem. 
 
-8.	There needs to be at least one connection to the suppling system – as shown in the class diagram the class TradingSystemManagement holds a 1 to 1 connection to ExternalServiceHandler class. The ExternalServiceHandler holds a 1 to 1 connection to the SupplySystem. 
+8.	There needs to be at least one connection to the suppling system – as shown in the class diagram the class TradingSystemManagement holds a 1 to 1 connection to ExternalServiceManagement class. The ExternalServiceManagement holds a 1 to 1 connection to the SupplySystem. 
 
 
