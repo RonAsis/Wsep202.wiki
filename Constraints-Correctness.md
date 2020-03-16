@@ -12,9 +12,8 @@ scenario (I)
 	3. The buyer finds the product that costs x$ and adds it to the cart.
 	4. The buyer clicks on the cart and clicks on ‘pay’.
 	5. The buyer clicks ‘cancel’ or ‘exit’. 
-Input (before clicking pay): the product that the buyer chose (clicked on).
-Output: the system does not charge the buyer.
-
+        Input (before clicking pay): the product that the buyer chose (clicked on).
+        Output: the system does not charge the buyer.
  scenario (II)
 	1. The buyer enters to the system.
 	2. The buyer searches for the product that he wants.
@@ -22,8 +21,8 @@ Output: the system does not charge the buyer.
 	4. The buyer clicks on the cart and clicks on ‘pay’.
 	5. The buyer inserts the necessary information, including credit card details. 
 	6. The buyer ensures that the shown amount is x$ and clicks ‘confirm’.
-Input (after clicking pay): the buyer inserts his credit card details. 
-Output: the system will return a confirmation message that his credit card will be charged x$.
+        Input (after clicking pay): the buyer inserts his credit card details. 
+        Output: the system will return a confirmation message that his credit card will be charged x$.
   
 4.	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store holds at least one Owner class (1..*). 
 
