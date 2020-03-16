@@ -30,7 +30,7 @@ the rule of this service its to take care with all the operations that the Buyer
 * View the history of the purchases
 * Watch and edit personal data.
 
-### Store Owner Manager Service
+### Store Owner Service
 the rule of this service its to take care with all the operations that the Trading Administrator can do:
 * Manages the store's product inventory.
 * Define and edit the possible types of purchase and discount in store, and purchase and discount policy.
