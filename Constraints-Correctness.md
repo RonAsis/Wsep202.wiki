@@ -1,17 +1,17 @@
 For each correctness constraint we’ll show how we will ensure its existence:
-	At least one system administrator. Administrator must be registered (meaning he has been through registration process) – as shown in the class diagram the class TradingSystem holds at least one SystemAdministrator class (1..*).
+1.	At least one system administrator. Administrator must be registered (meaning he has been through registration process) – as shown in the class diagram the class TradingSystem holds at least one SystemAdministrator class (1..*).
 In addition as shown in the class diagram we used the Decorator design pattern in order to ensure that the SystemAdministrator must be a RegisteredUser.
 
-	A store owner or store manager must be a registered – as shown in the class diagram we used the Decorator design pattern in order to ensure that the Owner and StoreManager must be a RegisteredUser.
+2.	A store owner or store manager must be a registered – as shown in the class diagram we used the Decorator design pattern in order to ensure that the Owner and StoreManager must be a RegisteredUser.
 
-	Integrity – for example we will show scenario a:
+3.	Integrity – for example we will show scenario a:
 	(I) Buyers cannot be charged for transactions that they didn’t make, nor (II) can they be charged a different amount than what they are supposed to be charged –  
 scenario (I)
-	The buyer enters to the system.
-	The buyer searches for the product that he wants.
-	The buyer finds the product that costs x$ and adds it to the cart.
-	The buyer clicks on the cart and clicks on ‘pay’.
-	The buyer clicks ‘cancel’ or ‘exit’. 
+	1. The buyer enters to the system.
+	2. The buyer searches for the product that he wants.
+	3. The buyer finds the product that costs x$ and adds it to the cart.
+	4. The buyer clicks on the cart and clicks on ‘pay’.
+	5. The buyer clicks ‘cancel’ or ‘exit’. 
 Input (before clicking pay): the product that the buyer chose (clicked on).
 Output: the system does not charge the buyer.
 
