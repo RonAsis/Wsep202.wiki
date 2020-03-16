@@ -1,1 +1,0 @@
-Welcome to trading system version 0!
