@@ -25,7 +25,7 @@ scenario (I)
         Input (after clicking pay): the buyer inserts his credit card details. 
         Output: the system will return a confirmation message that his credit card will be charged x$.
   
-4.	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store holds at least one SellerStoreOwner class (1..*). 
+4.	An active (non-closed) store must have at least one owner – as shown in the class diagram the class Store has at least one SellerStoreOwner class (1..*). 
 
 5.	The buyer has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bag – as shown in the class diagram the classes Store, Guest and ShoppingBag have a trinary relation of 1 to 1, for each store and guest there is only one shopping bag. 
 In addition, the buyers shopping cart is represented as a list of shopping bags in the Guest class.
