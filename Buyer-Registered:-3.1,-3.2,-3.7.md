@@ -39,4 +39,43 @@ Data Sets for the Test:
 
 Sequence diagram:
 
- ![](https://plantuml-server.kkeisuke.app/png/XOyx3i9030NxFOLBaE02AL3k01IK9kkDBEq7sLwYt1v74GKLZLqypJnxL4EnNd88sAtLNfua8ToL1CuNk0b6hlDrLQCoG6uprmD7giPfzG2ufYO5ZLizmGjLboRnwBB9-8r6luQ0sK3xD97gRxALRQK35Czmfk7Hkko5iA1-gTJzKifAG29D_absFY5dYivL7s7qvGz_0000.png)
+![](https://plantuml-server.kkeisuke.app/png/XP0z2W9138Nxd2Ab5bvW2zaBMFa3bd4dkmpCpa1-56zl5h5O5An2U7aVxwLN8p6V2m2vjUhpZGNWh2ous-D9AEKw7PzgF7TOsjJSDXxgDWo3vJiPhwzWjVs0NAZa5BQ4kOvDPhBSQj2AeVemi2f-CvP07Hv2f8axl3QN9Ksk-23z-4QF6boKaKMQ_CUy2IFbmWcu9W3eOyGxNW00.png)
+
+UC 3.2: Logout from the system
+
+Description: A registered user can exit the system by using the logout option in the can log on to the trading system.				
+
+Actors: Registered user. 
+
+Preconditions:
+1. The user needs to be logged-in to the Trading System to complete the logout successfully.
+
+Postconditions:
+1. The user will not be identified by the system as a subscription buyer.
+2. The homepage will be shown again and the option to login will be available again.
+
+MSS:
+1. The user ask to logout from the system.
+2. The system will check if the user is logged in.
+3. The system will remove the user from the logged in users list.
+4. The system will return to the homepage.
+5. The system will show the login option again.
+
+Alternative Scenarios:
+2.a. The system did not complete the logout and user is still logged in.
+
+5.a. The system did not display the log-in option again. 
+
+Acceptance Tests Ucs (positive and negative)
+
+Action	Data	Expected Result
+1. Data: The user is logged in to system. 
+Expected Result: Success: home page is shown again, and the login option is available again.
+2. Data: The user information wasn’t in the logged in list.
+Expected Result: Failure: the system didn’t find the user in the logged in list and couldn’t remove him from list, so the user remains logged in. 
+
+Sequence diagram:
+
+![](https://plantuml-server.kkeisuke.app/png/RSyz3i8m30NWtQTu8mnSe0Fg7O03XDIa4Vb1jaF5xKd62YRhoVOdUrPpOYqd8jUibfRlB4GtPS7fZAku9PPm-QXndf1ggCqEhNUFVS5RV3lZ_HJjqX_4h-oVY0yCPf215yJIlMJGvZshubSP9qtGjMvOQsQyN60YJifWaIheeIn4DFVI7_e2.png)
+
+
