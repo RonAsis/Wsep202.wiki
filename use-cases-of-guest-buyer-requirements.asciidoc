@@ -314,9 +314,9 @@ rank that fits the chosen rank.
 mandatory selection fields so negative tests and data sets of inputs are
 irrelevant for this UC.
 
-**UC 2.6: Guest save products in Purchase Basket**
+**UC 2.6: Guest save products in shopping bag**
 
-*Description*: A guest can add products to a basket at a certain visit
+*Description*: A guest can add products to a shopping bag at a certain visit
 in a store.
 
 *Actors:* Guest.
@@ -330,8 +330,7 @@ System is displayed.
 
 *Postconditions*:
 
-1\. The selected product added successfully into the **Purchase
-Basket\*** of the visited store.
+1\. The selected product added successfully into the **shopping bag\*** of the visited store.
 
 *MSS:*
 
@@ -340,28 +339,28 @@ Basket\*** of the visited store.
 
 2\. The system navigates to the product page.
 
-3\. The Guest add the product into the purchases basket.
+3\. The Guest add the product into the shopping bags.
 
-4\. The system saves the product inside the basket of the store that
+4\. The system saves the product inside the shopping bag of the store that
 attributed to this product and to the user **Shopping Cart\***.
 
 5\. The system shows a message says it saved the product successfully in
-the basket.
+the shopping bag.
 
 *Alternative Scenarios:*
 
 3.a. The Guest tries to add a product which is not available in the
 store’s stock.
 
-3.b. The system doesn’t save the product in the basket and displays a
+3.b. The system doesn’t save the product in the shopping bag and displays a
 message about it.
 
 **Acceptance Tests Ucs (positive and negative)**
 
   ---------------------------------------------------------------- ---------------------------------------------------------------------------------------------- ----------------------------------------------------------------------
   **Action**                                                       **Data**                                                                                       **Expected** **Result**
-  2.6. save a product in the purchase basket of a certain store.   Select an available product from the results list of UC2.5.1 → add the product into basket.    Success: a message says it successfully added to basket is appeared.
-                                                                   Select not available product from the results list of UC2.5.1 → add the product into basket.   Failure: error message about the addition is displayed by the system
+  2.6. save a product in the shopping bag of a certain store.   Select an available product from the results list of UC2.5.1 → add the product into shopping bag.    Success: a message says it successfully added to shopping bag is appeared.
+                                                                   Select not available product from the results list of UC2.5.1 → add the product into shopping bag.   Failure: error message about the addition is displayed by the system
   ---------------------------------------------------------------- ---------------------------------------------------------------------------------------------- ----------------------------------------------------------------------
 
 **\*see glossary of terms.**
@@ -383,7 +382,7 @@ System is displayed.
 *Postconditions*:
 
 1\. The removed product is no longer in the Shopping Cart and in the
-Purchases Basket of the store it belongs to.
+Purchases shopping bag of the store it belongs to.
 
 *MSS:*
 
