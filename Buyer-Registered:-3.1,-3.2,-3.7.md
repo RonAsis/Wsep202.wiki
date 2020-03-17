@@ -39,7 +39,7 @@ Data Sets for the Test:
 
 Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/XP0z2W9138Nxd2Ab5bvW2zaBMFa3bd4dkmpCpa1-56zl5h5O5An2U7aVxwLN8p6V2m2vjUhpZGNWh2ous-D9AEKw7PzgF7TOsjJSDXxgDWo3vJiPhwzWjVs0NAZa5BQ4kOvDPhBSQj2AeVemi2f-CvP07Hv2f8axl3QN9Ksk-23z-4QF6boKaKMQ_CUy2IFbmWcu9W3eOyGxNW00.png)
+![](https://plantuml-server.kkeisuke.app/png/XP3D3S8m34Rldi8BT04ELNS01Z2nMoAb2RATLcnFL0caWW3VB7tl-MSm9_Kw9m2gNdATBw80PnF5hiUJ4iSy7U_cCXymbIbcNADVSKkmECLaI9dnHcPhKMwYu74XbpqDkmwxJ_j2ANBZ-8USagFL4CJiNTXls6j9icTmh0aacQ2e5lsFZMsiC4XcOFboJAkX1ThZ7W00.png)
 
 UC 3.2: Logout from the system
 
@@ -68,7 +68,6 @@ Alternative Scenarios:
 
 Acceptance Tests Ucs (positive and negative)
 
-Action	Data	Expected Result
 1. Data: The user is logged in to system. 
 Expected Result: Success: home page is shown again, and the login option is available again.
 2. Data: The user information wasn’t in the logged in list.
@@ -76,6 +75,43 @@ Expected Result: Failure: the system didn’t find the user in the logged in lis
 
 Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/RSyz3i8m30NWtQTu8mnSe0Fg7O03XDIa4Vb1jaF5xKd62YRhoVOdUrPpOYqd8jUibfRlB4GtPS7fZAku9PPm-QXndf1ggCqEhNUFVS5RV3lZ_HJjqX_4h-oVY0yCPf215yJIlMJGvZshubSP9qtGjMvOQsQyN60YJifWaIheeIn4DFVI7_e2.png)
+![](https://plantuml-server.kkeisuke.app/png/TOzB3i8m34JtFeKlq0jqKVKEm052CYGH-Q3OeUBsH6LL4DwDzEPfl8gQfZqd8jErbfwlQ4GNGUDfuNCpBXP_UeaYpvoghrrvYnfuHnpKn2IZR3K-ZUBOe4FYwTTe0-oTu-sZ6tuFnx6GIShIhON8jsJPsPabr8r3pU27yI0a0QErEkQZE7BuisdSEe3nyni0.png)
 
 
+UC 3.7: File a complaint
+
+Description: Filing a complaint to administrators about a purchase made in the event of a constraint integrity.			
+
+Actors: Registered user, Administrator.
+
+Preconditions:
+1. The user needs to be logged-in to the Trading System to file a complaint.
+2. There needs to be an administrator in the Trading System.
+3. Purchase that been made. 
+
+Postconditions:
+1. The complaint has been filed.
+2. An administrator handled the complaint.
+
+MSS:
+1. The user chooses to file a complaint.
+2. The user writes the complaint.
+3. The user sends the complaint.
+4. The system accepted the complaint and saved it.
+5. An active administrator read the complaint and handled it.
+6. The system sends a message to the user with the administrator answer.
+
+Alternative Scenarios:
+3.a. The system didn’t get the complaint or didn’t save it. 
+
+5.a. The complaint wasn’t handled by any administrator.
+5.b. The user didn’t get any answer from the system.
+
+Acceptance Tests Ucs
+
+1. Data: A complaint was written and sent.
+Expected Result: Success: an administrator handled the complaint and returned an answer to the user.
+
+Sequence diagram:
+
+![](https://plantuml-server.kkeisuke.app/png/TP1D3i9028NtSmeku0MwC4qyGlK0sA5rulmqmDXuU-d2nDOC2n8IllSUzAB8MbDq3gkMNDETsBcR4CFf35T67_8yl4KfTO3oXAamZ2Kj4KDMM70cGqSDBrJQxxlTjCbjijsHRdYj74mGimSXQvSlT5Jz9ny6HVgnQGL1dq8s2rdjPa-DAwnwIs0_-W00.png)
