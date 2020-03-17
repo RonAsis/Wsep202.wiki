@@ -21,6 +21,7 @@ MSS:
 5. The system displays a confirmation message on screen: “Your login was successful”.
 
 Alternative Scenarios:
+
 2.a. The Guest regrets on performing registration and ask to go back to home page.
 2.b. The system displays home page.
 
@@ -35,4 +36,4 @@ Acceptance Tests Ucs (positive and negative)
 Data Sets for the Test:
 1. The difference between case 2.2 to case 3.1 is we don’t need to check credit card because the user is already signed up. 
 2. Another difference is that in case 3.1 we check if the password and the identifying information are equal to the information that was given when the user signed up. In case 2.2 we check if the information that was given is valid according to the trading system policy. 
- 
+ ![](https://plantuml-server.kkeisuke.app/png/XOyx3i9030NxFOLBaE02AL3k01IK9kkDBEq7sLwYt1v74GKLZLqypJnxL4EnNd88sAtLNfua8ToL1CuNk0b6hlDrLQCoG6uprmD7giPfzG2ufYO5ZLizmGjLboRnwBB9-8r6luQ0sK3xD97gRxALRQK35Czmfk7Hkko5iA1-gTJzKifAG29D_absFY5dYivL7s7qvGz_0000.png)
