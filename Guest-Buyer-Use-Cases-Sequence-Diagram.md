@@ -1,1 +1,1 @@
-![](/home/barper/sadnaProject/v0/guestBuyerSequences/2.2.png)
+![UC2.2](https://plantuml-server.kkeisuke.app/png/ZLFHQWCX47pVhzY-9OJ-W92Iba2V-jAq7x0rorLG3tHDoT_7IxsUXboQ5y7PcT4PSHE5WYHd0IX9xvFxuW2anHn865yJHzbnE1ZDK6_myGa_0ksDxtR7AEpUo5F7ZhqeJ963Ml-mrRtZnNAocr7033uSyfczQkyhhYq5skteiQLUOSTo3d6fpaFGWVyIGm47yHbG-3lEmljh2DoPZ8N5SvBlZ1XDOdg_PI5Zu_B-rBSY_NV866NIh5OAJNmlEjxFAiaAFjHC02mzu4iwSfWcWtKULhLT8LGbietSNA8LNpwwJzOMHbl3NFT5SAFX-XL7EliSSPFN_1zE.png)
