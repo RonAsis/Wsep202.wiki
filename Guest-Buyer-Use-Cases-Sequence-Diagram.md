@@ -1,14 +1,1 @@
-UC2.2:
 /home/barper/sadnaProject/v0/guestBuyerSequences/2.2.png
-UC2.3:
-/home/barper/sadnaProject/v0/guestBuyerSequences/2.3.png
-UC2.4:
-/home/barper/sadnaProject/v0/guestBuyerSequences/2.4.png
-UC2.5:
-/home/barper/sadnaProject/v0/guestBuyerSequences/2.5.png
-UC2.6:
-/home/barper/sadnaProject/v0/guestBuyerSequences/2.6.png
-UC2.7:
-/home/barper/sadnaProject/v0/guestBuyerSequences/2.7.png
-UC2.8:
-/home/barper/sadnaProject/v0/guestBuyerSequences/2.8.png
