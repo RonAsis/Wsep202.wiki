@@ -608,3 +608,8 @@ Data Sets for the Test:
   Correct code.                         Success.
   ------------------------------------- -------------
 
+**UC 2.8.3 Guest Purshase Policy **
+N/A - The required requirements were not received yet (version 0)- TBD
+
+**UC 2.8.4 Guest Discount Policy **
+N/A - The required requirements were not received yet (version 0)- TBD
