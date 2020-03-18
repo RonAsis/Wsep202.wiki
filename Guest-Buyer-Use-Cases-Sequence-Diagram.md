@@ -1,1 +1,1 @@
-![UC2.2](/home/barper/sadnaProject/v0/guestBuyerSequences/2.2.png)
+![](/home/barper/sadnaProject/v0/guestBuyerSequences/2.2.png)
