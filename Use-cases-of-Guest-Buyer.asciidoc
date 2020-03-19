@@ -12,7 +12,7 @@
 1\. The system is started up successfully and home page of the **Trading
 System\*** is displayed.
 
-2\. There is no **RegisteredUser\*** exist in the system with details
+2\. There is no **BuyerRegisteredUser\*** exist in the system with details
 which conflicts with the **Guest\***’s authentication details.
 
 *Postconditions*:
@@ -74,7 +74,7 @@ Data Sets for the Test:
 *Description*: A guest login to the system by inserting an identifying
 details and password.
 
-*Actors:* Guest, RegisteredUser.
+*Actors:* Guest, BuyerRegisteredUser.
 
 *Preconditions*:
 
@@ -96,7 +96,7 @@ login.
 
 3\. The Guest types his details.
 
-4\. The system congrats the RegisteredUser with a proper message after
+4\. The system congrats the BuyerRegisteredUser with a proper message after
 validation of the inserted details correctness.
 
 *Alternative Scenarios:*
