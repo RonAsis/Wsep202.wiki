@@ -1,13 +1,13 @@
 # General
 In this documentation we go to present the Architecture Design of Tradition System of all the System.
 
-![Architecture Diagram - Trading System](https://user-images.githubusercontent.com/37269047/76773004-75ff7a80-67aa-11ea-81f6-5ff8f0660de2.jpg)
+![Architecture Diagram - Trading System](https://user-images.githubusercontent.com/37269047/77092663-a9444280-6a12-11ea-9b90-59f1c8f3a065.jpg)
+White class diagram which defines the relations and hierarchy between classes that covers the requirements.
 
-The Architecture divide into five Layers:
-## Pretension Layer
-include the GUI of the system and the controller.
+The Architecture divide into Two Layers:
+
 ## Service Layer 
-the controllers talks with this layer in-order to get service from the Server
+this layer in-order its use for to get service from the Server
 
 ### Guest Service 
 the rule of this service its to take care with all the operations that the Guest can do:
