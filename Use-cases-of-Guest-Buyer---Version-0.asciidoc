@@ -9,12 +9,12 @@
 
 *Preconditions*:
 
-1\. The system is started up successfully and home page of the **Trading
+1. The system is started up successfully and home page of the **Trading
 System\*** is displayed.
 
 *Postconditions*:
 
-1\. The Guest authentication details and password are saved successfully
+1. The Guest authentication details and password are saved successfully
 in the system.
 
 2\. A proper message is displayed on screen.
@@ -23,18 +23,18 @@ in the system.
 
 *Actions:*
 
-1\. The Guest choose to register into the system.
+1. The Guest choose to register into the system.
 
-2\. The system ask the Guest for inserting authentication details.
+2. The system ask the Guest for inserting authentication details.
 
-3\. The Guest types his personal authentication details.
+3. The Guest types his personal authentication details.
 
-4\. The system checks there is no other already registered user in system
+4. The system checks there is no other already registered user in system
 with the same inserted authentication details.
 
-5\. If there is no such conflicted user in the system:
+5. If there is no such conflicted user in the system:
 
-1\. The system saved successfully the user authentication details.
+   1. The system saved successfully the user authentication details.
 
 2\. The system displays a confirmation message on screen.
 
@@ -130,8 +130,8 @@ browse at.
 2\. The system get a list of optional stores which are available to
 select.
 
-3\. The Guest select a store from the list in aim to browse over its
-products.
+3\. The Guest select the store storeList\[i\] from the list in aim to
+browse over its products.
 
 4\. The system returns a list of products the store offers for the Guest
 to watch.
@@ -145,7 +145,9 @@ to watch.
 
 **System sequence diagram:**
 
-**UC 2.5.1: Guest search products**
+**Use Case 2.5: Guest search and filter products**
+
+**Use Case 2.5.1: Guest search products**
 
 *Description*: A guest search products by name, category or a keyword.
 
@@ -161,8 +163,8 @@ System is displayed.
 1\. The proper products are displayed as the search results according to
 the selected search manner.
 
-*Parameters:* **filterValue\*** = {some name, some category, some
-keyword.}
+*Parameters:* **searchType\*** = { name, category, keyword.},
+**searchValue\***={some name, some category, some keyword}
 
 *Actions:*
 
@@ -174,7 +176,7 @@ keyword.}
 
 1\. The system shows that the name option is selected.
 
-2\. The Guest types the product name as filterValue to search.
+2\. The Guest types the product name as searchValue to search.
 
 3\. If the inserted name match some product:
 
@@ -188,7 +190,7 @@ keyword.}
 
 1\. The system shows that the category option is selected.
 
-2\. The Guest choose category as filterValue to search.
+2\. The Guest choose category as searchValue to search.
 
 3\. The system returns products which fits the inserted category.
 
@@ -196,7 +198,7 @@ keyword.}
 
 1\. The system shows that the keyword option is selected.
 
-2\. The Guest type a keyword as filterValue to search.
+2\. The Guest type a keyword as searchValue to search.
 
 3\. If the inserted keyword match some product:
 
@@ -220,7 +222,7 @@ keyword.}
 
 **System sequence diagram:**
 
-**UC 2.5.2: Guest results filtering**
+**Use Case 2.5.2: Guest results filtering**
 
 *Description*: after searching products is done by a Guest, he can
 perform filter on the results.
@@ -240,7 +242,8 @@ results.
 1\. The proper products in the results list are displayed according to
 the filtering choice selected by the Guest.
 
-*Parameters:* **filterType\***.
+*Parameters:* **filterType\*= the type of filter, filter value\* = the
+input constraint of the user**.
 
 *Actions:*
 
@@ -293,7 +296,7 @@ fits the chosen rank.
                                     Change the filter criteria to “filter by store rank” → insert an invalid rank → apply.      Failure: the system shows proper error message.
   --------------------------------- ------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------
 
-**UC 2.6: Guest save products in ShoppingBag**
+**Use Case 2.6: Guest save products in ShoppingBag**
 
 *Description*: A guest can add products to a bag at a certain visit in a
 store.
@@ -335,7 +338,7 @@ attributed to this product.
 3\. The system shows a message says it saved the product successfully in
 the bag.
 
-4\. If the product is not available in the store’s stock:
+5\. If the product is not available in the store’s stock:
 
 1\. The system displays a message says the product is not available in
 stock of the store.
@@ -352,7 +355,7 @@ stock of the store.
 
 **System sequence diagram: **
 
-**UC 2.7: Guest watch and edit his Shopping Cart**
+**Use Case 2.7: Guest watch and edit his Shopping Cart**
 
 *Description*: A guest should be able to watch and edit his Shopping
 Cart.
@@ -422,41 +425,52 @@ no. 2.
 
 1\. The purchase is done successfully by the Guest.
 
-*MSS:*
+*Parameters:* payment details
 
-1\. The Guest ask to buy a product in immediate purchase type from the
-list displayed as result of UC 2.5.1.
+*Actions:*
 
-2\. The system ask the Guest for entering payment details.
+1\. If the Guest choose to buy a product in immediate purchase type from
+the list displayed as result of UC 2.5.1:
 
-3\. The Guest types payment details and confirms the purchase.
+1\. The system ask the Guest for entering payment details.
 
-4\. The system create and saves a receipt of the purchase and display a
-message about successful purchase on screen.
+2\. The Guest types payment details and confirms the purchase.
 
-*Alternative Scenarios:*
+3\. The system create and saves a receipt of the purchase.
 
-1.1.a. The Guest ask to buy a product in public purchase type from the
-list displayed as result of UC 2.5.1.
+4\. The system display a message about successful purchase on screen.
 
-1.1.b. The system displays the current lead price for this purchase.
+2\. If the Guest choose to buy a product in public purchase type from the
+list displayed as result of UC 2.5.1:
 
-1.1.c. The Guest offers the highest price until the end of the public
-purchase and fills payment details.
+1\. The system displays the current lead price for this purchase.
 
-1.1.d. The public purchase time ends and system displays message about
-the Guest as a winner and saves proper receipt.
+2\. The Guest offers the highest price:
 
-1.2.a. The Guest ask to buy a product in lottery purchase type from the
-list displayed as result of UC 2.5.1.
+3\. If time of public purchase passed and it’s still the highest price:
 
-1.2.b. The system ask the Guest for payment details and a valid value as
+1\. The system saves a proper receipt.
+
+2\. The system display a message about the winner.
+
+4\. If time passed and it’s not the highest price anymore:
+
+1\. None .
+
+3\. If the Guest ask to buy a product in lottery purchase type from the
+list displayed as result of UC 2.5.1:
+
+1\. The system ask the Guest for payment details and a valid value as
 price which consist his chance to win.
 
-1.2.c. The Guest fills in the required information.
+2\. The Guest fills in the required information.
 
-1.2.d. The Guest receive a winning message from the system and receipt
-is saved in the system.
+3\. If the Guest ruffled as a winner by the system:
+
+1\. A proper receipt with the purchase details and Guest details are
+saved in the system.
+
+2\. The Guest receive a winning message from the system.
 
 **Acceptance Tests Ucs (positive and negative)**
 
@@ -472,15 +486,9 @@ is saved in the system.
                                                   Buy a product in public type and insert invalid payment details.                                          Failure: an error message about the invalidation appears.
   ----------------------------------------------- --------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------
 
-Data Sets for the Test:
+**System sequence diagram:**
 
-  --------------------- -------------
-  **Payment details**   **Outcome**
-  invalid               Fail.
-  valid                 Success.
-  --------------------- -------------
-
-**UC 2.8.2 Buying under Discount Type **
+**Use Case 2.8.2 Buying under Discount Type **
 
 *Description*: A Guest buys products under different types of discount.
 
@@ -499,7 +507,7 @@ the stands in different discount type from the following:
 
 - hidden discount.
 
-3\. UC 2.5.1 is done successfully for the above products in condition no.
+3\. UC 2.8.1 is done successfully for the above products in condition no.
 2.
 
 *Postconditions*:
@@ -510,44 +518,48 @@ the stands in different discount type from the following:
 and according to the discount type that applicable to the purchased
 product.
 
-*MSS:*
+*Parameters:* discount type
 
-1\. The Guest ask to buy a product with visible discount type from the
-list displayed as result of UC 2.5.1.
+*Actions:*
+
+1\. If the Guest choose a product with visible discount type from the
+list displayed as result of UC 2.5.1:
+
+1\. The system displays the origin price, the updated value of the
+product price after the above discount type and the end time for the
+discount type.
+
+2.The Guest types payment details and confirms the purchase.
+
+3\. The system create and saves a receipt of the purchase
+
+4\. The system display a message about successful purchase on screen.
+
+2\. If The Guest choose to perform a purchase of a product under
+conditional discount type from the list displayed as result of UC 2.5.1:
+
+1\. The system displays the origin price, the updated value of the
+product price after the above discount type and the end time for the
+discount type.
+
+2\. The Guest types payment details and confirms the purchase.
+
+3\. The system create and saves a receipt of the purchase.
+
+4\. The system display a message about successful purchase on screen.
+
+3\. If The Guest choose to buy a product with hidden discount type from
+the list displayed as result of UC 2.5.1:
+
+1\. The Guest types payment details, discount code and confirms the
+purchase.
 
 2\. The system displays the origin price, the updated value of the
-product price after the above discount type and the end time for the
-discount type.
-
-3\. The Guest types payment details and confirms the purchase.
-
-4\. The system create and saves a receipt of the purchase and display a
-message about successful purchase on screen.
-
-*Alternative Scenarios:*
-
-1.1.a. The Guest ask to perform a purchase under conditional discount
-type from the list displayed as result of UC 2.5.1.
-
-1.1.b. The system displays the origin price, the updated value of the
-product price after the above discount type and the end time for the
-discount type.
-
-1.1.c. The Guest types payment details and confirms the purchase.
-
-1.1.d. The system create and saves a receipt of the purchase and display
-a message about successful purchase on screen.
-
-1.2.a. The Guest ask to buy a product with hidden discount type from the
-list displayed as result of UC 2.5.1 by typing a discount code.
-
-1.2.b. The system displays the origin price, the updated value of the
 product price after the above discount type.
 
-1.2.c. The Guest types payment details and confirms the purchase.
+3\. The system create and saves a receipt of the purchase.
 
-1.2.d. The system create and saves a receipt of the purchase and display
-a message about successful purchase on screen.
+4\. The system display a message about successful purchase on screen.
 
 **Acceptance Tests Ucs (positive and negative)**
 
@@ -569,11 +581,4 @@ a message about successful purchase on screen.
                                                                                                   Perform a purchase with hidden discount and type an incorrect discount code.   Failure: an error message about the validity of the code appears.
   ----------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------ -------------------------------------------------------------------
 
-Data Sets for the Test:
-
-  ------------------------------------- -------------
-  **Discount code (hidden discount)**   **Outcome**
-  Incorrect code.                       Fail.
-  Correct code.                         Success.
-  ------------------------------------- -------------
-
+**System sequence diagram:**
