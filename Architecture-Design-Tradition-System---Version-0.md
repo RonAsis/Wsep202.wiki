@@ -1,13 +1,15 @@
 # General
-In this documentation we go to present the Architecture Design of Tradition System of all the System.
+In this documentation we go to present the Architecture Design of Tradition System.
 
 ![Architecture Diagram - Trading System](https://user-images.githubusercontent.com/37269047/77092663-a9444280-6a12-11ea-9b90-59f1c8f3a065.jpg)
-White class diagram which defines the relations and hierarchy between classes that covers the requirements.
 
 The Architecture divide into Two Layers:
 
 ## Service Layer 
-this layer in-order its use for to get service from the Server
+This layer is use for to get service from the Server.
+
+### User Service 
+This is the only one component in the service Layer. it's will include of services of all the optional users. 
 
 ### Guest Service 
 the rule of this service its to take care with all the operations that the Guest can do:
@@ -56,30 +58,21 @@ the rule of this service its to take care with all the operations that the Tradi
 * View the history of the purchases of buyers and stores.
 * Watch data of system management.
 
-## Business Logic Layer
-All the complicated operations management system takes place here
+## Domain Layer
+In this Layer you can found all the functional of the server.
 
-This Layer divide into 3 main packages patrs:
-* Trading system  kit
-* User kit
-* Store kit
-
-### Trading system kit
+This Layer divide into 3 main packages parts:
+* Trading System Management
+* User Management
+* Store Management
+* User Security 
 
 ### Trading System Management
 This is the manager of the system.
-* it responsible to pass notification for all the users according by the event.
 * Most of the operation of the manager Trading Administrator Are done through this.
 * Its the center of the system.
 * All purchases are managed from here.
-
-### Inquiry System
-* All the user that want send inquiry to the Trading Administrator Are done through this.
-
-### Eternal Service Management
 * its responsible for manage all requests and responses from external systems.
-
-### User kit
 
 ### User Management
 This is the manager of all the operation that can do with the user:
@@ -91,39 +84,15 @@ This is the manager of all the operation that can do with the user:
 
 ### User Security 
 This is responsible for security of secret details of the user:
-* Encrypt the password
-
-### Store kit
+* Encrypt the password.
+* Card details.
 
 ### Store Management
+
 This responsible of the management of all stores:
 * open new store.
 * close store.
+* Get all the products according by the user requirement.
 
 ### Policy Management
 This responsible of the management of creation and update of store policy.
-
-## Data Access Layer
-all the daos of the system be here. the the rule of the daos is access to DB
-
-## Data Layer
-The DB of the system. There are some of entity in the system:
-### Users 
-its include all the details of the users in the system.
-
-### products 
-its include all the details of the products in the system.
-
-### System History
-its include all the details of the operations in the system.
-
-### Stores History
-its include all the details of the operations in the system.
-
-## External System:
-Supply System 
-Charge System 
-These is out system that can be replaced with other systems.
-There is a two-way dependence between these:
-1. That Trading system can send requests.
-2. That Supply and Charge system can know the objects to be passed to there for calculation.
