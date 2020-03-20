@@ -35,4 +35,14 @@ In addition, it serves as a reminder to add to the implementation.
 
 ![image](https://user-images.githubusercontent.com/37269047/77143383-d84aca80-6a8b-11ea-8817-ad83a6f7262e.png)
 
+![image](https://user-images.githubusercontent.com/37269047/77143443-f9abb680-6a8b-11ea-9edd-3133e502ee74.png)
+
+Poilcy
+
+![image](https://user-images.githubusercontent.com/37269047/77143490-1c3dcf80-6a8c-11ea-8cd6-e2e30cbc551b.png)
+
+Security
+
+![image](https://user-images.githubusercontent.com/37269047/77143520-2790fb00-6a8c-11ea-9fd8-0cdfb296b686.png)
+
 
