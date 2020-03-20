@@ -28,8 +28,8 @@
 
 ***see glossary of terms
 
-### Acceptance Tests Ucs (positive and negative)
 
+![](https://user-images.githubusercontent.com/37221013/77193719-5d170200-6ae7-11ea-82f4-ce13c3df5de3.png)
 
 
 ### System sequence diagram:
