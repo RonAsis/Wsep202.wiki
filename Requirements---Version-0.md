@@ -1,5 +1,5 @@
 
-# requirements
+# Document Requirements
 ## System
 
 1.1 Initializing the system that includes opening the trading system, calling the external systems and appointing the administrator.
@@ -58,6 +58,6 @@ Calling an External System by Transferring Package and Customer Information to T
 
 Calling an external system by transferring transaction information to this system and obtaining confirmation that the collection was successful. Required to enable change / replacement of the external system without impairing system activity
 
-# Additional requirements
+# Additional Requirements
 * There is always a registered admin.
 
