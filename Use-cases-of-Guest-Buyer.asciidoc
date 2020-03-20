@@ -54,8 +54,6 @@ with the same inserted authentication details.
 
 **System sequence diagram:**
 
-![](https://plantuml-server.kkeisuke.app/png/XPBD3e8m48JlVOfwWuClOA91O-9TuybJXOasASMqMmrlxmfL1Fovb6GxytLdGkP9EGgb4K85gcmeZt3YmZETwuko93S1ddgJNUq9fL0vwQiYH4LpokaYNizay72p-GqchqeaQQUF\_lRpPiWT-BhXV9NBAHiQINoWVRp0KFvpqfeELSToE6bMkMGPw0pBMHNfogv1IXkV2Yd\_nVr76Auppg\_zDZ9GV2XWd4WeGtBoRkCzlzIw2ZNSKrZikRhaqLylMSI-68EgUmWq3DQEruBna9-tweWs62DW2v7nmV\_V7G00.png)
-
 **Use Case 2.3: Guest login**
 
 *Description*: A guest login to the system by inserting an identifying
