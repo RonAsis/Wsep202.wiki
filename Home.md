@@ -13,9 +13,29 @@ Documents for the system according by the [requirements](https://github.com/RonA
 ### Table of Contents
 
 * [Architecture Design Tradition System](https://github.com/RonAsis/Wsep202/wiki/Architecture-Design-Tradition-System---Version-0)
- 
 
+* [Class Diagram Trading System](https://github.com/RonAsis/Wsep202/wiki/Class-Diagram-Trading-System---Version-0) 
 
+* Glossary
+
+* Functional Requirements - System
+
+* Functional Requirements - Buyer-Guest
+
+* Functional Requirements - Buyer Subscription
+
+* Functional Requirements - Seller Store Owner
+
+* Functional Requirements - Seller Store Manager
+
+* Functional Requirements - System administrator
+
+* Functional Requirements - Product supply kit
+
+* Functional Requirements - Money collection system
+
+* [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0)
+  
 ## Version 1
 
 ## Version 2
