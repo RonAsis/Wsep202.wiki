@@ -96,3 +96,8 @@ This responsible of the management of all stores:
 
 ### Policy Management
 This responsible of the management of creation and update of store policy.
+
+##Facades
+The purpose of these is to enable communication with components. 
+Its use as API to the components. 
+The Facades are:
