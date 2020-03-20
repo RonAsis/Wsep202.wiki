@@ -107,3 +107,14 @@ Its use as API to the components.
 * **StoreFacade** - Used to allow communication with the component StoreManagement.
 * **PolicyFacade** - Used to allow communication with the component Policy.
 * **SecurityFacade** - Used to allow communication with the component Security.
+
+The Dependencies:
+1. **TradingSystemManagement to UserManagement** : One-way dependency.
+2. **UserManagement to StoreManagement** : One-way dependency.
+3. **StoreManagement to Policy** : One-way dependency.
+4. **Policy to UserManagement** : One-way dependency.
+5. **TradingSystemManagement to Security** : One-way dependency.
+6. **TradingSystemManagement to Supply System** : Two-way dependency.
+7. **TradingSystemManagement to Charge System** : Two-way dependency.
+8. **TradingSystemManagement, UserManagement, StoreManagement to UserManagement** : One-way dependency.
+
