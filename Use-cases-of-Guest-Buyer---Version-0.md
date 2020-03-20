@@ -37,19 +37,19 @@
 
 ## Use Case 2.3: Guest login
 
-Description: A guest login to the system by inserting an identifying details and password.
+### Description: A guest login to the system by inserting an identifying details and password.
 
-Actors: Guest, RegisteredUser.
+### Actors: Guest, RegisteredUser.
 
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully and home page of the Trading System is displayed.
 
-Postconditions:
+### Postconditions:
 1. The user is logged in successfully in the system.
 
-Parameters: identifying details.
+### Parameters: identifying details.
 
-Actions:
+### Actions:
 1. The Guest choose to login into the system.
 2. The system ask the Guest for identifying details.
 3. The Guest types his identifying details.
@@ -60,74 +60,53 @@ Actions:
 6. If there is no such user in the system:
 	1. The system display proper error message.
 
-
-Acceptance Tests Ucs (positive and negative)
-
-Action
-Data
-Expected Result
-2.3 login to the system.
-Insert valid values for the identifying details and password fields. 
-Success:  a welcome message is shown to the user as a registered user.
-
-Insert invalid values for the identifying details and password fields.  
-Failure: invalid fields input message or user inexistence details message is shown to the user.
+![](https://user-images.githubusercontent.com/37221013/77194067-e6c6cf80-6ae7-11ea-910e-5f20c5c0b787.png)
 
 
-System sequence diagram:
+### System sequence diagram:
 
-Use Case 2.4: Guest Browsing
+## Use Case 2.4: Guest Browsing
 
-Description: A guest can watch on information of stores and their products.
+### Description: A guest can watch on information of stores and their products.
 
-Actors: Guest.
+### Actors: Guest.
 
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully and home page of the Trading System is displayed.
 
-Postconditions:
+### Postconditions:
 1. Stores list and their products list are displayed for the user.
 
-Parameters: storesList[i] – the store that the Guest select to browse at. 
+### Parameters: storesList[i] – the store that the Guest select to browse at. 
 		-1<i<amount of stores in the list.
 
-Actions:
+### Actions:
 1. The Guest ask for browsing.
 2. The system get a list of optional stores which are available to select.
 3. The Guest select the store storeList[i] from the list in aim to browse over its products.
 4. The system returns a list of products the store offers for the Guest to watch.
 
+![](https://user-images.githubusercontent.com/37221013/77194284-5ccb3680-6ae8-11ea-8fc0-88650ac3209a.png)
 
-Acceptance Tests Ucs (positive and negative)
+### System sequence diagram:
 
-Action
-Data
-Expected Result
-2.4 Guest browsing.
-Select browse → click on a store from the list.
-Success:  the products list of the selected store is displayed on screen.
+## Use Case 2.5: Guest search and filter products
 
+## Use Case 2.5.1: Guest search products
 
+### Description: A guest search products by name, category or a keyword.
 
-System sequence diagram:
+### Actors: Guest.
 
-Use Case 2.5: Guest search and filter products
-
-Use Case 2.5.1: Guest search products
-
-Description: A guest search products by name, category or a keyword.
-
-Actors: Guest.
-
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully and home page of the Trading System is displayed.
 
-Postconditions:
+### Postconditions:
 1. The proper products are displayed as the search results according to the selected search manner.
 
-Parameters: searchType* = { name,  category,  keyword.}, searchValue*={some name, some category, some keyword}
+### Parameters: searchType* = { name,  category,  keyword.}, searchValue*={some name, some category, some keyword}
 
-Actions:
+### Actions:
 1. The Guest ask for searching products.
 2. The system displays the search manners for the Guest
 3. If the Guest select ‘search by name’:
@@ -149,50 +128,27 @@ Actions:
 	4. If the inserted keyword doesn’t match any product:
 		1. The system displays proper error message.
 
+![](https://user-images.githubusercontent.com/37221013/77194442-a9af0d00-6ae8-11ea-88d9-989f28fec055.png)
 
 
-Acceptance Tests Ucs (positive and negative)
+### System sequence diagram:
 
-Action
-Data
-Expected Result
-2.5.1. search by name
-Insert a valid name for a product to search.
-Success:  a products list is displayed according to the inserted name.
+## Use Case 2.5.2: Guest results filtering
 
-Insert an invalid name for a product to search.
-Failure: the system shows the following message: “couldn’t find any product which matches the inserted name”.
-2.5.1.a. search by category
-Choose a category from the categories list for searching.
-Success:  a products list is displayed according to the inserted category.
-
-Search without choosing any category from the list.
-Failure: invalid category selection message appears.
-2.5.1.b. search by keyword
-Insert a valid keyword for a product search.
-Success:  a products list is displayed according to the inserted keyword.
-
-Insert an invalid keyword for a product search.
-Failure: the system shows the following message: “couldn’t find any product which matches the inserted keyword”.
-
-System sequence diagram:
-
-Use Case 2.5.2: Guest results filtering
-
-Description: after searching products is done by a Guest, he can perform filter on the results.
+### Description: after searching products is done by a Guest, he can perform filter on the results.
 	        The filter can be done by prices range, product rank, category, store rank.
 
-Actors: Guest.
+### Actors: Guest.
 
-Preconditions: 
+### Preconditions: 
 1. UC no. 2.5.1 has been done successfully on a product with multiple results.
 
-Postconditions:
+### Postconditions:
 1. The proper products in the results list are displayed according to the filtering choice selected by the Guest.
 
-Parameters: filterType*= the type of filter, filter value* = the input constraint of the user.
+### Parameters: filterType*= the type of filter, filter value* = the input constraint of the user.
 
-Actions:
+### Actions:
 1. If the Guest choose to filter products by prices range as filterType:
 	1. The system ask for the requested range.
 	2. The Guest fills a range.
@@ -212,54 +168,27 @@ Actions:
 
 
 
-Acceptance Tests Ucs (positive and negative)
+![](https://user-images.githubusercontent.com/37221013/77194560-dfec8c80-6ae8-11ea-8006-bf0fcf2a07d3.png)
 
-Action
-Data
-Expected Result
-2.5.2. filter by prices range
-Change the filter criteria to “filter by prices range” → insert a valid range → apply.
-Success:  only the proper products are displayed according to the filter criteria.
+### System sequence diagram
 
-Change the filter criteria to “filter by prices range” → insert an invalid range → apply.
-Failure: the system shows proper error message.
-2.5.2.a. filter by product rank
-Change the filter criteria to “filter by product rank” → insert a valid rank → apply.
-Success:  only the proper products are displayed according to the filter criteria.
+## Use Case 2.6: Guest save products in ShoppingBag
 
-Change the filter criteria to “filter by product rank” → insert an invalid rank → apply.
-Failure: the system shows proper error message.
-2.5.2.b. filter by category
-Change the filter criteria to “filter by category” → choose a category → apply.
-Success:  only the proper products are displayed according to the filter criteria.
+### Description: A guest can add products to a bag at a certain visit in a store.
 
-Change the filter criteria to “filter by category” → leave field empty → apply.
-Failure: the system shows proper error message.
-2.5.2.b. filter by store rank
-Change the filter criteria to “filter by store rank” → insert a valid rank → apply.
-Success:  only the proper products are displayed according to the filter criteria.
+### Actors: Guest.
 
-Change the filter criteria to “filter by store rank” → insert an invalid rank → apply.
-Failure: the system shows proper error message.
-
-
-Use Case 2.6: Guest save products in ShoppingBag
-
-Description: A guest can add products to a bag at a certain visit in a store.
-
-Actors: Guest.
-
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully and home page of the Trading System is displayed.
 2. UC 2.5.1 has been done successfully.
 
-Postconditions:
+### Postconditions:
 1. The selected product added successfully into the ShoppingBag* of the visited store and to shoppingCart* as well.
 
-Parameters: productsList[i]
+### Parameters: productsList[i]
 		0<i<amount of products in the list.
 
-Actions:
+### Actions:
 1. The Guest click on productsList[i] one of the products displayed as result of UC 2.5.1.
 2. The system navigates to the product page.
 3. The Guest add the product into the shopping bag.
@@ -270,39 +199,28 @@ Actions:
 5. If the product is not available in the store’s stock:
 	1.  The system displays a message says the product is not available in stock of the store. 
 
-
-Acceptance Tests Ucs (positive and negative)
-
-Action
-Data
-Expected Result
-2.6. save a product in the shopping bag of a certain store.
-Select an available product from the results list of UC2.5.1 → add the product into bag.
-Success:  a message says it successfully added to bag is appeared.
-
-Select not available product from the results list of UC2.5.1 → add the product into basket.
-Failure: error message about the addition is displayed by the system
+![](https://user-images.githubusercontent.com/37221013/77194745-29d57280-6ae9-11ea-874c-df79c686d35b.png)
 
 *see glossary of terms.
 
-System sequence diagram: 
+### System sequence diagram: 
 
-Use Case 2.7: Guest watch and edit his Shopping Cart
+## Use Case 2.7: Guest watch and edit his Shopping Cart
 
-Description: A guest should be able to watch and edit his Shopping Cart.
+### Description: A guest should be able to watch and edit his Shopping Cart.
 
-Actors: Guest.
+### Actors: Guest.
 
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully and home page of the Trading System is displayed.
 2. The Shopping Cart is not empty.
 
-Postconditions:
+### Postconditions:
 1. The removed product is no longer in the Shopping Cart and in the Purchases Basket of the store it belongs to.
 
-Parameters: None.
+### Parameters: None.
 
-Actions:
+### Actions:
 1. The Guest ask to enter the Shopping Cart.
 2. The system returns a list of the products in the cart.
 3. The Guest ask to remove one of the products from the Shopping Cart.
@@ -311,27 +229,20 @@ Actions:
 
 
 
-Acceptance Tests Ucs (positive and negative)
+![](https://user-images.githubusercontent.com/37221013/77194840-55f0f380-6ae9-11ea-8215-7fb196fc2ff1.png)
 
-Action
-Data
-Expected Result
-2.7 edit the shopping cart (remove)
-Remove a product from the shopping cart.
-Success:  the product is no longer appears in the shopping cart display.
-
-System sequence diagram:
+### System sequence diagram:
 
 
-UC 2.8: Guest purchase products
+## UC 2.8: Guest purchase products
 
-UC 2.8.1 Purchase Type Buying
+## UC 2.8.1 Purchase Type Buying
 
-Description: A Guest buys products based on purchase type.
+### Description: A Guest buys products based on purchase type.
 
-Actors: Guest.
+### Actors: Guest.
 
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully.
 2. There is a product which is available for buying in each purchase type:
 	- immediate purchase.
@@ -339,12 +250,12 @@ Preconditions:
 	- lottery purchase.
 3. UC 2.5.1 is done successfully for a product which stands in condition no. 2.
 
-Postconditions:
+### Postconditions:
 1. The purchase is done successfully by the Guest.
 
-Parameters:  payment details
+### Parameters:  payment details
 
-Actions:
+### Actions:
 1. If the Guest choose to buy a product  in immediate purchase type from the list displayed as result of UC 2.5.1:
 	1.  The system ask the Guest for entering payment details.
 	2. The Guest types payment details and confirms the purchase.
@@ -367,48 +278,20 @@ Actions:
 	2. The Guest receive a winning message from the system. 
 
 
+![](https://user-images.githubusercontent.com/37221013/77194960-8cc70980-6ae9-11ea-9927-dbe3a8dc4ff3.png)
 
-Acceptance Tests Ucs (positive and negative)
 
-Action
-Data
-Expected Result
-2.8.1.1 purchase product (immediate purchase)
-Buy a product in immediate type and insert valid payment details.
-Success:  a message about successful purchase on screen.
-
-Buy a product in immediate type and insert invalid payment details.
-fail: an error message about failing to purchase appears.
-2.8.1.2 purchase product (public purchase)
-Buy a product in public type and insert price that is lower than the leading price.
-Success: The Guest will not be charged and will not receive winning message.
-
-Buy a product in public type and insert price that is the 
-Success: at the end of the public purchase time, the Guest sees a winning message and charging for the purchase.
-
-Buy a product in public type and insert invalid payment details.
-Failure: an error message about the invalidation appears.
-2.8.1.3 purchase product (lottery purchase)
-Buy a product in lottery type and insert valid payment details and price of product for 100% of chance.
-Success: winning message appear after the lottery performed.
-
-Buy a product in lottery type and insert valid payment details and price of 0 for 0% of chance to win.
-Success: winning message not appear after the lottery performed and the Guest has not been charged for the product price.
-
-Buy a product in public type and insert invalid payment details.
-Failure: an error message about the invalidation appears.
-
-System sequence diagram:
+### System sequence diagram:
 
 
 
-Use Case 2.8.2 Buying under Discount Type 
+## Use Case 2.8.2 Buying under Discount Type 
 
-Description: A Guest buys products under different types of discount.
+### Description: A Guest buys products under different types of discount.
 
-Actors: Guest.
+### Actors: Guest.
 
-Preconditions: 
+### Preconditions: 
 1. The system is started up successfully.
 2. There are 3 products which are available for buying so each  one of the stands in different discount type from the following:
 	- visable discount.
@@ -416,13 +299,13 @@ Preconditions:
 	- hidden discount.
 3. UC 2.8.1 is done successfully for the above products in condition no. 2.
 
-Postconditions:
+### Postconditions:
 1. The purchase is done successfully by the Guest.
 2. The Guest is charged by the price of the product after the discount and according to the discount type that applicable to the purchased product.
 
-Parameters: discount type
+### Parameters: discount type
 
-Actions:
+### Actions:
 1. If the Guest choose a product  with visible discount type from the list displayed as result of UC 2.5.1:
 	1. The system displays the origin price, the updated value of the product price after the above discount 	type and the end time for the discount type.
 	2.The Guest types payment details and confirms the purchase.
@@ -439,25 +322,6 @@ Actions:
 	3. The system create and saves a receipt of the purchase.
 	4. The system display a message about successful purchase on screen.
 
-Acceptance Tests Ucs (positive and negative)
+![](https://user-images.githubusercontent.com/37221013/77195128-ce57b480-6ae9-11ea-83d4-57177dd4b51c.png)
 
-Action
-Data
-Expected Result
-2.8.2.1 purchase product (under visible discount)
-Buy a product with visible discount
-Success:  a message about successful purchase on screen.
-The price after discount is charged.
-2.8.2.2 purchase product (under conditional discount)
-Perform a purchase with conditional discount.
-Success:  a message about successful purchase on screen.
-The price after discount is charged.
-2.8.2.3 purchase product (under hidden discount)Perform a purchase with conditional discount.
-Perform a purchase with hidden discount by typing a correct discount code.
-Success:  a message about successful purchase on screen.
-The price after discount is charged.
-
-Perform a purchase with hidden discount and type an incorrect discount code.
-Failure: an error message about the validity of the code appears.
-
-System sequence diagram:
+### System sequence diagram:
