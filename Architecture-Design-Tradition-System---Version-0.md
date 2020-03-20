@@ -101,7 +101,7 @@ This responsible of the management of creation and update of store policy.
 The purpose of these is to enable communication with components. 
 Its use as API to the components. 
 
-### The Facades are
+### The Facades
 * **TradingSystemFacade** - Used to allow communication with the component TradingSystemManagement.
 * **UserFacade** - Used to allow communication with the component UserManagement.
 * **StoreFacade** - Used to allow communication with the component StoreManagement.
