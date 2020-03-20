@@ -10,7 +10,7 @@ to relate to [buyer](#BuyerRegisteredUser) and [seller](#Seller)
 inquiries, maintain fair and legal commerce through the [trading
 system](#TradingSystemManagment), and ensure proper system operation.
 
-Authentication details 
+## Authentication details 
 
 the personal details (such as first name,
 last name, user name, date of birth, password etc.) inserted into the
