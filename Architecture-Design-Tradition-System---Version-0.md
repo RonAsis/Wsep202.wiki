@@ -82,7 +82,7 @@ This is the manager of all the operation that can do with the user:
 * edit user details.
 * reset password.
 
-### User Security 
+### Security 
 This is responsible for security of secret details of the user:
 * Encrypt the password.
 * Card details.
@@ -94,10 +94,16 @@ This responsible of the management of all stores:
 * close store.
 * Get all the products according by the user requirement.
 
-### Policy Management
+### Policy
 This responsible of the management of creation and update of store policy.
 
-##Facades
+## Facades
 The purpose of these is to enable communication with components. 
 Its use as API to the components. 
-The Facades are:
+
+### The Facades are
+* **TradingSystemFacade** - Used to allow communication with the component TradingSystemManagement.
+* **UserFacade** - Used to allow communication with the component UserManagement.
+* **StoreFacade** - Used to allow communication with the component StoreManagement.
+* **PolicyFacade** - Used to allow communication with the component Policy.
+* **SecurityFacade** - Used to allow communication with the component Security.
