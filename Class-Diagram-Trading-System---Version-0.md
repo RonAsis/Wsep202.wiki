@@ -9,8 +9,8 @@ This Class Diagram is White Diagram: Describe only classes and dependencies.
 
 ## Colors 
 
-* In the **blue ** color will be all the logic.
-* The **yellow ** color are used for entity in the system.
+* In the blue color will be all the logic.
+* The yellow color are used for entity in the system.
 
 ## Notes
 Explains all requirements that need to be met but cannot be drawn.
