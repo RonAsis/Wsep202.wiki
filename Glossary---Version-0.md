@@ -1,14 +1,18 @@
-**Glossary**
+# Glossary
 
 **This page outlines the meanings associated with terms used in this
 project**
 
-**Administrator:** a [subscriber](#BuyerRegisteredUser) whose job it is
+## Administrator
+
+a [subscriber](#BuyerRegisteredUser) whose job it is
 to relate to [buyer](#BuyerRegisteredUser) and [seller](#Seller)
 inquiries, maintain fair and legal commerce through the [trading
 system](#TradingSystemManagment), and ensure proper system operation.
 
-**Authentication details:** the personal details (such as first name,
+Authentication details 
+
+the personal details (such as first name,
 last name, user name, date of birth, password etc.) inserted into the
 [trading system](#TradingSystemManagment) by the [system
 user](#BaseUser) when he register.
