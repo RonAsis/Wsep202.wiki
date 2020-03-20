@@ -33,7 +33,7 @@
 
 
 ### System sequence diagram:
-
+![](https://plantuml-server.kkeisuke.app/png/XPBD3e8m48JlVOfwWuClOA91O-9TuybJXOasASMqMmrlxmfL1Fovb6GxytLdGkP9EGgb4K85gcmeZt3YmZETwuko93S1ddgJNUq9fL0vwQiYH4LpokaYNizay72p-GqchqeaQQUF_lRpPiWT-BhXV9NBAHiQINoWVRp0KFvpqfeELSToE6bMkMGPw0pBMHNfogv1IXkV2Yd_nVr76Auppg_zDZ9GV2XWd4WeGtBoRkCzlzIw2ZNSKrZikRhaqLylMSI-68EgUmWq3DQEruBna9-tweWs62DW2v7nmV_V7G00.png)
 
 ## Use Case 2.3: Guest login
 
@@ -64,7 +64,7 @@
 
 
 ### System sequence diagram:
-
+![](https://plantuml-server.kkeisuke.app/png/ZP712i8m38RlUOfucmTVOA0C4RmhdZpLDPP0rqcR2djxopQSsthmqfQ_-R_yQQiWoajiB82AqhhOFCZ3AsbSyqivmNEa83FbsWMX1k3UxWx3TOcsDUmArkI4dnqxSo9HRCCML2tyLa8Zg5-JRu2K60FvSl-7VUmwR3y03XSodCwUTB6krxHKG5cPkG1nHJKanzYHdwfkAMWs8UAomvStlKy_PeQOoKSs46xo0IUWYzO2EPqRi4fw-j8F.png)
 ## Use Case 2.4: Guest Browsing
 
 ### Description: A guest can watch on information of stores and their products.
@@ -89,7 +89,7 @@
 ![](https://user-images.githubusercontent.com/37221013/77194284-5ccb3680-6ae8-11ea-8fc0-88650ac3209a.png)
 
 ### System sequence diagram:
-
+![](https://plantuml-server.kkeisuke.app/png/ZP712iCW44Jl-GgFwQ4_46X9JwNGGo77a8FHfGY9YhkczEyhLaYb2NXH67VUpc2Bn1tvUQegxibeFu_WAXiq9PJbcjZL0rAcT6yac8D1a5euGHg9v_6SdXk6P1pWNI4rfz6P5q8NbVgmEXFgU_rudq2NQTgTbx1328WO8ziUCVsmuVhBR9sHNb2M-f6qcwvNQA-6uXe1W6M0WbvPGfQoRPPhGSlmiHy0.png)
 ## Use Case 2.5: Guest search and filter products
 
 ## Use Case 2.5.1: Guest search products
@@ -132,7 +132,7 @@
 
 
 ### System sequence diagram:
-
+![](https://plantuml-server.kkeisuke.app/png/hPB12i8m38RlVOeU9-WB32P33nuK4HJljGqwxDRHf4hVthAERJeH1bvA-PFy_nT8ZYGikL8puSXKhho0PK9IyH04VEC0YJKlNopvqID1cVBQ6kKauQv0IZC4OUNjq6ehdqJXv6kOn-zPQ0UptZRwCA69zxrPLeaIMAmDqooWquJZe7teJtubyCujs3LRT6vCmISE0utm1YH3zMgidmArRcV-23RYkeD_6gkcO6tZo3-fAlL57IZnR5WU6iDzlG00.png)
 ## Use Case 2.5.2: Guest results filtering
 
 ### Description: after searching products is done by a Guest, he can perform filter on the results.
@@ -171,7 +171,7 @@
 ![](https://user-images.githubusercontent.com/37221013/77194560-dfec8c80-6ae8-11ea-8006-bf0fcf2a07d3.png)
 
 ### System sequence diagram
-
+![](https://plantuml-server.kkeisuke.app/png/dP6z2i903CVtF4L6XVO57AGuw2egxcSlXKAQAtU9qBUtz5gA3e8kIGZv_VDL9NLHhMDmfa6iUr04LslxT4fuCaeAayLoZzSXANKxR5fMYeTXauFRq5EHmxjZewAFmLkjQRigPHIoUzSIVvnOykUP-raNmR5Y4qmypaNOoZpdPiLmgI_72QQrbcNMvXTAnWh4YL32lwfYp43YmTFd3RvcygsX6j7nAIy0.png)
 ## Use Case 2.6: Guest save products in ShoppingBag
 
 ### Description: A guest can add products to a bag at a certain visit in a store.
@@ -204,7 +204,7 @@
 *see glossary of terms.
 
 ### System sequence diagram: 
-
+![](https://plantuml-server.kkeisuke.app/png/ZPB1IWCn48RlUOhnreBs8FIoe1HBaOA7GlKa7a8osuPkavYPBFRjdUu6hRRYGaY6V_9_aqao8zQ9yxvHKLPdNDIUuJ4ZiVeXhG_4k5SgOGsXnTJlkUxbYl0zepS8eOQNEVWmWTl9L6d3hjMC1TZDD_U5LO6szZaywCqefc2pONfonA_kRQm0lgobC9JWnEveyI66fLzpCBlgpcpHx9RrgeSLUHZRuhcc6uPY1kU1ZZIHBno4T8jIRXjYT7xpHqF3olx3dikB38KNbB2wUw-0KqPrgLDi2E5gzBlP7dpIyJUgrcBfqkSyXTvAwZXc4ihV-WG0.png)
 ## Use Case 2.7: Guest watch and edit his Shopping Cart
 
 ### Description: A guest should be able to watch and edit his Shopping Cart.
@@ -232,7 +232,7 @@
 ![](https://user-images.githubusercontent.com/37221013/77194840-55f0f380-6ae9-11ea-8215-7fb196fc2ff1.png)
 
 ### System sequence diagram:
-
+![](https://plantuml-server.kkeisuke.app/png/TP2z2iCm38HtFuN6PCWBU2Y13gLpnjB1sA8rr3zOSg1lNzMOGX8AnXRoVNTmCx4fNCDBPNczzTb4Xaj5OhLPBMzY34ePoturZ5tJxkdKlpLWP2pBC-Niu-Ci_30gW1_KNQ0Fav3DGKCkoLNBT8rVIXGEZvGSW7ramP1M7BO6DtyVctflSWYcQYqIQIc2A_qBdZ4wQUa3.png)
 
 ## UC 2.8: Guest purchase products
 
@@ -282,7 +282,7 @@
 
 
 ### System sequence diagram:
-
+![](https://plantuml-server.kkeisuke.app/png/jPGzQyCm48Pt_Ohh4X98CXIw65m2RUdI8VHhLwLpB91bLJgb-DzN_YXsQhiXGnSVtDtxwjM3yCuJTnGApMoiIYZB3S5ZG4yddPVA4nQCESoWFA9hLzPjE_7u6T08X3A3jpimvHQkjpUC2r97JjZvDL_Ot7Pc2TZWHCuzBgqhPH2q_ccyLXRNbbS56hf7uahxLU_MPMdBm4xvTwwLJD9ZNUBcldLOddDYN1DSTN86NNiJhPl82MHH5_iIVoi166gFq6jhg-4rqbGL1KeLHRrpdrauZ9Dd5AZiE6Yq6nqu2kU34EZzJBuctcaW6pwq4d4spYELjvfNJyYbCeUzKmANgsPpxDpUbLI13qQYXCK2JlDlRQsFR81oX5mTyleLrCAfe5Dnpj6P2_OdfVa0DQivVVS4ufAHqrXrIOIk6d0TldM7Fad1XIpJE7cJES1HcAPVfRa87FmJkG6XSvnc44TwuqdBbErYZR-YRm00.png)
 
 
 ## Use Case 2.8.2 Buying under Discount Type 
@@ -325,3 +325,4 @@
 ![](https://user-images.githubusercontent.com/37221013/77195128-ce57b480-6ae9-11ea-83d4-57177dd4b51c.png)
 
 ### System sequence diagram:
+![](https://plantuml-server.kkeisuke.app/png/nPD1IyGm48Nl-HNZhO8Mz2I5oaf5lSlkFIQpEf0cDPaKzj-RRRExMkBYpKEOP7ZpvV52Le6bvzWRCQHAYWPf6PuZ1lxHUTq5nbu8Zrjm8_fPSZMtcu2V4Qr2S5jOTs1T3RVrNNqZf68Q9MCc7eyP9mt3u9sEYcjDGRbekMr72lHcK42MNT_dJGD9D1YvsyoAnpnIPSPb6bbUSOGaocIY0OyAQU27BQC_899Eut8MJS22F-Mi9YPdfJdZiJkf_idd1scDjcHHEOrD2-_81swNEa_UzUk0lZhhxqIXi966T3V3nlq-3LHx-4H8Z_jDaZg_X_KoMItbL7BozwnAQG5CULqilHMvDXeZqEff2R5A9NsMBm00.png)
