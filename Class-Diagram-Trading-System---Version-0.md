@@ -23,3 +23,16 @@ In addition, it serves as a reminder to add to the implementation.
 
 ![image](https://user-images.githubusercontent.com/37269047/77143167-17c4e700-6a8b-11ea-8f5c-b99a9800ae8c.png)
 
+### User Management
+
+![image](https://user-images.githubusercontent.com/37269047/77143272-683c4480-6a8b-11ea-9b62-5e4254711ff9.png)
+
+![image](https://user-images.githubusercontent.com/37269047/77143312-9457c580-6a8b-11ea-806e-743728d7efa2.png)
+
+### Store Management
+
+![image](https://user-images.githubusercontent.com/37269047/77143351-bd785600-6a8b-11ea-9a5c-eb8c1ab9f6db.png)
+
+![image](https://user-images.githubusercontent.com/37269047/77143383-d84aca80-6a8b-11ea-8817-ad83a6f7262e.png)
+
+
