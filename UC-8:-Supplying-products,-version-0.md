@@ -10,7 +10,7 @@ for delivery has been received.
 
 ### Actor:
 
-User.
+Customer.
 
 ### Pre-conditions:
 
