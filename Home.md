@@ -30,7 +30,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Functional Requirements - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
 
-* Functional Requirements - Supplying products
+* [Functional Requirements - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
 
 * Functional Requirements - Money collection system
 
