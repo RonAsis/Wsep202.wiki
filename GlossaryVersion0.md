@@ -100,7 +100,7 @@ represent different options for shopping in the [store](GlossaryVersion0#store).
 **<h4> Receipt: </h4>** an entity that containing the [user](GlossaryVersion0#user-type)\'s purchase
 history from a particular purchase.
 
-**<h4> Register (action): </h4>** a [guest](GlossaryVersion0#guest) who wants to connect to the
+**<h4 id="register"> Register (action): </h4>** a [guest](GlossaryVersion0#guest) who wants to connect to the
 [trading system](GlossaryVersion0#trading-system-management) as a known member should enter
 his user name and a password. This causes the [user](GlossaryVersion0#user-type) to
 become familiar with the [system](GlossaryVersion0#trading-system-management).
