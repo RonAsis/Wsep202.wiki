@@ -1,6 +1,6 @@
-**[System]{.underline}**
+# **System**
 
-**UC 1.1: Initializing the system**
+## **UC 1.1: Initializing the system**
 
 [Description]{.underline}: The system reboot includes opening the
 trading system, calling the external systems, and appointing the
