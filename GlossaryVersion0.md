@@ -80,7 +80,7 @@ gets the [product](GlossaryVersion0#product).
 **<h4 id="policy"> Policy: </h4>** contains various rules regarding purchase or discount rules.
 
 **<h4 id="product"> Product: </h4>**
-describes a [product](GlossaryVersion0#product) in the [store](GlossaryVersion0#store). Contains different characteristics (name, price,..).
+describes an item in the [store](GlossaryVersion0#store). Contains different characteristics (name, price,..).
 
 **<h4 id="public-purchase"> Public purchase: </h4>**
 a type of [store](GlossaryVersion0#store) purchase. The purchase defined by the initial bid price
