@@ -24,7 +24,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * Functional Requirements - Buyer Subscription
 
-* Functional Requirements - Seller Store Owner
+* [Functional Requirements - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner---ALL-UC,-version-0)
 
 * [Functional Requirements - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
 
