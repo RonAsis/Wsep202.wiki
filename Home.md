@@ -20,7 +20,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Functional Requirements - System](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-1.1-version-0)
 
-* Functional Requirements - Buyer-Guest
+* [Functional Requirements - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/Use-cases-of-Guest-Buyer---Version-0)
 
 * Functional Requirements - Buyer Subscription
 
