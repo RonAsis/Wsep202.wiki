@@ -13,20 +13,17 @@ Actors: Registered user.
 2. A proper message is displayed on screen.
 3. The system will give the user an option to logout from it.
 
-## MSS:
+## Actions:
 1. The user ask to login into the system.
 2. The system ask the user for identifying information and password.
 3. The user types his identifying information and password.
 4. The system validates the data.
-5. The system will add the user to the logged in users list. 
-6. The system displays a confirmation message on screen: “Your login was successful”.
-
-## Alternative Scenarios:
-
-4.a. The User types wrong identifying information or password.
-
-4.b. The system displays an error message accordingly and lets the opportunity to fix the inserted inputs.
-
+5. if the details and password are correct
+   1. The system will add the user to the logged in users list. 
+   2. The system displays a confirmation message on screen.
+   3. The system sends the home page again.
+6. else (The User types wrong identifying information or password)
+   1. The system displays an error message accordingly and lets an opportunity to fix the inserted inputs.
 
 ## Acceptance Tests Ucs (positive and negative)
 1. Success scenario will be to check if the inserted identifying information and password are valid than connect to the system as a registered user. The difference between this case (3.1) to case 2.2 success scenario will be if the given information is valid than the system will save the user details.
@@ -38,7 +35,7 @@ Actors: Registered user.
 
 ## Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/ZP6nJWCn38RtF8L7Ai4BCA0EW5IfJ2ti9ZQdY5nSsGvLtvxaJa1rAe8XZkpy_lmdMPkZUXrp25XTIXrVMGD6Jn_e3C_MiXxWvWvs9tCURm7jVIzR6LAvMlr8vzCmRrtUsoRne-Y6k7XwIn4zIMzRClE4gwrwpuufspKSqEmeIgipvfVy1NEYDlM20U9b1RD39mFDQC12ttH0POYYoj4l34AYRdMwxy2qATja_g-fouUWP8UCfrsDaSsUsiAX--Ti_8UzeqePVWC-g8gUuGg5TGljIpy1.png)
+![](https://plantuml-server.kkeisuke.app/png/fPBFIWGn3CRlynGzkg0lu47seEB22iAgzzZ4iTXfbYHrsBUtdUAVNMT1yT2Mfbz--T9sgGPYUOXT1zauvU69f0DluGsCt8EMNPtSsONRxDHeE7UWh_UyvZwaayMNj9rsRQdocZQ9hrbMICd2S_1WWMlQ8JDEk5oYbsGGefwwBQYEBBZunloGFq8CMAhE640wZ40qLyaE6zf1ma-w0o7dMOIypHG2n6frwhSdNALrKFjLrPyi3BgDiDjaxqdrjWpewO-iTgdwmkCD3tJN01ILzZjasMzm54xzSKjN8Yp_CNJabIdXJFAoXCkFUmS0.png)
 
 # UC 3.2: Logout from the system
 
@@ -53,17 +50,14 @@ Actors: Registered user.
 1. The user will not be identified by the system as a subscription buyer.
 2. The homepage will be shown again and the option to login will be available again.
 
-## MSS:
+## Actions:
 1. The user ask to logout from the system.
 2. The system will check if the user is logged in.
-3. The system will remove the user from the logged in users list.
-4. The system will return to the homepage.
-5. The system will show the login option again.
-
-## Alternative Scenarios:
-2.a. The system did not complete the logout and user is still logged in.
-
-5.a. The system did not display the log-in option again. 
+3. If the system found the user in the list
+   1. The system will remove the user from the logged in users list.
+   2. The system will return to the homepage.
+4. else 
+   1. The system will return to the homepage.
 
 ## Acceptance Tests Ucs (positive and negative)
 
@@ -74,7 +68,7 @@ Expected Result: Failure: the system didn’t find the user in the logged in lis
 
 ## Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/ZL112W8n3Bpt5Jck1p-m1zcJAEn141yGRUWMsWQQTCNVsxB8YY9ucP39P2Pa4CMi9GPZi2Yd4g-K3TxKpwW45wbT0zZkuFmGfTX3OCT5krBfpIfTfcOfxt8l8pj7zfYwRxcbJmQ3GhDkCNKBV09bq8b0VYLaYZnJEtEVERxIHY_wL-9gs2nwa8dl1uvqGaVLW98rGuNwf2S0.png)
+![](https://plantuml-server.kkeisuke.app/png/ZP5D2i8m48NtESKiww8Nw4Aw4eKk1F40qOvf8Sb0PjBYxKrQfCKVT9EGDo_lUoGrYmuIdLLAHo4VtGM3qbVf1oq8Pqwdl42vXTET1Lq5bWn5AMAIDujrdgfvMzjxRiWOR0--UBUt-AfeAv2ZCoRTWjw344Y7mDy80HqDc6lk0hadhUbP_Y8kWJcY0kvet9F3epQO0j0o0eP0ePnwZPh1ay2Def_gsGJw6UBR3-ILChrqdMpfBnu0.png)
 
 
 ### UC 3.7: File a complaint
@@ -92,20 +86,17 @@ Actors: Registered user, Administrator.
 1. The complaint has been filed.
 2. An administrator handled the complaint.
 
-## MSS:
+## Actions:
 1. The user chooses to file a complaint.
 2. The system shows the complaint page.
 3. The user writes the complaint.
 4. The user sends the complaint.
 5. The system accepted the complaint and saved it.
-6. An active administrator read the complaint and handled it.
-7. The system sends a message to the user with the administrator answer.
-
-## Alternative Scenarios:
-3.a. The system didn’t get the complaint or didn’t save it. 
-
-5.a. The complaint wasn’t handled by any administrator.
-5.b. The user didn’t get any answer from the system.
+6. if the complait was handled
+   1. An active administrator read the complaint and handled it.
+   2. The system sends a message to the user with the administrator answer.
+7. else (The complaint wasn’t handled by any administrator)
+   1. The user didn’t get any answer from the system.
 
 ## Acceptance Tests Ucs
 
