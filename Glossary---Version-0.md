@@ -3,7 +3,7 @@
 **This page outlines the meanings associated with terms used in this
 project**
 
-# Administrator a [subscriber](#BuyerRegisteredUser) whose job it is to relate to
+#Administrator a [subscriber](#BuyerRegisteredUser) whose job it is to relate to
 [buyer](#Buyer) and [seller](#Seller) inquiries, maintain fair and legal
 commerce through the [trading system](#TradingSystemManagment), and
 ensure proper system operation.
@@ -152,7 +152,7 @@ entities (roles) in the [trading system](#TradingSystemManagment) as
 manager](#SellerStoreManager) or [seller store
 owner](#SellerStoreOwner)[)]{.underline}, [buyers](#Buyer) ([buyer
 registered manager](#BuyerRegisteredUser), [guest](#Guest)) and
-[managers (administrator)](#-administrator). Each [user](#BaseUser) can
+[managers (administrator)](#administrator). Each [user](#BaseUser) can
 represent more than one role at any moment.
 
 []{#TradingSystemManagment .anchor}**Trading system management:** is a
