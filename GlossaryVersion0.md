@@ -110,7 +110,7 @@ the [buyer](GlossaryVersion0#buyer)s and helps them during the purchase.
 
 **<h4 id="seller-store-manager"> Seller store manager: </h4>**
 a [system user](GlossaryVersion0#user-type) who was appointed by the [seller store
-owner](GlossaryVersion0#seller-store-owne) that gave him administrative privileges.
+owner](GlossaryVersion0#seller-store-owner) that gave him administrative privileges.
 
 **<h4 id="seller-store-owner"> Seller store owner: </h4>** a [system
 user](GlossaryVersion0#user-type) that opened a [store](#Store) and became a
