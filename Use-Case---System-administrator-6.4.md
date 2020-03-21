@@ -23,23 +23,23 @@ Actions:
 1. The system presents [2]{dir="rtl"} options: "view buyer purchase
 history that performed in all stores" or "view store purchase history from all buyers".
 2. If the Administrator selects "view buyer purchase history that
-performed in all stores":  <br>
-          1. The Administrator selects buyer with user-name: \"Israel\".  <br>
-          2. If the system check shows that buyer with user-name: \"Israel\" exists:  <br><br><br>
+performed in all stores":    
+          1. The Administrator selects buyer with user-name: \"Israel\".        
+          2. If the system check shows that buyer with user-name: \"Israel\" exists:        
                       &emsp 1. The system gets (from the database) all of the buyer purchase history that performed in all 
-                         stores, which connected to user-name: \"Israel\".  <br><br><br>
+                         stores, which connected to user-name: \"Israel\".
                       &emsp 2. The system presents all of the buyer purchase history that performed in all stores, which 
                          connected to user-name: \"Israel\".
-          3. Else:  <br><br><br>
+          3. Else:
                       1. The system presents an error message accordingly.
-3. If the Administrator selects "view store purchase history from all buyers":  <br>
-          1. The Administrator selects store with store-name: \"store1\".  <br>
-          2. If the system check shows that store with store-name: \"store1\" exists:  <br>
+3. If the Administrator selects "view store purchase history from all buyers": 
+          1. The Administrator selects store with store-name: \"store1\". 
+          2. If the system check shows that store with store-name: \"store1\" exists:
                       1. The system gets (from the database) all of the store purchase history from all buyers, which 
-                         connected to store-name: \"store1\".  <br>
+                         connected to store-name: \"store1\".
                       2. The system presents all of the store purchase history from all buyers, which connected to store- 
-                         name: \"store1\".  <br>
-          3. Else:  <br>
+                         name: \"store1\". 
+          3. Else: 
                       1. The system presents an error message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
