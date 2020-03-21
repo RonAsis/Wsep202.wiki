@@ -113,7 +113,7 @@ become familiar with the [system](#TradingSystemManagment).
 <h4 id="seller"> Seller: </h4> a [system user](#BaseUser) who contact
 the [buyers](#Buyer) and helps them during the purchase.
 
-<h4 id="seller-store-manager"> Seller store manager: </h4>
+**Seller store manager:**
 a [system user](#BaseUser) who was appointed by the [seller store
 owner](#SellerStoreOwner) that gave him administrative privileges.
 
