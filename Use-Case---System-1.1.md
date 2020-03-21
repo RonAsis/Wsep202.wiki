@@ -26,10 +26,10 @@ Post-conditions:
 1. The administrator opens the trading system.
 2. The system calls the external systems.
 3. If there were connection problems between the system and the
-external systems: <br>
+external systems:  <br>
             1. The system presents an error message accordingly.
 4. If the system check shows that there is not an administrator (user
-with user-name: Admin, password: Admin) registered in the system.
+with user-name: Admin, password: Admin) registered in the system.  <br>
             1. The system registers an administrator (user with user-name: Admin, password: Admin) to the system.
 5. The system presents a confirmation message accordingly.
 
