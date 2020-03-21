@@ -138,7 +138,7 @@ represent different entities (roles) in the [trading system](GlossaryVersion0#tr
 [seller](GlossaryVersion0#seller)s ([seller store
 manager](GlossaryVersion0#seller-store-manager) or [seller store
 owner](GlossaryVersion0#seller-store-owner)), [buyer](GlossaryVersion0#buyer)s ([buyer
-registered manager](GlossaryVersion0#buyer-registered-manager), [guest](GlossaryVersion0#guest)) and
+registered user](GlossaryVersion0#buyer-registered-user), [guest](GlossaryVersion0#guest)) and
 [managers (administrator)](GlossaryVersion0#administrator). Each [user](GlossaryVersion0#user-type) can
 represent more than one role at any moment.
 
