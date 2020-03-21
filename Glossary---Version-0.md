@@ -152,7 +152,7 @@ entities (roles) in the [trading system](#TradingSystemManagment) as
 manager](#SellerStoreManager) or [seller store
 owner](#SellerStoreOwner)[)]{.underline}, [buyers](#Buyer) ([buyer
 registered manager](#BuyerRegisteredUser), [guest](#Guest)) and
-[managers (administrator)](#administrator). Each [user](#BaseUser) can
+[managers (administrator)](Glossary#administrator). Each [user](#BaseUser) can
 represent more than one role at any moment.
 
 []{#TradingSystemManagment .anchor}**Trading system management:** is a
