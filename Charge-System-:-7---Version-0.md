@@ -36,7 +36,7 @@ Actors: Buyer, external charging system.
 1. Data: The buyer picked an item to buy-> inserts credit card information.
 Expected Result: Success: buyer will get a receipt.
 
-## 2. Data: The buyer picked an item to buy->inserts incorrect credit card information.
+2. Data: The buyer picked an item to buy->inserts incorrect credit card information.
 Expected Result: Failure: buyer will get a rejection message.
 
 ## Sequence diagram:
