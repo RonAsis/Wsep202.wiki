@@ -3,7 +3,7 @@
 **This page outlines the meanings associated with terms used in this
 project**
 
-[Link-Administrator]{#Administrator .anchor}**Administrator:** a
+[administrator](#anchors-in-markdown)**Administrator:** a
 [subscriber](#BuyerRegisteredUser) whose job it is to relate to
 [buyer](#Buyer) and [seller](#Seller) inquiries, maintain fair and legal
 commerce through the [trading system](#TradingSystemManagment), and
