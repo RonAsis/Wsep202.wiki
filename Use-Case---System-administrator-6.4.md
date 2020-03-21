@@ -25,7 +25,7 @@ history that performed in all stores" or "view store purchase history from all b
 2. If the Administrator selects "view buyer purchase history that
 performed in all stores":    
           1. The Administrator selects buyer with user-name: \"Israel\".    
-          2. If the system check shows that buyer with user-name: \"Israel\" exists:                           
+          2. If the system check shows that buyer with user-name: \"Israel\" exists: <br>                          
                                   1.   The system gets (from the database) all of the buyer purchase history that performed in all 
                          stores, which connected to user-name: \"Israel\".
                                   2. The system presents all of the buyer purchase history that performed in all stores, which 
