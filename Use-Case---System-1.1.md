@@ -17,7 +17,7 @@ None.
 User name: Admin
 Password: Admin
 
-Post-conditions:
+### Post-conditions:
 1. The system started up successfully.
 2. Administrator appointed (there is a user in the database with user-name: Admin, password: Admin).
 3. There is a connection to the external systems.
