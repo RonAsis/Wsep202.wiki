@@ -5,11 +5,11 @@ Description: A registered consumer can login to the trading system identically: 
 Actors: Registered user.
 
 ## Preconditions:
-1. The system is started up successfully and home page of the Trading System* is displayed.
-2. The user needs to be registered in the Trading System* to complete the login successfully.
+1. The system is started up successfully and home page of the System is displayed.
+2. The user needs to be registered in the System to complete the login successfully.
 
 ## Postconditions:
-1. The user will be identified by the system as a subscription buyer.
+1. The user will be identified by the system as a registered user.
 2. A proper message is displayed on screen.
 3. The system will give the user an option to logout from it.
 
@@ -18,14 +18,13 @@ Actors: Registered user.
 2. The system ask the user for identifying information and password.
 3. The user types his identifying information and password.
 4. The system validates the data.
-5. The system displays a confirmation message on screen: “Your login was successful”.
+5. The system will add the user to the logged in users list. 
+6. The system displays a confirmation message on screen: “Your login was successful”.
 
 ## Alternative Scenarios:
 
-2.a. The Guest regrets on performing registration and ask to go back to home page.
-2.b. The system displays home page.
-
 4.a. The User types wrong identifying information or password.
+
 4.b. The system displays an error message accordingly and lets the opportunity to fix the inserted inputs.
 
 
@@ -39,7 +38,7 @@ Actors: Registered user.
 
 ## Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/XP3D3S8m34Rldi8BT04ELNS01Z2nMoAb2RATLcnFL0caWW3VB7tl-MSm9_Kw9m2gNdATBw80PnF5hiUJ4iSy7U_cCXymbIbcNADVSKkmECLaI9dnHcPhKMwYu74XbpqDkmwxJ_j2ANBZ-8USagFL4CJiNTXls6j9icTmh0aacQ2e5lsFZMsiC4XcOFboJAkX1ThZ7W00.png)
+![](https://plantuml-server.kkeisuke.app/png/ZP6nJWCn38RtF8L7Ai4BCA0EW5IfJ2ti9ZQdY5nSsGvLtvxaJa1rAe8XZkpy_lmdMPkZUXrp25XTIXrVMGD6Jn_e3C_MiXxWvWvs9tCURm7jVIzR6LAvMlr8vzCmRrtUsoRne-Y6k7XwIn4zIMzRClE4gwrwpuufspKSqEmeIgipvfVy1NEYDlM20U9b1RD39mFDQC12ttH0POYYoj4l34AYRdMwxy2qATja_g-fouUWP8UCfrsDaSsUsiAX--Ti_8UzeqePVWC-g8gUuGg5TGljIpy1.png)
 
 # UC 3.2: Logout from the system
 
@@ -75,7 +74,7 @@ Expected Result: Failure: the system didn’t find the user in the logged in lis
 
 ## Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/TOzB3i8m34JtFeKlq0jqKVKEm052CYGH-Q3OeUBsH6LL4DwDzEPfl8gQfZqd8jErbfwlQ4GNGUDfuNCpBXP_UeaYpvoghrrvYnfuHnpKn2IZR3K-ZUBOe4FYwTTe0-oTu-sZ6tuFnx6GIShIhON8jsJPsPabr8r3pU27yI0a0QErEkQZE7BuisdSEe3nyni0.png)
+![](https://plantuml-server.kkeisuke.app/png/ZL112W8n3Bpt5Jck1p-m1zcJAEn141yGRUWMsWQQTCNVsxB8YY9ucP39P2Pa4CMi9GPZi2Yd4g-K3TxKpwW45wbT0zZkuFmGfTX3OCT5krBfpIfTfcOfxt8l8pj7zfYwRxcbJmQ3GhDkCNKBV09bq8b0VYLaYZnJEtEVERxIHY_wL-9gs2nwa8dl1uvqGaVLW98rGuNwf2S0.png)
 
 
 ### UC 3.7: File a complaint
@@ -95,11 +94,12 @@ Actors: Registered user, Administrator.
 
 ## MSS:
 1. The user chooses to file a complaint.
-2. The user writes the complaint.
-3. The user sends the complaint.
-4. The system accepted the complaint and saved it.
-5. An active administrator read the complaint and handled it.
-6. The system sends a message to the user with the administrator answer.
+2. The system shows the complaint page.
+3. The user writes the complaint.
+4. The user sends the complaint.
+5. The system accepted the complaint and saved it.
+6. An active administrator read the complaint and handled it.
+7. The system sends a message to the user with the administrator answer.
 
 ## Alternative Scenarios:
 3.a. The system didn’t get the complaint or didn’t save it. 
@@ -114,4 +114,4 @@ Expected Result: Success: an administrator handled the complaint and returned an
 
 ## Sequence diagram:
 
-![](https://plantuml-server.kkeisuke.app/png/TP1D3i9028NtSmeku0MwC4qyGlK0sA5rulmqmDXuU-d2nDOC2n8IllSUzAB8MbDq3gkMNDETsBcR4CFf35T67_8yl4KfTO3oXAamZ2Kj4KDMM70cGqSDBrJQxxlTjCbjijsHRdYj74mGimSXQvSlT5Jz9ny6HVgnQGL1dq8s2rdjPa-DAwnwIs0_-W00.png)
+![](https://plantuml-server.kkeisuke.app/png/bP713e8m343l-ueUuU0FS30GZMSJz0CgQsHnwynM9FwzGm8gUl7IfMlVMvkLKJ18vwnIs8ddpfqeA6p4t508ZZ5bGu3L6kfx5785OBpiVDXuTxLeMFPufXSnDgdn6AY1BY2sllyWilpBsmSZLB6kYNNMJCrR4ZGsvc_A2QZnHhCq2PT3Q5hUe1MOpN0YOcYHjIKDF_nZwRyNbeiZnvv2bXUedU7gcHtyx5GgBQlA5D8VF000.png)
