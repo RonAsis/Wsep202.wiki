@@ -2,9 +2,8 @@
 
 ## **This page outlines the meanings associated with terms used in this project**
 
-**<h4 id="administrator"> Administrator: </h4>** a [subscriber](#BuyerRegisteredUser) whose job it is to relate to
-[buyer](#Buyer) and [seller](#Seller) inquiries, maintain fair and legal
-commerce through the [trading system](#TradingSystemManagment), and
+**<h4 id="administrator"> Administrator: </h4>** a [subscriber](GlossaryVersion0#buyer-registered-user) 
+whose job it is to relate to [buyer](GlossaryVersion0#buyer) and [seller](GlossaryVersion0#seller) inquiries, maintain fair and legal commerce through the [trading system](GlossaryVersion0#trading-system-management), and
 ensure proper system operation.
 
 **<h4> Authentication details: </h4>** the personal details (such as first name,
