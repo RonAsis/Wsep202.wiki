@@ -7,7 +7,7 @@
 commerce through the [trading system](#TradingSystemManagment), and
 ensure proper system operation.
 
-**Authentication details:** the personal details (such as first name,
+<h4> Authentication details: </h4> the personal details (such as first name,
 last name, user name, date of birth, password etc.) inserted into the
 [trading system](#TradingSystemManagment) by the [system
 user](#BaseUser) when he register.
