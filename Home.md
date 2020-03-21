@@ -18,7 +18,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary---Version-0)
 
-* Functional Requirements - System
+* [Functional Requirements - System](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-1.1-version-0)
 
 * Functional Requirements - Buyer-Guest
 
@@ -28,7 +28,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Functional Requirements - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
 
-* Functional Requirements - System administrator
+* [Functional Requirements - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
 
 * Functional Requirements - Product supply kit
 
