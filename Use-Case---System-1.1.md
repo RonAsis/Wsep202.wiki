@@ -1,4 +1,4 @@
-System
+**[System]{.underline}**
 
 **UC 1.1: Initializing the system**
 
@@ -51,9 +51,3 @@ Admin) registered in the system.
 5\. The system presents a confirmation message accordingly.
 
 **Acceptance Tests Ucs (positive and negative)**
-
-  ------------ -------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------
-  **Action**   **Data**                                                                                     **Expected** **Result**
-  1.1 System   Opening the trading system, calling the external systems and appointing the administrator.   Success: the system started up successfully, administrator appointed and there is a connection to the external systems.
-               There were connection problems with external systems.                                        Failure: the system throws an error message accordingly.
-  ------------ -------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------
