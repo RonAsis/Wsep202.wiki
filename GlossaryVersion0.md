@@ -20,7 +20,7 @@ bag](GlossaryVersion0#shopping-bag) for each [store](GlossaryVersion0#store). He
 [guest](GlossaryVersion0#guest) does except re-register.
 
 **<h4 id="charge-system"> Charge system: </h4>** type of [external service
-system](GlossaryVersion0#external-service-system) who receive the transaction details
+system](GlossaryVersion0#external-service-management) who receive the transaction details
 and returns a confirmation/rejection about the collection.
 
 **<h4 id="conditional-discount"> Conditional discount: </h4>** a type of
