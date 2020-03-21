@@ -26,9 +26,9 @@ SellerStoreManager.
 2. The SellerStoreManager selects one of the given options.\
 3. If the system check shows that the SellerStoreManager has permission
 to do this action:  <br>
-1. The system presents a confirmation message accordingly.
+             1. The system presents a confirmation message accordingly.
 4. Else:  <br>
-1. The system presents an error message accordingly.
+             1. The system presents an error message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
 ![uc5 1](https://user-images.githubusercontent.com/37290904/77230643-53040a80-6b9e-11ea-85ef-b8ec8aa3a3f0.jpg)
