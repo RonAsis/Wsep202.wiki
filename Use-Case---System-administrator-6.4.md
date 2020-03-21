@@ -25,12 +25,12 @@ history that performed in all stores" or "view store purchase history from all b
 2. If the Administrator selects "view buyer purchase history that
 performed in all stores":  <br>
           1. The Administrator selects buyer with user-name: \"Israel\".  <br>
-          2. If the system check shows that buyer with user-name: \"Israel\" exists:  <br>
+          2. If the system check shows that buyer with user-name: \"Israel\" exists:  <br><br>
                       1. The system gets (from the database) all of the buyer purchase history that performed in all 
-                         stores, which connected to user-name: \"Israel\".  <br>
+                         stores, which connected to user-name: \"Israel\".  <br><br>
                       2. The system presents all of the buyer purchase history that performed in all stores, which 
                          connected to user-name: \"Israel\".
-          3. Else:  <br>
+          3. Else:  <br><br>
                       1. The system presents an error message accordingly.
 3. If the Administrator selects "view store purchase history from all buyers":  <br>
           1. The Administrator selects store with store-name: \"store1\".  <br>
