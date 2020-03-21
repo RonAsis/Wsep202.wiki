@@ -34,3 +34,4 @@ with user-name: Admin, password: Admin) registered in the system.  <br>
 5. The system presents a confirmation message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative)
+![uc1 1](https://user-images.githubusercontent.com/37290904/77230516-7bd7d000-6b9d-11ea-93a7-d0e3283d0aae.jpg)
