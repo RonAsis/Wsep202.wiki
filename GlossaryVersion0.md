@@ -2,7 +2,8 @@
 
 ## **This page outlines the meanings associated with terms used in this project**
 
-### <id="administrator"> Administrator a [subscriber](#BuyerRegisteredUser) whose job it is to relate to
+### <id="administrator"> Administrator
+ a [subscriber](#BuyerRegisteredUser) whose job it is to relate to
 [buyer](#Buyer) and [seller](#Seller) inquiries, maintain fair and legal
 commerce through the [trading system](#TradingSystemManagment), and
 ensure proper system operation.
