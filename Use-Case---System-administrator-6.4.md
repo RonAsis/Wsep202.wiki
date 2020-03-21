@@ -26,9 +26,9 @@ history that performed in all stores" or "view store purchase history from all b
 performed in all stores":  <br>
           1. The Administrator selects buyer with user-name: \"Israel\".  <br>
           2. If the system check shows that buyer with user-name: \"Israel\" exists:  <br><br><br>
-                      1. The system gets (from the database) all of the buyer purchase history that performed in all 
+                      &emsp 1. The system gets (from the database) all of the buyer purchase history that performed in all 
                          stores, which connected to user-name: \"Israel\".  <br><br><br>
-                      2. The system presents all of the buyer purchase history that performed in all stores, which 
+                      &emsp 2. The system presents all of the buyer purchase history that performed in all stores, which 
                          connected to user-name: \"Israel\".
           3. Else:  <br><br><br>
                       1. The system presents an error message accordingly.
