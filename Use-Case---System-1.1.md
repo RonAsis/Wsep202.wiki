@@ -1,4 +1,4 @@
-**[System]{.underline}**
+System
 
 **UC 1.1: Initializing the system**
 
