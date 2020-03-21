@@ -142,7 +142,7 @@ and [discount type](#DiscountType).
 system](#ExternalServiceManagement) who receive the package details and
 returns a confirmation/rejection about the request for supply.
 
-**System user (user type):**
+**<h4 id="user-type"> System user (user type): </h4>**
 represent different entities (roles) in the [trading system](#TradingSystemManagment) as
 [sellers](#Seller) [(]{.underline}[seller store
 manager](#SellerStoreManager) or [seller store
