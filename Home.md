@@ -26,7 +26,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * Functional Requirements - Seller Store Owner
 
-* Functional Requirements - Seller Store Manager
+* [Functional Requirements - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
 
 * Functional Requirements - System administrator
 
