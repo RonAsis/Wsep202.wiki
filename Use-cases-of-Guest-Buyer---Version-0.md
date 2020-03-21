@@ -7,7 +7,7 @@
 ### Actors: Guest
 
 ### Preconditions: 
-1. The system is started up successfully and home page of the Trading System* is displayed.
+1. The system is started up successfully and home page of the **Trading System*** is displayed.
 
 ### Postconditions:
 1. The Guest authentication details and password are saved successfully in the system.
