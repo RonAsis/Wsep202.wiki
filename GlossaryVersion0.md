@@ -105,6 +105,9 @@ history from a particular purchase.
 his user name and a password. This causes the [user](GlossaryVersion0#user-type) to
 become familiar with the [system](GlossaryVersion0#trading-system-management).
 
+**<h4> Search type: </h4>**
+the required manner for searching [product](GlossaryVersion0#product)s in the [system](GlossaryVersion0#trading-system-management). For example: search by name/category/keyword.
+
 **<h4 id="seller"> Seller: </h4>** a [system user](GlossaryVersion0#user-type) who contact
 the [buyer](GlossaryVersion0#buyer)s and helps them during the purchase.
 
