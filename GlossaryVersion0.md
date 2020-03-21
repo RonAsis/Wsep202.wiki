@@ -130,7 +130,7 @@ a space that allows the [seller](GlossaryVersion0#seller) to interact with the [
 [store](GlossaryVersion0#store) management.
 
 **<h4> Supply system: </h4>** type of [external service
-system](GlossaryVersion0#external-service-system) who receive the package details and
+system](GlossaryVersion0#external-service-management) who receive the package details and
 returns a confirmation/rejection about the request for supply.
 
 **<h4 id="user-type"> System user (user type): </h4>**
