@@ -19,28 +19,9 @@ User name: Israel
 Or
 Store name: store1
 
-Actions:
-1. The system presents [2]{dir="rtl"} options: "view buyer purchase
-history that performed in all stores" or "view store purchase history from all buyers".
-2. If the Administrator selects "view buyer purchase history that
-performed in all stores":    
-          1. The Administrator selects buyer with user-name: \"Israel\".    
-          2. If the system check shows that buyer with user-name: \"Israel\" exists: <br>                          
-                                  1.   The system gets (from the database) all of the buyer purchase history that performed in all 
-                         stores, which connected to user-name: \"Israel\".
-                                  2. The system presents all of the buyer purchase history that performed in all stores, which 
-                         connected to user-name: \"Israel\".    
-          3. Else:
-                      1. The system presents an error message accordingly.
-3. If the Administrator selects "view store purchase history from all buyers": 
-          1. The Administrator selects store with store-name: \"store1\". 
-          2. If the system check shows that store with store-name: \"store1\" exists:
-                      1. The system gets (from the database) all of the store purchase history from all buyers, which 
-                         connected to store-name: \"store1\".
-                      2. The system presents all of the store purchase history from all buyers, which connected to store- 
-                         name: \"store1\". 
-          3. Else: 
-                      1. The system presents an error message accordingly.
+### Actions:
+![uc6 44444](https://user-images.githubusercontent.com/37290904/77231162-eb4fbe80-6ba1-11ea-9840-3c57bac2b057.jpg)
+
 
 ### Acceptance Tests Ucs (positive and negative):
 ![uc6 4](https://user-images.githubusercontent.com/37290904/77230819-ac206e00-6b9f-11ea-81dc-74947b71399f.jpg)
