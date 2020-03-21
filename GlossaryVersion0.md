@@ -108,7 +108,7 @@ become familiar with the [system](GlossaryVersion0#trading-system-management).
 **<h4 id="seller"> Seller: </h4>** a [system user](GlossaryVersion0#user-type) who contact
 the [buyer](GlossaryVersion0#buyer)s and helps them during the purchase.
 
-**<h4> Seller store manager: </h4>**
+**<h4 id="seller-store-manager"> Seller store manager: </h4>**
 a [system user](GlossaryVersion0#user-type) who was appointed by the [seller store
 owner](GlossaryVersion0#seller-store-owne) that gave him administrative privileges.
 
