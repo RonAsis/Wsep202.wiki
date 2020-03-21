@@ -148,7 +148,7 @@ represent different entities (roles) in the [trading system](#TradingSystemManag
 manager](#SellerStoreManager) or [seller store
 owner](#SellerStoreOwner)[)]{.underline}, [buyers](#Buyer) ([buyer
 registered manager](#BuyerRegisteredUser), [guest](#Guest)) and
-[managers (administrator)](#administrator). Each [user](#BaseUser) can
+[managers (administrator)](GlossaryVersion0#administrator). Each [user](#BaseUser) can
 represent more than one role at any moment.
 
 <h4 id="trading-system-management"> Trading system management: </h4>
