@@ -11,26 +11,20 @@ Actors: Buyer, external charging system.
 ## Postconditions:
 1. The system returns a receipt for the purchased item. 
 
-## MSS:
+## Actions:
 1. The buyer enters the system.
 2. The buyer finds the product that he wants.
 3. The buyer clicks on purchase option and enters credit card information.
 4. The system receives a purchase request.
 5. The system pass the request to the external system.
 6. The external system pass the request to the charging system.
-7. The charging system confirms the purchase and sends to the external system the confirmation.
-8. The external system send the confirmation to the trading system.
-9. The trading system creates a receipt and sends it back to the buyer.
-
-## Alternative Scenarios:
-
-7.a. The purchase was declined.
-
-7.b. The charging system sends to the external system a rejection message.
-
-7.c. The external system sends to the trading system the rejection message.
-
-7.d. The trading system sends to buyer the rejection message.
+7. if the charging system confirms the purchase and sends to the external system the confirmation.
+   1. The external system send the confirmation to the trading system.
+   2. The trading system creates a receipt and sends it back to the buyer.
+8. else
+   1. The charging system sends to the external system a rejection message.
+   2. The external system sends to the trading system the rejection message.
+   3. The trading system sends to buyer the rejection message.  
 
 ## Acceptance Tests Ucs (positive and negative)
 1. Data: The buyer picked an item to buy-> inserts credit card information.
