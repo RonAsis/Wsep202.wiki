@@ -2,35 +2,35 @@
 
 Description: Calling an external system by transferring transaction information to this system and obtaining confirmation that the charging was successful.	
 
-Actors: Buyer, external charging system.
+Actors: user, external charging system.
 
 ## Preconditions:
-1. The buyer need to purchase a product.
+1. The user need to purchase a product.
 2. There is a charging system connected to the treading system.
 
 ## Postconditions:
 1. The system returns a receipt for the purchased item. 
 
 ## Actions:
-1. The buyer finds the product that he wants.
-2. The buyer clicks on purchase option and enters credit card information.
+1. The user finds the product that he wants.
+2. The user clicks on purchase option and enters credit card information.
 3. The system receives a purchase request.
 4. The system pass the request to the external system.
 5. The external system pass the request to the charging system.
 6. if the charging system confirms the purchase and sends to the external system the confirmation.
    1. The external system send the confirmation to the trading system.
-   2. The trading system creates a receipt and sends it back to the buyer.
+   2. The trading system creates a receipt and sends it back to the user.
 7. else
    1. The charging system sends to the external system a rejection message.
    2. The external system sends to the trading system the rejection message.
-   3. The trading system sends to buyer the rejection message.  
+   3. The trading system sends to user the rejection message.  
 
 ## Acceptance Tests Ucs (positive and negative)
-1. Data: The buyer picked an item to buy-> inserts credit card information.
-Expected Result: Success: buyer will get a receipt.
+1. Data: The user picked an item to buy-> inserts credit card information.
+Expected Result: Success: user will get a receipt.
 
-2. Data: The buyer picked an item to buy->inserts incorrect credit card information.
-Expected Result: Failure: buyer will get a rejection message.
+2. Data: The user picked an item to buy->inserts incorrect credit card information.
+Expected Result: Failure: user will get a rejection message.
 
 ## Sequence diagram:
 
