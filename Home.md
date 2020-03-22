@@ -18,21 +18,21 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary---Version-0)
 
-* [Functional Requirements - System](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-1.1-version-0)
+* [Use Case - System](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-1.1-version-0)
 
-* [Functional Requirements - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/Use-cases-of-Guest-Buyer---Version-0)
+* [Use Case - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/Use-cases-of-Guest-Buyer---Version-0)
 
-* Functional Requirements - Buyer Subscription
+* Use Case - Buyer Subscription
 
-* [Functional Requirements - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner---ALL-UC,-version-0)
+* [Use Case - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner---ALL-UC,-version-0)
 
-* [Functional Requirements - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
+* [Use Case - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
 
-* [Functional Requirements - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
+* [Use Case - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
 
-* [Functional Requirements - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
+* [Use Case - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
 
-* Functional Requirements - Money collection system
+* Use Case - Money collection system
 
 * [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0)
   
