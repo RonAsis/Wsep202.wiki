@@ -34,4 +34,4 @@ to do this action:  <br>
 ![uc5 1](https://user-images.githubusercontent.com/37290904/77230643-53040a80-6b9e-11ea-85ef-b8ec8aa3a3f0.jpg)
 
 ### System sequence diagram:
-![5 1](https://user-images.githubusercontent.com/37290904/77230651-6adb8e80-6b9e-11ea-8a31-13cd42879479.png)
+![plantuml (4)](https://user-images.githubusercontent.com/37290904/77371246-8b0c7880-6d6b-11ea-947d-b99c224ac4f4.png)
