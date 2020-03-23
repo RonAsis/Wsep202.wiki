@@ -28,7 +28,7 @@
 6. If the selectedProduct is not exist in the system:
    1. The system indicates that the the proccess for watching of selectedProduct's information failed.
 
-![](![AT2 4 2](https://user-images.githubusercontent.com/37221013/77334784-efa8e280-6d2d-11ea-9acb-9049f5023fd4.png))
+![AT2 4 2](https://user-images.githubusercontent.com/37221013/77334784-efa8e280-6d2d-11ea-9acb-9049f5023fd4.png)
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/RP51Yy8m48NlyolcvWfQSF7KWmYUX8KLnDEoXp6POY1DIZBjhl_UQ5E5riiCFDvxty1ier2GjhO0r8ftRNtc04tIZ38DES5J70d7QnIk0G9Nw3iE3yUYLqiyxT3v0Z-BTR42Kc8w4kvBxcEvmS7vHw8kt-uGl6wLn8_8bfMmFeeFF7zbCwzVorHmxocnoRal4wNC9J-_e7aSVClDWRsh_1ESjIcQhE1W6hZ8_maykMhKDOje4WBOHWR4iRiYOvD16qLYl4kEwVdiD6pJI3-w0G00.png)
