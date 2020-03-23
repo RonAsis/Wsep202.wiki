@@ -1,7 +1,7 @@
 # General
 In this documentation we go to present the Architecture Design of Tradition System.
 
-![Architecture Diagram - Trading System](https://user-images.githubusercontent.com/37269047/77092663-a9444280-6a12-11ea-9b90-59f1c8f3a065.jpg)
+![Architecture Diagram - Trading System (1)](https://user-images.githubusercontent.com/37269047/77289247-45f03400-6ce2-11ea-9d86-f5bc73b282eb.jp
 
 The Architecture divide into Two Layers:
 
