@@ -31,7 +31,7 @@ to do this action:  <br>
              1. The system presents an error message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc5 1](https://user-images.githubusercontent.com/37290904/77230643-53040a80-6b9e-11ea-85ef-b8ec8aa3a3f0.jpg)
+![uc5 1](https://user-images.githubusercontent.com/37290904/77371568-459c7b00-6d6c-11ea-9ebb-9505bc816a22.jpg)
 
 ### System sequence diagram:
 ![plantuml (4)](https://user-images.githubusercontent.com/37290904/77371246-8b0c7880-6d6b-11ea-947d-b99c224ac4f4.png)
