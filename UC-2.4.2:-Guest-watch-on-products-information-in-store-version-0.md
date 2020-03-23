@@ -2,7 +2,7 @@
 
 ## UC 2.4: Guest information watch
 
-### UC 2.4.1: Guest watch on stores information
+### UC 2.4.2: Guest watch on stores information
 
 ### Description: A Guest can watch on products information in stores.
 
