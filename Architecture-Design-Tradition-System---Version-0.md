@@ -73,13 +73,17 @@ This is the manager of the system.
 * registration to system.
 * remove user
 
+External Systems
 ### Security 
 This is responsible for security of secret details of the user:
 * Encrypt the password.
 * Card details.
-* open new store.
-* close store.
-* Get all the products according by the user requirement.
+
+### Charge System
+This is responsible to charge the user card.
+
+### Supply System
+This is responsible on the supply of the system
 
 ## Facades
 The purpose of these is to enable communication with components. 
