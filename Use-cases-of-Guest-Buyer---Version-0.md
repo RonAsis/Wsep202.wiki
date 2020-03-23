@@ -33,7 +33,7 @@
 
 
 ### System sequence diagram:
-![](https://plantuml-server.kkeisuke.app/png/XPBD3e8m48JlVOfwWuClOA91O-9TuybJXOasASMqMmrlxmfL1Fovb6GxytLdGkP9EGgb4K85gcmeZt3YmZETwuko93S1ddgJNUq9fL0vwQiYH4LpokaYNizay72p-GqchqeaQQUF_lRpPiWT-BhXV9NBAHiQINoWVRp0KFvpqfeELSToE6bMkMGPw0pBMHNfogv1IXkV2Yd_nVr76Auppg_zDZ9GV2XWd4WeGtBoRkCzlzIw2ZNSKrZikRhaqLylMSI-68EgUmWq3DQEruBna9-tweWs62DW2v7nmV_V7G00.png)
+![](https://plantuml-server.kkeisuke.app/svg/TL913i8m3Blt5UMs7VW04cWW9EuW7b0s2ofr7MfJq7vF60MsTRiaLM8xJjJ2at8KQYE42jJOK5_Wn9rhkjHtPKaU0ZmDAgVM4sgXIj8FHOY8Bihb9hPNCdYurVe9KpOriloFZ_nFwX5A1svtEhDmkMH21ua3FiChZE5f9NNeSDNySjasq0sM5rIa6xi7AMryQY6rhFqnQg2Qy3nXGXcIYpvDI3bpYLreuRx0wipRPk-LSsQCPNyQe-iC9D1fC3Qr1UCXfrtz5MqmHi1Mek30N-O5.png)
 
 ## Use Case 2.3: Guest login
 
@@ -64,7 +64,8 @@
 
 
 ### System sequence diagram:
-![](https://plantuml-server.kkeisuke.app/png/ZP712i8m38RlUOfucmTVOA0C4RmhdZpLDPP0rqcR2djxopQSsthmqfQ_-R_yQQiWoajiB82AqhhOFCZ3AsbSyqivmNEa83FbsWMX1k3UxWx3TOcsDUmArkI4dnqxSo9HRCCML2tyLa8Zg5-JRu2K60FvSl-7VUmwR3y03XSodCwUTB6krxHKG5cPkG1nHJKanzYHdwfkAMWs8UAomvStlKy_PeQOoKSs46xo0IUWYzO2EPqRi4fw-j8F.png)
+![](https://plantuml-server.kkeisuke.app/svg/RP512iCW54JtdiBkqaKl46W9fT1zImzWurG-61FqMyZjAwaqJU96PPp_dC4ciF8SEok4Yjoxs3tXnP0qQcbGZkKr8l12kO-1qOaqqJAz5IDxflLmolUrZ06-FjhUaAj8mp6zHdBc0bPamtuUpy3lzWUWS8EXTFRGrTQliLQ4ihoO4b9kg0PyZYFyx7gaeCM4KgvV-F4ISEgRQnQ8XNom0N9N3ZW3NRHMmEbImIRfwRS-.png)
+
 ## Use Case 2.4: Guest Browsing
 
 ### Description: A guest can watch on information of stores and their products.
