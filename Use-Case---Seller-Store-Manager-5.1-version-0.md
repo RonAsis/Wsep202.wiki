@@ -8,7 +8,7 @@ accordance with the permissions granted to him by the store owner who
 appointed him.
 
 ### Actors: 
-SellerStoreManager.
+SellerStoreManager, Trading system.
 
 ### Pre-conditions:
 The current user logged to the system as a SellerStoreManager.
