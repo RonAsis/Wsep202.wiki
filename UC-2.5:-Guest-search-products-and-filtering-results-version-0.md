@@ -14,8 +14,8 @@
 
 [UC 2.5.2.1: filter by price range](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.1:-filter-by-price-range-version-0)
 
-UC 2.5.2.2: filter by product rank
+[UC 2.5.2.2: filter by product rank](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.2:-filter-by-product-rank-version-0)
 
-UC 2.5.2.3: filter by category
+[UC 2.5.2.3: filter by category](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.3:-filter-by-category-version-0)
 
-UC 2.5.2.4: filter by store rank
+[UC 2.5.2.4: filter by store rank](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.4:-filter-by-store-rank-version-0)
