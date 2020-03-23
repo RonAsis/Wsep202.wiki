@@ -121,7 +121,7 @@ user](Glossary-Version-0#user-type) that opened a [store](#Store) and became a
 [seller](Glossary-Version-0#seller) who owns the [store](Glossary-Version-0#store).
 
 **<h4 id="shopping-bag"> Shopping bag: </h4>**
-a collection of [product](Glossary-Version-0#product)s from one [store](Glossary-Version-0#store).
+a collection of [product](Glossary-Version-0#product)s from one [store](Glossary-Version-0#store) that is connected to one [buyer](Glossary-Version-0#buyer).
 
 **<h4> Shopping Cart: </h4>** a collection (owned by the [buyer](Glossary-Version-0#buyer)) of all
 [buyer\'s](Glossary-Version-0#buyer) [shopping bag](Glossary-Version-0#shopping-bag)s that were constructed
