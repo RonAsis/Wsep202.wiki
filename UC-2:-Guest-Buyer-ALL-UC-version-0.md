@@ -2,7 +2,7 @@
 
 [UC 2.2: Guest registration](https://github.com/RonAsis/Wsep202/wiki/UC-2.2:-Guest-registration-version-0)
 
-[UC 2.3: Guest login](https://github.com/RonAsis/Wsep202/wiki/UC-2.3:-Guest-login)
+[UC 2.3: Guest login](https://github.com/RonAsis/Wsep202/wiki/UC-2.3:-Guest-login-version-0)
 
 [UC 2.4: Guest browsing](https://github.com/RonAsis/Wsep202/wiki/UC-2.4:-Guest-browsing)
 
