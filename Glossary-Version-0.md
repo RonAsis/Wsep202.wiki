@@ -109,6 +109,14 @@ the required manner for searching [product](Glossary-Version-0#product)s in the 
 An actual value in a  values set of certain [search type](Glossary-Version-0#search-type). 
 For example: iphone11 as name/ phones as categoty/ laptop as a keyword.
 
+**<h4> Security system: </h4>** type of [external service
+system](Glossary-Version-0#external-service-management) that responsible for ensuring that a
+subscriber\'s communication with the [system](Glossary-Version-0#trading-system-management)
+is secure and not exposed to the environment, the privacy of the
+[users](Glossary-Version-0#user-type) (passwords are not exposed to [system
+users](Glossary-Version-0#user-type) and cannot be recovered, encryption of personal
+information (ex. password) and protection of [user](Glossary-Version-0#user-type) privacy).
+
 **<h4 id="seller"> Seller: </h4>** a [system user](Glossary-Version-0#user-type) who contact
 the [buyer](Glossary-Version-0#buyer)s and helps them during the purchase.
 
@@ -159,13 +167,6 @@ completion,..).
 
 **<h4> User management: </h4>** responsible for all issues related to
 [user](Glossary-Version-0#user-type) management.
-
-**<h4> User security: </h4>** a class that is responsible for ensuring that a
-subscriber\'s communication with the [system](Glossary-Version-0#trading-system-management)
-is secure and not exposed to the environment, the privacy of the
-[users](Glossary-Version-0#user-type) (passwords are not exposed to [system
-users](Glossary-Version-0#user-type) and cannot be recovered, encryption of personal
-information (ex. password) and protection of [user](Glossary-Version-0#user-type) privacy).
 
 **<h4 id="visible-discount"> Visible discount: </h4>**
 a type of possible discount. Consists of discount duration and discount percentage. During
