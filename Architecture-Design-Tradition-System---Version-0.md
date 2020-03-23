@@ -1,7 +1,7 @@
 # General
 In this documentation we go to present the Architecture Design of Tradition System.
 
-![Architecture Diagram - Trading System (1)](https://user-images.githubusercontent.com/37269047/77289318-69b37a00-6ce2-11ea-86af-67e377ec3064.jpg)
+![Architecture Diagram - Trading System (1) (1) (1)](https://user-images.githubusercontent.com/37269047/77307668-587a6580-6d02-11ea-917f-ca3ff040d8b8.jpg)
 
 The Architecture divide into Two Layers:
 
@@ -61,11 +61,8 @@ the rule of this service its to take care with all the operations that the Tradi
 ## Domain Layer
 In this Layer you can found all the functional of the server.
 
-This Layer divide into 3 main packages parts:
+This Layer divide into 1 component parts:
 * Trading System Management
-* User Management
-* Store Management
-* User Security 
 
 ### Trading System Management
 This is the manager of the system.
@@ -73,29 +70,16 @@ This is the manager of the system.
 * Its the center of the system.
 * All purchases are managed from here.
 * its responsible for manage all requests and responses from external systems.
-
-### User Management
-This is the manager of all the operation that can do with the user:
 * registration to system.
-* Switch to another user type.
 * remove user
-* edit user details.
-* reset password.
 
 ### Security 
 This is responsible for security of secret details of the user:
 * Encrypt the password.
 * Card details.
-
-### Store Management
-
-This responsible of the management of all stores:
 * open new store.
 * close store.
 * Get all the products according by the user requirement.
-
-### Policy
-This responsible of the management of creation and update of store policy.
 
 ## Facades
 The purpose of these is to enable communication with components. 
@@ -103,18 +87,3 @@ Its use as API to the components.
 
 ### The Facades
 * **TradingSystemFacade** - Used to allow communication with the component TradingSystemManagement.
-* **UserFacade** - Used to allow communication with the component UserManagement.
-* **StoreFacade** - Used to allow communication with the component StoreManagement.
-* **PolicyFacade** - Used to allow communication with the component Policy.
-* **SecurityFacade** - Used to allow communication with the component Security.
-
-## The Dependencies:
-1. **TradingSystemManagement to UserManagement** : One-way dependency.
-2. **UserManagement to StoreManagement** : One-way dependency.
-3. **StoreManagement to Policy** : One-way dependency.
-4. **Policy to UserManagement** : One-way dependency.
-5. **TradingSystemManagement to Security** : One-way dependency.
-6. **TradingSystemManagement to Supply System** : Two-way dependency.
-7. **TradingSystemManagement to Charge System** : Two-way dependency.
-8. **TradingSystemManagement, UserManagement, StoreManagement to UserManagement** : One-way dependency.
-
