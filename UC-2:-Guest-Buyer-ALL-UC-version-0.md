@@ -4,7 +4,7 @@
 
 [UC 2.3: Guest login](https://github.com/RonAsis/Wsep202/wiki/UC-2.3:-Guest-login-version-0)
 
-[UC 2.4: Guest browsing](https://github.com/RonAsis/Wsep202/wiki/UC-2.4:-Guest-browsing)
+[UC 2.4: Guest browsing](https://github.com/RonAsis/Wsep202/wiki/UC-2.4:-Guest-browsing-version-0)
 
 [UC 2.5: Guest search and filtering](https://github.com/RonAsis/Wsep202/wiki/UC-2.5:-Guest-search-and-filtering)
 
