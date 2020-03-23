@@ -33,7 +33,7 @@
 
 
 ### System sequence diagram:
-![](https://plantuml-server.kkeisuke.app/svg/TL913i8m3Blt5UMs7VW04cWW9EuW7b0s2ofr7MfJq7vF60MsTRiaLM8xJjJ2at8KQYE42jJOK5_Wn9rhkjHtPKaU0ZmDAgVM4sgXIj8FHOY8Bihb9hPNCdYurVe9KpOriloFZ_nFwX5A1svtEhDmkMH21ua3FiChZE5f9NNeSDNySjasq0sM5rIa6xi7AMryQY6rhFqnQg2Qy3nXGXcIYpvDI3bpYLreuRx0wipRPk-LSsQCPNyQe-iC9D1fC3Qr1UCXfrtz5MqmHi1Mek30N-O5.png)
+![](https://plantuml-server.kkeisuke.app/png/TLB1Ri8m3BtdAx9REV03I4nbchJx41yGqWUBbAOeTZRnztXjeD2q5pkottj-jb8JcyYfzKgPn5r8xH5HNQJchBkOmFehWVYbihyIerN6ilirZ8peerw_v_P69qBSRF_WRTUYMetup1_I4y56IBlNMOJhjH1wI1um36ymXPULqc74sSahLhl4FmYoe67NXK-mSPvA2wLbHzzP0ysCvnaJnhD-UwOfhHSkyP6kY7TWSv1jg_-LLyAOoZuqnkjGiXP4qYfTm1Fql8bHu2H7K0YDgYN83xa1.png)
 
 ## Use Case 2.3: Guest login
 
