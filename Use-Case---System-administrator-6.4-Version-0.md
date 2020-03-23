@@ -26,4 +26,4 @@ Store name: store1
 ![uc6 4](https://user-images.githubusercontent.com/37290904/77230819-ac206e00-6b9f-11ea-81dc-74947b71399f.jpg)
 
 ### System sequence diagram:
-![6 4](https://user-images.githubusercontent.com/37290904/77230823-bb9fb700-6b9f-11ea-97d5-40b758599c63.png)
+![plantuml (5)](https://user-images.githubusercontent.com/37290904/77372122-a1b3cf00-6d6d-11ea-9209-c256d3d94693.png)
