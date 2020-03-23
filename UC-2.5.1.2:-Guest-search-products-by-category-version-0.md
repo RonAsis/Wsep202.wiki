@@ -12,7 +12,7 @@
 ### Actors: Guest.
 
 ### Preconditions: 
-None.
+1. There is at least one category saved in the system and related to some product.
 
 ### Postconditions:
 1. Products categorized as in the entered category are displayed.
