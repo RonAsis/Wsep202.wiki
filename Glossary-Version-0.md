@@ -74,9 +74,6 @@ price and sale period. [Subscribers](Glossary-Version-0#buyer-registered-user) p
 chances of winning the [product](Glossary-Version-0#product). The winner of the lottery
 gets the [product](Glossary-Version-0#product).
 
-**<h4> Manager permission: </h4>** options for managing permissions granted to a
-[store manager](Glossary-Version-0#seller-store-manager).
-
 **<h4 id="policy"> Policy: </h4>** contains various rules regarding purchase or discount rules.
 
 **<h4 id="product"> Product: </h4>**
@@ -135,6 +132,9 @@ a space that allows the [seller](Glossary-Version-0#seller) to interact with the
 
 **<h4> Store management: </h4>** responsible for all issues related to
 [store](Glossary-Version-0#store) management.
+
+**<h4> Store permission: </h4>** options for managing permissions granted to a
+[store manager](Glossary-Version-0#seller-store-manager).
 
 **<h4> Supply system: </h4>** type of [external service
 system](Glossary-Version-0#external-service-management) who receive the package details and
