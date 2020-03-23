@@ -8,7 +8,7 @@
 
 [UC 2.5.1.2: Guest search products by category](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.2:-Guest-search-products-by-category-version-0)
 
-[UC 2.5.1.3: Guest search product by keyword](https://github.com/RonAsis/Wsep202/wiki/Guest-search-product-by-keyword-version-0)
+[UC 2.5.1.3: Guest search product by keyword](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.3:-Guest-search-product-by-keyword-version-0)
 
 ### UC 2.5.2: Guest filter results
 
