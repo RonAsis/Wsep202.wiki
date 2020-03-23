@@ -10,6 +10,6 @@
 
 [UC 2.6: Guest save in shopping bag](https://github.com/RonAsis/Wsep202/wiki/UC-2.6:-Guest-save-in-shopping-bag-version-0)
 
-[UC 2.7: Guest watch and edit shopping cart](https://github.com/RonAsis/Wsep202/wiki/UC-2.7:-Guest-watch-and-edit-shopping-cart)
+[UC 2.7: Guest watch and edit shopping cart](https://github.com/RonAsis/Wsep202/wiki/UC-2.7:-Guest-watch-and-edit-shopping-cart-version-0)
 
-[UC 2.8: Guest purchase products](https://github.com/RonAsis/Wsep202/wiki/UC-2.8:-Guest-purchase-products)
+[UC 2.8: Guest purchase products](https://github.com/RonAsis/Wsep202/wiki/UC-2.8:-Guest-purchase-products-version-0)
