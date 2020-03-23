@@ -26,7 +26,7 @@
 6. If the selectedStore is not exist in the system:
    1. The system indicates that the the proccess for watching of selectedStore's information failed.
 
-![](![AT2 4 1](https://user-images.githubusercontent.com/37221013/77329498-b91b9980-6d26-11ea-934d-cf93671dccb9.png))
+![AT2 4 1](https://user-images.githubusercontent.com/37221013/77329678-fbdd7180-6d26-11ea-90ff-0b95400e2d63.png)
 
 ### System sequence diagram:
 
