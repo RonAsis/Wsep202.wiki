@@ -27,8 +27,8 @@
 
 ### Acceptance Tests UC (positive and negative):
 
-![AT2 2](https://user-images.githubusercontent.com/37221013/77321280-9d11fb00-6d1a-11ea-842e-f8e534bd1cef.png)
+![AT2 2Fixed](https://user-images.githubusercontent.com/37221013/77434714-f432d100-6de9-11ea-8508-c5d57db5c4d1.png)
 
 
 ### System sequence diagram:
-![](https://plantuml-server.kkeisuke.app/png/RP113i8W44Ntd89bNVG2JJGrCV40nWCWJ9K4QCFCQ7fxfvROfErcW9d_-1zQ99E9Or3ACFM9umEo6gJdhHzC8dt7LUCs8a5Knf9_6u9PC1LTdygmqIpdvlY1OFi8rM5H5tfUT2t8X1RWoe2a7ApLc-ipFBtiSdLcUa6IR8Pydov0nWVSsidh0lqy_YWuZMmj87OSmgXqqIwHobWcsqGG4FGEqud_Ff2SQgN8Lty1.png)
+![](https://plantuml-server.kkeisuke.app/png/RKzB2i903Dtd55dgeXVeGYfu0_40SPhgm7HQ9edGspU3BK9nauJtoKiwKIfgOm8WqodR-EG2isCnn9couaCEm7qHvH4eQFoGybS0K1isburkiV0h-bHELzCtPxUJnYdVM2acEV_yspu_82bQtR9RkKUn45Xai9GMm4tRU4oDQtVQ6U0aZ7yaWySvtFCna7CFdHT_VWK0.png)
