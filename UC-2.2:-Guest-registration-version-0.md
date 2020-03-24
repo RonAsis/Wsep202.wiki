@@ -25,6 +25,7 @@
 6. If there is such already registered user with the same details:
    1.  The system shows a fail indication.
 
+### Acceptance Tests UC (positive and negative):
 
 ![AT2 2](https://user-images.githubusercontent.com/37221013/77321280-9d11fb00-6d1a-11ea-842e-f8e534bd1cef.png)
 
