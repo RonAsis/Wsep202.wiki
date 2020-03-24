@@ -2,7 +2,7 @@
 
 ## UC 2.2: Guest registration
 
-### Description: A guest can register to the system by inserting authentication details* and password.
+### Description: A guest can register to the system by inserting authentication details*.
 
 ### Actors: User
 
@@ -10,7 +10,7 @@
 1. The user is a Guest in the system.
 
 ### Postconditions:
-1. The User authentication details and password are saved successfully in the system.
+1. The User authentication details are saved successfully in the system.
 2. The system shows a proper success indication
 ### Parameters: authentication details.
 
