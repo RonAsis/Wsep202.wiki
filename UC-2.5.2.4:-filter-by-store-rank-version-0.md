@@ -17,7 +17,8 @@
 ### Postconditions:
 1. All products in the results list that accepted by UC 2.5.1, which their related store's rank is equal to the entered rank are displayed and only them.
 
-### Parameters: rank - The store rank that the user entered to filter products by.
+### Parameters:
+ rank - The store rank that the user entered to filter products by.
 
 ### Actions:
 1. The Guest ask to filter products by store rank.
