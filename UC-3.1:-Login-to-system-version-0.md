@@ -1,4 +1,4 @@
-# Use cases: seller store owner.
+# Use cases: buyer registered.
 ##  UC 3.1: Login to system
 
 ## Description: 
