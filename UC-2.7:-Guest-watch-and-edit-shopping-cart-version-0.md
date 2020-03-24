@@ -1,3 +1,33 @@
 # Guest Buyer use case
 
 ## UC 2.7: Guest watch and edit shopping cart
+
+### Description: A guest should be able to watch and edit his Shopping Cart.
+
+### Actors: Guest.
+
+### Preconditions: 
+1. The Shopping Cart is not empty.
+
+### Postconditions:
+1. The removed product is no longer in the Shopping Cart and in the Shopping Bag of the store it belongs to.
+
+### Parameters: selectedProduct - The product the user request to remove from the Shopping Cart.
+
+### Actions:
+1. The Guest enter the Shopping Cart.
+2. The system returns a list of all the products in the cart.
+3. The Guest ask to remove selectedProduct from the Shopping Cart.
+4. If selectedProduct is one of the products list inside the shopping cart:
+   1. The system removes selectedProduct from the shopping cart.
+   2. The system removes selectedProduct from the shopping bag it belongs to.
+   3. The system show indication that the selectedProduct removed successfully.
+5. If selectedProduct is not in the products list inside the shopping cart:
+   1. The system shows indication that it failed to remove selectedProduct.
+
+### Acceptance Tests UC (positive and negative):
+
+![AT2 7](https://user-images.githubusercontent.com/37221013/77431053-d747cf00-6de4-11ea-8c74-136455d5e020.png)
+
+### System sequence diagram:
+
