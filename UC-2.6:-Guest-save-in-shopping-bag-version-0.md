@@ -24,7 +24,7 @@
    1. The system ask the user to enter the requested quantity of the product to add into the shopping bag.
    2. The user enter the quantity to add.
    3. The system validates the entered quantity.
-   4. If the quantity is valid:
+   4. If the quantity is valid (quantity is a number smaller than amount in stock):
       1. The system adds amount of quantity items of the selectedProduct into the shopping bag.
       2. The system updates the bag inside the shopping cart with the added selectedProduct.
       3. The system indicate that the selectedProduct was successfully added to the shopping bag.
@@ -33,8 +33,11 @@
 4. If the product is not available in the store’s stock:
    1. The system indicates that the product is not available in store's stock so process failed.
 
-![](https://user-images.githubusercontent.com/37221013/77194745-29d57280-6ae9-11ea-874c-df79c686d35b.png)
+### Acceptance Tests UC (positive and negative):
+
+
+![AT2 6](https://user-images.githubusercontent.com/37221013/77425592-a616d100-6ddb-11ea-9827-14adb6572751.png)
 
 
 ### System sequence diagram: 
-![](https://plantuml-server.kkeisuke.app/png/ZPB1IWCn48RlUOhnreBs8FIoe1HBaOA7GlKa7a8osuPkavYPBFRjdUu6hRRYGaY6V_9_aqao8zQ9yxvHKLPdNDIUuJ4ZiVeXhG_4k5SgOGsXnTJlkUxbYl0zepS8eOQNEVWmWTl9L6d3hjMC1TZDD_U5LO6szZaywCqefc2pONfonA_kRQm0lgobC9JWnEveyI66fLzpCBlgpcpHx9RrgeSLUHZRuhcc6uPY1kU1ZZIHBno4T8jIRXjYT7xpHqF3olx3dikB38KNbB2wUw-0KqPrgLDi2E5gzBlP7dpIyJUgrcBfqkSyXTvAwZXc4ihV-WG0.png)
+![](https://plantuml-server.kkeisuke.app/png/VL112W8n3Bpd5Jagh7iGJnv4z0E2-e3OHYbssxL95_oztMLLMCHB83EJp2HRKKgQ6m-KDORSN3W16NKTAUDPIjSMWJEkfQ1uV8fo0ucl63jEWw0QqJMUznXYZSjwLI-Xft2n-P1axIdkw3PxvBB9wRCIzcoKxI55cutElxwZ3P1NdAZGXIbKYyR4VJLtf63nxO1Ei2FlBE2u4XSbKPziZPADOH5WB_oBlvBpmC62vMcklyXmDspBPFdg2m00.png)
