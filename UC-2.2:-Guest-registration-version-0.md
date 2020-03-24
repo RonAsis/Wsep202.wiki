@@ -4,10 +4,10 @@
 
 ### Description: A guest can register to the system by inserting authentication details* and password.
 
-### Actors: Guest
+### Actors: User
 
 ### Preconditions: 
-None.
+1. The user is connected to the system.
 
 ### Postconditions:
 1. The Guest authentication details and password are saved successfully in the system.
