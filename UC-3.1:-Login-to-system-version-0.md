@@ -1,8 +1,11 @@
-# UC 3.1: Login to system
+# Use cases: seller store owner.
+##  UC 3.1: Login to system
 
-Description: A registered consumer can login to the trading system identically: login to the system using identifying information and password. When successful user login is completed the user will be identified as a subscription buyer.
+## Description: 
+A registered consumer can login to the trading system identically: login to the system using identifying information and password. When successful user login is completed the user will be identified as a subscription buyer.
 
-Actors: Registered user.
+## Actors: 
+Registered user.
 
 ## Preconditions:
 1. The system is started up successfully and home page of the System is displayed.
