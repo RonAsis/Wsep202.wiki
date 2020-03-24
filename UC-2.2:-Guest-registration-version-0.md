@@ -7,7 +7,8 @@
 ### Actors: User
 
 ### Preconditions: 
-1. The user is connected to the system.
+1. The user is a Guest in the system.
+   (Guest 
 
 ### Postconditions:
 1. The Guest authentication details and password are saved successfully in the system.
