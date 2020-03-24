@@ -48,7 +48,7 @@ rank, category, [store](Glossary-Version-0#store) rank, etc.).
 
 **<h4 id="filter-value"> Filter value: </h4>** the actual [product](Glossary-Version-0#product) the [user](Glossary-Version-0#user-type) wishes to search for.
 
-**<h4 id="guest"> Guest: </h4>** a [system user](Glossary-Version-0#user-type) who is not [register](Glossary-Version-0#register) to the [trading system](Glossary-Version-0#trading-system-management) but can visit it.
+**<h4 id="guest"> Guest: </h4>** a [system user](Glossary-Version-0#user-type) who is not [registered](Glossary-Version-0#register) to the [trading system](Glossary-Version-0#trading-system-management) but can visit it.
 
 **<h4 id="hidden-discount"> Hidden discount: </h4>** a type of possible
 discount. Consists of discount duration, discount percentage and
