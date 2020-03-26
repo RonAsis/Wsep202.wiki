@@ -1,5 +1,5 @@
 # General
-In this documentation we go to present the Architecture Design of Tradition System.
+In this documentation we go to present the Architecture Design of Trading System.
 
 ![Architecture Diagram - Trading System (1) (1) (1)](https://user-images.githubusercontent.com/37269047/77307668-587a6580-6d02-11ea-917f-ca3ff040d8b8.jpg)
 
