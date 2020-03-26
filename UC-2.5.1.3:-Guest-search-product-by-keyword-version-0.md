@@ -31,7 +31,10 @@ None.
 7. If there is no such related products to the entered keyword:
    1. The system  indicate about fail of the search.
 
-![AT2 5 1 3](https://user-images.githubusercontent.com/37221013/77365346-a1600780-6d5e-11ea-992e-0c68a27718dc.png)
+### Acceptance Tests UC (positive and negative):
+
+![2 5 1 3](https://user-images.githubusercontent.com/37221013/77664275-bfa84c00-6f86-11ea-82e9-368ae05dda3e.png)
+
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/RP312i8m38RlVOeSzR0Ns466Lpq8uab4OfjXS6j7aofxUplM8Gml8VdpVqb88ufHKzyPWqc3J_s3eXconfO7z0eNMGddKPJwxBVARrIQ7MQArQvqQn32Q9_xyK3Z9qItkR_cPFlZoY3i5DgGl8CX1fUiWWrUaRr0OI2qiF062bVbPTFEUi7aoABrQIwkDqET4FonjyWTi7TiKJdux72qlecyCqqE-J5V.png)
