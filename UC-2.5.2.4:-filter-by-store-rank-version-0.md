@@ -34,7 +34,8 @@
 
 ### Acceptance Tests (positive and negative): 
 
-![AT2 5 2 4](https://user-images.githubusercontent.com/37221013/77407667-3266cb00-6dbf-11ea-9b36-648d5f602364.png)
+![2 5 2 4](https://user-images.githubusercontent.com/37221013/77667665-2f203a80-6f8b-11ea-8f23-4961fbb0b399.png)
+
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/VP1H2i9034J_SufyAjWUGAWKJo0L3x1sKoYckx99XDxUNMqHHFmPI9Z7PDAAkgGsCJZJ66owKWBNw_XmIdYHF1N1we3dMPIcFGuZAwNZVDQOg7FXjabPTlSKlVKgsm_-9W0SAmxHWiVLL4k1wm8sJL70nOrLZYgHQn3vqm9r9COAn4A_xC6OWO87JzyN_Dsy-a6RoVo69m00.png)
