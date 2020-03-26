@@ -8,21 +8,21 @@
 
 ### Description: A guest search products by name.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
-None.
+1. The user is a Guest in the system.
 
 ### Postconditions:
-1. Products with the entered name are displayed.
+None.
 
 ### Parameters: _name - a name the user requested to search by
 
 ### Actions:
-1. The Guest ask to search products by name.
+1. The User ask to search products by name.
 2. The system indicates that the search manner is name.
-3. The system ask the Guest to enter a product name.
-4. The Guest enter _name to search.
+3. The system ask the User to enter a product name.
+4. The User enter _name to search.
 5. The system validates the name entered: _name.
 6. If there is a product with the name _name in the system:
    1. The system returns list of the products with the above name.
