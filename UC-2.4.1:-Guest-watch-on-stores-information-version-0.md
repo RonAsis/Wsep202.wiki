@@ -6,15 +6,16 @@
 
 ### Description: A Guest can watch on information of stores.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Precondition:
-1. There are stores in the Trading system.
+1. There are stores in the [Trading system](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-trading-system-management-).
 
 ### Postconditions:
 1. The information of the selected store is displayed by the system.
 
-### Parameters: selectedStore - the store which the user selected to watch over its information.
+### Parameters: 
+1. selectedStore - the store which the user selected to watch over its information.
 
 ### Action:
 1. The Guest ask to watch on stores information.
