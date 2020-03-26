@@ -2,7 +2,9 @@
 
 ## UC 2.7: Guest watch and edit shopping cart
 
-### Description: A guest should be able to watch and edit his Shopping Cart.
+## UC 2.7.2: Guest edit shopping cart
+
+### Description: A guest should be able to remove products from its Shopping Cart.
 
 ### Actors: Guest.
 
