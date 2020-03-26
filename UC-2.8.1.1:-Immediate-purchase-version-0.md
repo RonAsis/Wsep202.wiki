@@ -16,7 +16,7 @@
 3. The immediate purchase is defined in the purchase policy of the stores which the products in the cart belongs to.
 
 ### Postconditions:
-1. The system saved a receipt about the purchase with proper deal details*.
+1. The system saved a receipt about the purchase with proper deal details*****.
 
 ### Parameters: 
 1. paymentDetails - at a purchase, the user gives debit details to charge.
