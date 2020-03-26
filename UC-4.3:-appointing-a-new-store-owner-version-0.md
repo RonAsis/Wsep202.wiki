@@ -8,15 +8,13 @@ yet a store owner), to be another owner of his store. The appointed
 store owner has the same rights as his appointee.
 
 ### Actor: 
-SellerStoreOwner.
+User.
 
 ### Pre-conditions:
 
-1\. The system started up successfully.
+1\. The user that the User appointed, is one of the store’s owners.
 
-2\. The current user is logged to the system as a SellerStoreOwner.
-
-3\. The SellerStoreOwner chose to appoint another owner to his store.
+2\. The appointed store owner has the same rights as his appointee.
 
 ### Parameters: 
 None.
