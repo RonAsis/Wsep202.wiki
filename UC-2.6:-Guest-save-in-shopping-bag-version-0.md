@@ -4,21 +4,21 @@
 
 ### Description: A guest can add products to a bag at a certain visit in a store.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
 1. UC 2.4.2 has been done successfully.
 
 ### Postconditions:
-1. The selected product added successfully into the user's ShoppingBag* of the visited store and to the user's shoppingCart* as well.
+1. The user is a Guest in the system.
+1. The selected product added successfully into the user's [Shopping Bag](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-shopping-bag-) of the visited store and to the user's [shopping Cart](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-shopping-cart-) as well.
 
 ### Parameters: 
-
 1. selectedProduct - the current product which its information returned by UC 2.4.2.
 2. quantity - the amount of selectedProduct items the user request to add into the shopping bag.
 
 ### Actions:
-1. The Guest ask to add the selectedProduct to his shopping bag. 
+1. The user ask to add the selectedProduct to his shopping bag. 
 2. The system checks the amount of selectedProduct in its store's stock.
 3. If the product is available in the store’s stock:
    1. The system ask the user to enter the requested quantity of the product to add into the shopping bag.
