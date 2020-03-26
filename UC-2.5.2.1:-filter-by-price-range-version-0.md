@@ -33,7 +33,8 @@
    1. The system shows an indication about fail of the filter.
 
 
-![AT2 5 2 1](https://user-images.githubusercontent.com/37221013/77399203-9d110a00-6db1-11ea-860c-befda9c12871.png)
+![2 5 2 1](https://user-images.githubusercontent.com/37221013/77664800-67257e80-6f87-11ea-9974-3a9d92e337cd.png)
+
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/VP112i9034NtEKMM2jO3k93Y2Kh5bRY8dLG6CbEPISJUtgbM114tWOJt-4dgh9JKWW2P3j72cHDGf_v6odZ8fPiALblSZravRB3tefnsOvDynot52o-2Zwj0z-N7VC4098hzOD7XDGtEEithw-IXZtYSjHFWp6DLSgQyTmgxPjPQpYOAB9b_uT54WAC3nzyx_9qyZuEwcEK73m00.png)
