@@ -18,7 +18,7 @@ None.
 None.
 
 ### Actions:
-1. The Guest enter the Shopping Cart.
+1. The user enter the Shopping Cart.
 2. The system returns a list of all the products in the cart.
 
 ### Acceptance Tests UC (positive and negative):
