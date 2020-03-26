@@ -6,20 +6,22 @@
 
 ### Description: A guest should be able to remove products from its Shopping Cart.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
-1. The Shopping Cart is not empty.
+1. The user is a Guest in the system.
+2. The Shopping Cart is not empty.
 
 ### Postconditions:
 1. The removed product is no longer in the Shopping Cart and in the Shopping Bag of the store it belongs to.
 
-### Parameters: selectedProduct - The product the user request to remove from the Shopping Cart.
+### Parameters: 
+1. selectedProduct - The product the user request to remove from the Shopping Cart.
 
 ### Actions:
-1. The Guest enter the Shopping Cart.
+1. The user enter the Shopping Cart.
 2. The system returns a list of all the products in the cart.
-3. The Guest ask to remove selectedProduct from the Shopping Cart.
+3. The user ask to remove selectedProduct from the Shopping Cart.
 4. If selectedProduct is one of the products list inside the shopping cart:
    1. The system removes selectedProduct from the shopping cart.
    2. The system removes selectedProduct from the shopping bag it belongs to.
