@@ -33,7 +33,9 @@
    1. The system indicate about fail of the filter process.
 
 ### Acceptance Tests (positive and negative): 
-![AT2 5 2 3](https://user-images.githubusercontent.com/37221013/77403697-490a2380-6db9-11ea-8089-80e9bbeceede.png)
+
+![2 5 2 3](https://user-images.githubusercontent.com/37221013/77667386-c8028600-6f8a-11ea-865d-196999a1b31f.png)
+
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/VP312i8m38RlUOeS5PmF84o6le0uF4jTCncahRI9iBUtqrL1n4j8ml_bJz8aCL7KCHYLuDLTA8BfPBWR8JobN4q1gossOn9o6-m75egxSPyLrn37nRcRizKj1gkTfELdn8i2C2pO1_KMYsXTiBf-Jm2S0Qoou-HS_CWUPkv8ILc0ED4lkLTc86_1qlSIVplFCw79PFx60m00.png)
