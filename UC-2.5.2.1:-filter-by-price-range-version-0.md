@@ -8,22 +8,24 @@
 
 ### Description: A Guest can filter products search results by price range.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
-1. Products are exist in the system and for each there is a related price.
-2. The UC 2.5.1 (search products) is done successfully.
+1. The user is a Guest in the system.
+2. Products are exist in the system and for each there is a related price.
+3. The UC 2.5.1 (search products) is done successfully.
 
 ### Postconditions:
-1. All products in the results list that accepted by UC 2.5.1, which their price stands in between the entered price range, are displayed and only them.
+1. All products in the results list that accepted by UC 2.5.1, which their price stands in between the entered price range, are remained inthe list and only them.
 
-### Parameters: min,max - The minimal and maximal thresholds respectively, for the price range filter.
+### Parameters: 
+1. min,max - The minimal and maximal thresholds respectively, for the price range filter.
 
 ### Actions:
-1. The Guest ask to filter products by price range.
+1. The user ask to filter products by price range.
 2. The system indicates that the filter manner is price range.
-3. The system ask the Guest to enter min and max values for the range.
-4. The Guest enter min and max to filter.
+3. The system ask the user to enter min and max values for the range.
+4. The user enter min and max to filter.
 5. The system check the validity of the entered entered: min, max.
 6. If there are products their price corresponds to the entered range in the system:
    1. The system returns list of the products as above.
