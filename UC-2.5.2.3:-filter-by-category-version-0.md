@@ -8,27 +8,29 @@
 
 ### Description: A Guest can filter products search results by their category.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
+1. The user is a Guest in the system.
 1. Products are exist in the system and for each there is a related category.
 2. The UC 2.5.1 (search products) is done successfully.
 
 ### Postconditions:
-1. All products in the results list that accepted by UC 2.5.1, which their category is equal to the entered category are displayed and only them.
+1. All products in the results list that accepted by UC 2.5.1, which their category is equal to the entered category are remained in the result list and only them.
 
-### Parameters: _category - The product category to filter by.
+### Parameters: 
+1. _category - The product category to filter by.
 
 ### Actions:
-1. The Guest ask to filter products by category.
+1. The User ask to filter products by category.
 2. The system indicates that the filter manner is category.
-3. The system ask the Guest to enter category.
+3. The system ask the user to enter category.
 4. The Guest enter _category to filter.
 5. The system check the validity of the entered category: _category.
 6. If there are products their category corresponds to the entered _category in the result list of UC 2.5.1:
    1. The system returns list of the products as above.
 7. If there is no such product with a category corresponds the entered _category or the entered _category is not valid:
-   1. The system shows an indication about fail of the filter process.
+   1. The system indicate about fail of the filter process.
 
 ### Acceptance Tests (positive and negative): 
 ![AT2 5 2 3](https://user-images.githubusercontent.com/37221013/77403697-490a2380-6db9-11ea-8089-80e9bbeceede.png)
