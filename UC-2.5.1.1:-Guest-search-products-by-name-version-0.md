@@ -29,7 +29,12 @@ None.
 7. If there is no such product with _name as name:
    1. The system shows an indication about fail of the search.
 
-![AT2 5 1](https://user-images.githubusercontent.com/37221013/77362100-0c0e4480-6d59-11ea-8ff1-cde2b2353c28.png)
+### Acceptance Tests (positive and negative):
+
+
+![2 5 1](https://user-images.githubusercontent.com/37221013/77663141-6855ac00-6f85-11ea-9689-7668f46180b1.png)
+
+
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/RP1D2i9038NtSueiTT4BT275jOWWhaGapgGqC3-boIYzlLDR4OgR1qc-bnVIYEAWENXZC6kAEJneC7tfiUKUey95LetpA4gXy5RvYKepOIQjTikq1Y4SRBSVZnXeSuz5jp_7iWAzGfjoTD0FoMMhy6BjO8BXOm6E83CBYwag6LDK_VN8WKNhqrnSRuQy4Fp1MsHVzZcsg9nY8Hoj3wBeJ5Ea_ECD.png)
