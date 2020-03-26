@@ -31,7 +31,10 @@ None.
 7. If there is no such related products to the entered category:
    1. The system shows an indication about fail of the search.
 
- ![AT2 5 1 2](https://user-images.githubusercontent.com/37221013/77364253-d4090080-6d5c-11ea-8755-3668fc7e35ab.png)
+### Acceptance Tests (positive and negative):
+
+![2 5 1 2](https://user-images.githubusercontent.com/37221013/77663788-21b48180-6f86-11ea-9beb-481a7e5f8bae.png)
+
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/RP3F2i8m3CRlVOeSzR0Ns466NZq8uab4Qfjfe6j7cmfzUpFMAGml8Nz-tvUGBh6Ed0UdbCuSV1uU6DKeFJ8qQizmIQl6kIJ6GNZ3zDQCCw6csEpgj8M4EfhNlXo4U8PODdTJi-rFMQsqO-X3zXR666ms316Tp2rmW4K6eOUlXuAgRMJbjBbTfEb8YTlJN5nl2br2-8FtcXoGjoIM5BmG5jTteRUgao3l-G00.png)
