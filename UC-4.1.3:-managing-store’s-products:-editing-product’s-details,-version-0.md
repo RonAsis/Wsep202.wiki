@@ -1,1 +1,51 @@
-.
+# Use cases: seller store owner.
+
+## UC 4.1.3: managing store’s products - editing a product's details.
+
+### Description:
+
+A store owner manages the store's products. A store owner can add and remove products, and edit their details.
+
+### Actor:
+
+User.
+
+### Pre-conditions:
+
+The User is a seller store owner in the system.
+
+### Parameters:
+
+None.
+
+### Post-conditions:
+
+The product that the User chose to edit the detail of, will have the new detail.
+
+### Actions:
+
+1\. The User chooses to manage his store’s products.
+
+2\. The User chooses to edit a product’s detail.
+
+3\. The User chooses a product from his store that he wants to edit the details of.
+
+4\. The User chooses the detail that he wants to change.
+
+5\. The User enters the new detail.
+
+6\. The system changes the detail of the chosen product.
+
+7\. If there was a problem changing the detail of the product:
+
+1. The system returns an error message to the User.
+
+8\. Else:
+
+1. The system returns a confirmation message to the User. 
+
+### Acceptance Tests Ucs (positive and negative):
+![Screenshot from 2020-03-27 01-40-04](https://user-images.githubusercontent.com/37842801/77706775-fb193980-6fcb-11ea-8620-7fa70960e193.png)
+
+### System sequence diagram:
+![a](https://user-images.githubusercontent.com/37842801/77706371-e0929080-6fca-11ea-954a-0a9fe5acd07d.jpg)
