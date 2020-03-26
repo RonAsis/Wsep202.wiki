@@ -23,7 +23,7 @@
 3. The user enter the requested selectedStore.
 4. The system validates the inserted selectedStore.
 5. If the selectedStore is exist:
-   1. The system displays selectedStores's information.
+   1. The system returns selectedStores's information.
 6. If the selectedStore is not exist in the system:
    1. The system indicates that the the proccess for watching of selectedStore's information failed.
 
