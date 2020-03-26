@@ -41,7 +41,7 @@ The products that the User chose to add are in the store’s products.
 1. The system returns a confirmation message to the User.
 
 ### Acceptance Tests Ucs (positive and negative):
-
+![Screenshot from 2020-03-27 01-13-29](https://user-images.githubusercontent.com/37842801/77705405-416c9980-6fc8-11ea-8e75-459929e8ec45.png)
 
 ### System sequence diagram:
 ![a](https://user-images.githubusercontent.com/37842801/77704937-fbfb9c80-6fc6-11ea-9017-a6f66058f156.jpg)
