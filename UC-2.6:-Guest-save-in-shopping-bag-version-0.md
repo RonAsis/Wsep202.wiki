@@ -33,10 +33,7 @@
 4. If the product is not available in the store’s stock:
    1. The system indicates that the product is not available in store's stock so process failed.
 
-### Acceptance Tests UC (positive and negative):
-
-
-![AT2 6](https://user-images.githubusercontent.com/37221013/77425592-a616d100-6ddb-11ea-9827-14adb6572751.png)
+![2 6](https://user-images.githubusercontent.com/37221013/77668235-d2714f80-6f8b-11ea-9221-76d35212babd.png)
 
 
 ### System sequence diagram: 
