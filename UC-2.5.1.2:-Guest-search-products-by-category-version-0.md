@@ -9,21 +9,22 @@
 
 ### Description: A guest search products by category.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
 1. There is at least one category saved in the system and related to some product.
 
 ### Postconditions:
-1. Products categorized as in the entered category are displayed.
+None.
 
-### Parameters: _category - a category the user requested to search by
+### Parameters: 
+1. _category - a category the user requested to search by
 
 ### Actions:
-1. The Guest ask to search products by category.
+1. The User ask to search products by category.
 2. The system indicates that the search manner is category.
-3. The system ask the Guest to enter a product category.
-4. The Guest enter _category to search.
+3. The system ask the user to enter a product category.
+4. The User enter _category to search.
 5. The system validates the category entered: _category.
 6. If there is a product with the category _category in the system:
    1. The system returns list of the products related to the above category.
