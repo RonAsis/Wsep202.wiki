@@ -2,7 +2,7 @@
 
 ## UC 2.2: Guest registration
 
-### Description: A guest can register to the system by inserting authentication details*.
+### Description: A guest can register to the system by inserting [authentication details](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-authentication-details-).
 
 ### Actors: User
 
