@@ -8,28 +8,29 @@
 
 ### Description: A Guest can filter products search results by store rank.
 
-### Actors: Guest.
+### Actors: User.
 
 ### Preconditions: 
+1. The user is a Guest in the system.
 1. Products are exist in the system and for each there is a related store with rank in the system.
 2. The UC 2.5.1 (search products) is done successfully.
 
 ### Postconditions:
-1. All products in the results list that accepted by UC 2.5.1, which their related store's rank is equal to the entered rank are displayed and only them.
+1. All products in the results list that accepted by UC 2.5.1, which their related store's rank is equal to the entered rank are remained in the list and only them.
 
 ### Parameters:
- rank - The store rank that the user entered to filter products by.
+ 1. rank - The store rank that the user entered to filter products by.
 
 ### Actions:
-1. The Guest ask to filter products by store rank.
+1. The user ask to filter products by store rank.
 2. The system indicates that the filter manner is store's rank.
-3. The system ask the Guest to enter rank value.
-4. The Guest enter rank to filter.
+3. The system ask the user to enter rank value.
+4. The user enter rank to filter.
 5. The system check the validity of the entered: rank.
 6. If there are products that their store's rank corresponds to the entered rank in the result list of UC 2.5.1:
    1. The system returns list of the products as above.
 7. If there is no such products or the entered rank is not valid:
-   1. The system shows an indication about fail of the filter process.
+   1. The system indicates about fail of the filter process.
 
 ### Acceptance Tests (positive and negative): 
 
