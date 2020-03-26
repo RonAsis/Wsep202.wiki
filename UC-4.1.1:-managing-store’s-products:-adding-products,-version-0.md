@@ -44,3 +44,4 @@ The products that the User chose to add are in the store’s products.
 
 
 ### System sequence diagram:
+![a](https://user-images.githubusercontent.com/37842801/77704937-fbfb9c80-6fc6-11ea-9017-a6f66058f156.jpg)
