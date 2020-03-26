@@ -31,7 +31,7 @@
 
 ### Acceptance Tests (positive and negative): 
 
-![2 5 2 2](https://user-images.githubusercontent.com/37221013/77666676-e916a700-6f89-11ea-992a-c8065da0ddeb.png)
+![2 5 2 2f](https://user-images.githubusercontent.com/37221013/77667032-62ae9500-6f8a-11ea-8cc6-560269d95426.png)
 
 
 ### System sequence diagram:
