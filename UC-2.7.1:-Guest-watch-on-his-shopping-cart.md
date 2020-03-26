@@ -1,0 +1,29 @@
+# Guest Buyer use case
+
+## UC 2.7: Guest watch and edit shopping cart
+
+## UC 2.7.1: Guest watch on his shopping cart
+
+### Description: A guest should be able to watch over his Shopping Cart.
+
+### Actors: User.
+
+### Preconditions: 
+1. The user is a guest in the system.
+
+### Postconditions:
+None.
+
+### Parameters: 
+None.
+
+### Actions:
+1. The Guest enter the Shopping Cart.
+2. The system returns a list of all the products in the cart.
+
+### Acceptance Tests UC (positive and negative):
+
+![AT2 7](https://user-images.githubusercontent.com/37221013/77431053-d747cf00-6de4-11ea-8c74-136455d5e020.png)
+
+### System sequence diagram:
+![](https://plantuml-server.kkeisuke.app/png/RP1D2W8n38NtFKMMkfWBp4861DU2U83QPhJGFvfqmDkRcGuenKq3B-zzIJeHwy8rUALqvHHhU61HMJHdNDQHuKwTS7iJOr3Qi5iqOpCejHOOJdjx18oCvIovm_7htREj3E9UKoDuHmnfXboIhOO9N0HwfPnTV88HHiCFF_Y28IruAIbiCmWz6aPxRGGPwHaw4Tm6tdW0_GvKZK4YwIZqXF37CcldHRROtuFHgaaU-SSF.png)
