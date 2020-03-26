@@ -1,6 +1,6 @@
 # Use cases: seller store owner.
 
-## UC 4.1.3: managing store’s products - editing a product's details.
+## UC 4.1.3: managing store’s products - editing a product's detail.
 
 ### Description:
 
