@@ -3,7 +3,7 @@ For each correctness constraint we’ll show how we will ensure its existence:
 
       a. scenario to check if there is a system administrator:
 
-        1.  A guest enters to the trading system.
+        1. A User enters to the trading system.
         2. The system checks if there is an administrator in the database.
         3. If there is an administrator in the database:
          3.1. Show the homepage.
