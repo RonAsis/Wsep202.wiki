@@ -27,7 +27,7 @@
 ### Actions:
 1. The user ask to perform immediate purchase.
 2. The system asks the user to give paymentDetails, authenticationDetails.
-3. The system apply validations of purchase and discount policies on the user authentication details and on the products in the cartList (see applying discount policy of type visible discount in UC no. 2.8.2).
+3. The system apply validations of purchase and discount policies on the user authentication details and on the products in the cartList (see applying discount policy of type visible discount in UC no. 2.8.2.1).
 4. The system checks the quantityfor each product in cartList is in stock of it's store.
 5. If all of the products are in stock:
    1. The system request from ChargeSystem to charge the user by the products price.
