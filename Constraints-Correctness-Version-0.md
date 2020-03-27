@@ -48,12 +48,11 @@ Scenario to prove that a store owner must be registered:
 
 3\. Else:
 
-1. Opening a store is not an available option.
+1. The system will return an error message to the User.
 
 Input: no input, the User tries to open a new store.
 
-Output: if the User is registered, the output will be a confirmation or an error message.\
-If the User is not registered than the option is not available, no output.
+Output: a confirmation or an error message.
 
 ### b\. Proving that a store manager must be registered:
 
