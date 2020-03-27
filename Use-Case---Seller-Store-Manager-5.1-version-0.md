@@ -28,11 +28,11 @@ None.
 
 4\. If the system check shows that there is a permission:
 
-   * The system presents a confirmation message accordingly.
+   1. The system presents a confirmation message accordingly.
 
 5\. Else:
 
-   * The system presents an error message accordingly.
+   1. The system presents an error message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
 ![uc5 1](https://user-images.githubusercontent.com/37290904/77804444-92e05b80-7090-11ea-9330-c19cc87b3d80.jpg)
