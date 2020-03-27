@@ -36,7 +36,7 @@ store: Store.
 
 4. Else:
 
-   1. The system presents an error message accordingly.
+   1. The system returns an error message accordingly.
 
 3\. If the User selects “view store purchase history from all buyers”:	
 
