@@ -41,7 +41,7 @@ Authentication details.
 3. The system returns a confirmation message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc1 1](https://user-images.githubusercontent.com/37290904/77799624-4132d380-7086-11ea-8c70-7567d0e09f4f.jpg)
+![uc1 1](https://user-images.githubusercontent.com/37290904/77804659-287beb00-7091-11ea-85e0-f53afea8e3bc.jpg)
 
 ### System sequence diagram:
 ![1 1](https://user-images.githubusercontent.com/37290904/77801864-bd2f1a80-708a-11ea-8c61-9a488ecf3c53.png)
