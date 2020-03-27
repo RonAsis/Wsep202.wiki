@@ -35,7 +35,7 @@ None.
    1. The system returns an error message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc5 1](![5 1](![uc5 1](https://user-images.githubusercontent.com/37290904/77807328-8a8c1e80-7098-11ea-84d5-1764fa6df6b9.jpg)
+![uc5 1](![uc5 1](https://user-images.githubusercontent.com/37290904/77807328-8a8c1e80-7098-11ea-84d5-1764fa6df6b9.jpg)
 
 ### System sequence diagram:
 ![5 1](https://user-images.githubusercontent.com/37290904/77805781-d1c3e080-7093-11ea-9350-2b0988edaa22.png)
