@@ -94,7 +94,7 @@ Else an error message will be returned to the owner.
 
    1. The User receives an error message.
 
-Input: the required product and the User’s credit card information.
+Input: the required product and the User’s payment details.
 
 Output: if the purchase was successful, the system returns a receipt.\
 Else, the system returns an error message.
