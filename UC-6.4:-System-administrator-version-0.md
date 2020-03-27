@@ -58,4 +58,4 @@ store: Store.
 ![uc6 4](https://user-images.githubusercontent.com/37290904/77807446-e5be1100-7098-11ea-9c84-862bc1845b1e.jpg)
 
 ### System sequence diagram:
-![plantuml (5)](https://user-images.githubusercontent.com/37290904/77372122-a1b3cf00-6d6d-11ea-9209-c256d3d94693.png)
+![6 4](https://user-images.githubusercontent.com/37290904/77807729-bfe53c00-7099-11ea-8f59-dbe43c64494d.png)
