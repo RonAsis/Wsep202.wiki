@@ -29,7 +29,7 @@ Authentication details.
 4. Else:<br>
             1. The system check if there is an administrator registered in the system.<br>
             2. If there is no administrator exists in the system:<br>
-                                                  2.1. The system asks from the user to register as an administrator to the system with the given 
+                       *  The system asks from the user to register as an administrator to the system with the given 
                             authorization details.<br>
             3. The system returns a confirmation message accordingly.<br>
 
