@@ -8,30 +8,33 @@ trading system, calling the external systems, and appointing the
 administrator.
 
 ### Actors:
-Administrator, Trading system, external systems(charge system, supply system, security system).
+User, external systems(charge system, supply system, security system).
 
 ### Preconditions:
-None.
+1. The user is an Administrator in the system.
 
 ### Parameters:
-None.
+Authentication details.
 
 ### Post-conditions:
 1. The system started up successfully.
-2. Administrator appointed.
+2. An administrator exists in the system.
 3. There is a connection to the external systems.
 
 ### Actions:
-1. The administrator opens the trading system.
+1. The user opens the trading system.
 2. The system calls the external systems.
-3. If there were connection problems between the system and the external systems:  <br>
-            1. The system presents an error message accordingly.
-4. If the system check shows that there is not an administrator registered in the system:  <br>
-            1. The system registers an administrator to the system.
-5. The system presents a confirmation message accordingly.
+3. If there were connection problems between the system and the external systems:  
+            1. The system returns an error message accordingly.
+4. Else:
+            1. The system check if there is an administrator registered in the system.
+            2. If there is no administrator exists in the system:
+                       2.1. The system asks from the user to register as an administrator to the system with the given 
+                            authorization details.
+            3. The system returns a confirmation message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc1 1](https://user-images.githubusercontent.com/37290904/77230516-7bd7d000-6b9d-11ea-93a7-d0e3283d0aae.jpg)
+![uc1 1](https://user-images.githubusercontent.com/37290904/77799624-4132d380-7086-11ea-8c70-7567d0e09f4f.jpg)
 
 ### System sequence diagram:
 ![1 1](https://user-images.githubusercontent.com/37290904/77230545-a0cc4300-6b9d-11ea-9077-7ee768b559f1.png)
