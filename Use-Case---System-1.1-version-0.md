@@ -8,7 +8,7 @@ trading system, calling the external systems, and appointing the
 administrator.
 
 ### Actors:
-User, External systems(charge system, supply system, security system).
+User, External systems (charge system, supply system, security system).
 
 ### Preconditions:
 1. The user is an Administrator in the system.
