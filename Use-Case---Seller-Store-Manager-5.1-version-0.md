@@ -26,7 +26,7 @@ None.
 
 3\. The system check if the User has permission to do this action.
 
-4. If the system check shows that there is a permission:
+4\. If the system check shows that there is a permission:
 
     1. The system presents a confirmation message accordingly.
 
