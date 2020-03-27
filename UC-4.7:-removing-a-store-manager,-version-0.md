@@ -39,4 +39,4 @@ The user/manager that the User chose, is no longer one of the store’s managers
 ![Screenshot from 2020-03-27 04-16-27](https://user-images.githubusercontent.com/37842801/77711348-c9ab6880-6fe1-11ea-8130-5dba43869d37.png)
 
 ### System sequence diagram:
-![a](https://user-images.githubusercontent.com/37842801/77711443-168f3f00-6fe2-11ea-95c0-541303795a18.jpg)
+![c](https://user-images.githubusercontent.com/37842801/77713039-6cfe7c80-6fe6-11ea-937a-fa44fe51e09d.jpg)
