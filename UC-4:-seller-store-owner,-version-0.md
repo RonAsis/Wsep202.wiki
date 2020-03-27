@@ -9,4 +9,4 @@
 
 [UC 4.7: removing a store manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.7:-removing-a-store-manager,-version-0)
 
-[UC 4.10: Viewing store’s purchase history.](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history-version-0)
+[UC 4.10: Viewing store’s purchase history.](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history,-version-0)
