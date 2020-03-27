@@ -22,7 +22,7 @@ Authentication details.
 3. There is a connection to the external systems.
 
 ### Actions:
-1\. The user opens the trading system.
+1\. The User opens the trading system.
 
 2\. The system calls the external systems.
 
@@ -36,7 +36,7 @@ Authentication details.
 
 2. If there is no administrator exists in the system:
 
-     1.  The system asks from the user to register as an administrator to the system with his given **authentication details**.
+     1.  The system asks from the User to register as an administrator to the system with his given **authentication details**.
 
 3. The system returns a confirmation message accordingly.
 
@@ -45,4 +45,3 @@ Authentication details.
 
 ### System sequence diagram:
 ![1 1](https://user-images.githubusercontent.com/37290904/77801864-bd2f1a80-708a-11ea-8c61-9a488ecf3c53.png)
-
