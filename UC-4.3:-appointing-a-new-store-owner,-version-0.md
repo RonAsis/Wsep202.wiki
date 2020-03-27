@@ -43,4 +43,5 @@ None.
 ![Screenshot from 2020-03-27 03-03-19](https://user-images.githubusercontent.com/37842801/77707901-99f76300-6fd7-11ea-8fd8-17e6ea41517e.png)
 
 ### System sequence diagram:
-![a](https://user-images.githubusercontent.com/37842801/77710487-32ddac80-6fdf-11ea-8b8b-b98929d91383.jpg)
+![a (1)](https://user-images.githubusercontent.com/37842801/77710597-8d770880-6fdf-11ea-8c25-9152e7344840.jpg)
+
