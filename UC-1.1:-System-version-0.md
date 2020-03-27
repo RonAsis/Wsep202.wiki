@@ -36,7 +36,7 @@ Authentication details.
 
 2. If there is no administrator exists in the system:
 
-     1.  The system asks from the user to register as an administrator to the system with his given authentication details.
+     1.  The system asks from the user to register as an administrator to the system with his given **authentication details**.
 
 3. The system returns a confirmation message accordingly.
 
