@@ -5,7 +5,7 @@
 
 [UC 4.5: appointing a new store manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.5:-appointing-a-new-store-manager,-version-0)
 
-[UC 4.6: Setting and editing the management options for an appointed manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager-version-0)
+[UC 4.6: Setting and editing the management options for an appointed manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager,-version-0)
 
 [UC 4.7: removing a store manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.7:-removing-a-store-manager-version-0)
 
