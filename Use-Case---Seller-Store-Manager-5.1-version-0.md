@@ -28,7 +28,7 @@ None.
 
 1. If the system check shows that there is a permission:
 
-       1. The system presents a confirmation message accordingly.
+      *  The system presents a confirmation message accordingly.
 
 4\. Else:
 
