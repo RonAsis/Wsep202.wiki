@@ -16,12 +16,12 @@ scenario to check if there is a system administrator:
 
 4\. Else:
 
-1. The system returns an error message to the User that explains that in order to enter to the trading system there must be at least one system administrator.
+1. The system asks the User to sign up as an administrator.
+
+2. The system returns a confirmation message to the User.
 
 Input: no input, the User tries to enter the system.\
-Output: if there is an administrator, the system will return a
-confirmation message.\
-Else an error message will be returned.
+Output: the system will return a confirmation message.\
 
 ### b. Proving that Administrator must go through the registration process:
 As shown in 1.a, the system returns a confirmation message iff there is an administrator in the system, which means that there is an administrator saved in the system, meaning that this administrator has been through registration process.
