@@ -110,7 +110,7 @@ As shown in the class diagram each store has at least one purchase type and at l
 ### b\. Purchase policy and discount policy:
 As shown in the class diagram each store has one purchase policy and one discount policy.
 
-## 6\. The buyer has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bag: 
+## 6\. The buyer has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bags: 
 As shown in the class diagram each User has a shopping cart. The shopping cart contains a collection of 0..N shopping bags. Each shopping bag contains 0..N products from a specific store.
 
 ## 7\. Buyer's shopping cart (guest or registered) is his exclusive property and is not alterable by any other user: 
