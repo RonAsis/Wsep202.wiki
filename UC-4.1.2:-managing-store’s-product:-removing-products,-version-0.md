@@ -44,4 +44,4 @@ The products that the User chose to remove from his store, are not in the storeâ
 ![Screenshot from 2020-03-27 01-24-01](https://user-images.githubusercontent.com/37842801/77705981-cf954f80-6fc9-11ea-8c31-d4ebf54f58ed.png)
 
 ### System sequence diagram:
-![a](https://user-images.githubusercontent.com/37842801/77706149-3e72a880-6fca-11ea-9f20-db40dd3b41be.jpg)
+![a](https://user-images.githubusercontent.com/37842801/77709803-41c35f80-6fdd-11ea-8e39-450f4b59c3ae.jpg)
