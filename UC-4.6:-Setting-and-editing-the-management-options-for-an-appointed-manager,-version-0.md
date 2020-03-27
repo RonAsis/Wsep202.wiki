@@ -50,4 +50,4 @@ The management options of the user (manager) that the User appointed have been s
 ![Screenshot from 2020-03-27 03-28-46](https://user-images.githubusercontent.com/37842801/77709141-2a837280-6fdb-11ea-8db9-0e65c9e12276.png)
 
 ### System sequence diagram:
-![a (1)](https://user-images.githubusercontent.com/37842801/77709360-daf17680-6fdb-11ea-9db0-d9935437cff6.jpg)
+![a](https://user-images.githubusercontent.com/37842801/77709518-6539da80-6fdc-11ea-9bb3-e7859a480c3d.jpg)
