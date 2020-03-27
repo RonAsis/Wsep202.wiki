@@ -21,7 +21,7 @@ scenario to check if there is a system administrator:
 2. The system returns a confirmation message to the User.
 
 Input: no input, the User tries to enter the system.\
-Output: the system will return a confirmation message.\
+Output: the system will return a confirmation message.
 
 ### b. Proving that Administrator must go through the registration process:
 As shown in 1.a, the system returns a confirmation message iff there is an administrator in the system, which means that there is an administrator saved in the system, meaning that this administrator has been through registration process.
