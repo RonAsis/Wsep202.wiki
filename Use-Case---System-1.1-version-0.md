@@ -22,16 +22,21 @@ Authentication details.
 3. There is a connection to the external systems.
 
 ### Actions:
-1. The user opens the trading system.
-2. The system calls the external systems.
-3. If there were connection problems between the system and the external systems:  
-            1. The system returns an error message accordingly.
+1\. The user opens the trading system.
+
+2\. The system calls the external systems.
+
+3\. If there were connection problems between the system and the external systems:
+  
+1. The system returns an error message accordingly.
+
 4\. Else:
+
 1. The system check if there is an administrator registered in the system.
 
 2. If there is no administrator exists in the system:
 
-  1.  The system asks from the user to register as an administrator to the system with the given authorization details.
+     1.  The system asks from the user to register as an administrator to the system with the given authorization details.
 
 3. The system returns a confirmation message accordingly.
 
