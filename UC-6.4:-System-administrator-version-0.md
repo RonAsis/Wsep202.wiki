@@ -30,13 +30,13 @@ store: Store.
 
 3. If **user** exists:
 
-   * The system gets all of **user** purchase history that performed in all stores (that are connected to **user**).
+   1. The system gets all of **user** purchase history that performed in all stores (that are connected to **user**).
 
-   * The system returns all of **user** purchase history that performed in all stores (that are connected to **user**).
+   2. The system returns all of **user** purchase history that performed in all stores (that are connected to **user**).
 
 4. Else:
 
-   * The system presents an error message accordingly.
+   1. The system presents an error message accordingly.
 
 3\. If the User selects “view store purchase history from all buyers”:	
 
