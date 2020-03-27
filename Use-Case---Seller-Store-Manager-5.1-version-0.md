@@ -13,7 +13,7 @@ User.
 1. The user is a SellerStoreManager in the system.
 
 ### Parameters:
-None.
+selectedOption.
 
 ### Post-conditions:
 1. The store's purchase history doesn't change.
@@ -38,4 +38,4 @@ None.
 ![uc5 1](https://user-images.githubusercontent.com/37290904/77804444-92e05b80-7090-11ea-9330-c19cc87b3d80.jpg)
 
 ### System sequence diagram:
-![plantuml (4)](https://user-images.githubusercontent.com/37290904/77371246-8b0c7880-6d6b-11ea-947d-b99c224ac4f4.png)
+![5 1](https://user-images.githubusercontent.com/37290904/77805781-d1c3e080-7093-11ea-9350-2b0988edaa22.png)
