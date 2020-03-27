@@ -20,19 +20,19 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case - System](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-1.1-version-0)
 
-* [Use Case - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC-version-0)
+* [Use Case 2 - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC-version-0)
 
-* [Use Case - Buyer Registered](https://github.com/RonAsis/Wsep202/wiki/UC-3:-Buyer-Registered-version-0)
+* [Use Case 3 - Buyer Registered](https://github.com/RonAsis/Wsep202/wiki/UC-3:-Buyer-Registered-version-0)
 
 * [Use Case 4 - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner,-version-0)
 
-* [Use Case - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
+* [Use Case 5 - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
 
-* [Use Case - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
+* [Use Case 6 - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
+
+* [Use Case 7 - Money collection system](https://github.com/RonAsis/Wsep202/wiki/Charge-System-:-7---Version-0)
 
 * [Use Case 8 - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
-
-* [Use Case - Money collection system](https://github.com/RonAsis/Wsep202/wiki/Charge-System-:-7---Version-0)
 
 * [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0)
   
