@@ -26,7 +26,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case 4 - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner,-version-0)
 
-* [Use Case 5 - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/Use-Case---Seller-Store-Manager-5.1-version-0)
+* [Use Case 5 - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager-version-0)
 
 * [Use Case 6 - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
 
