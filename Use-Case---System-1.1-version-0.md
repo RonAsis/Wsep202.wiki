@@ -8,7 +8,7 @@ trading system, calling the external systems, and appointing the
 administrator.
 
 ### Actors:
-User, external systems(charge system, supply system, security system).
+User, External systems(charge system, supply system, security system).
 
 ### Preconditions:
 1. The user is an Administrator in the system.
@@ -36,7 +36,7 @@ Authentication details.
 
 2. If there is no administrator exists in the system:
 
-     1.  The system asks from the user to register as an administrator to the system with the given authentication details.
+     1.  The system asks from the user to register as an administrator to the system with his given authentication details.
 
 3. The system returns a confirmation message accordingly.
 
