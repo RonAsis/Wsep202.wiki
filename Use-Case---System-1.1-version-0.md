@@ -36,7 +36,7 @@ Authentication details.
 
 2. If there is no administrator exists in the system:
 
-     1.  The system asks from the user to register as an administrator to the system with the given authorization details.
+     1.  The system asks from the user to register as an administrator to the system with the given authentication details.
 
 3. The system returns a confirmation message accordingly.
 
@@ -44,4 +44,5 @@ Authentication details.
 ![uc1 1](https://user-images.githubusercontent.com/37290904/77799624-4132d380-7086-11ea-8c70-7567d0e09f4f.jpg)
 
 ### System sequence diagram:
-![1 1](https://user-images.githubusercontent.com/37290904/77230545-a0cc4300-6b9d-11ea-9077-7ee768b559f1.png)
+![1 1](https://user-images.githubusercontent.com/37290904/77801864-bd2f1a80-708a-11ea-8c61-9a488ecf3c53.png)
+
