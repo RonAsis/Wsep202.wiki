@@ -30,7 +30,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case - System administrator](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-administrator-6.4-Version-0)
 
-* [Use Case - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
+* [Use Case 8 - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
 
 * [Use Case - Money collection system](https://github.com/RonAsis/Wsep202/wiki/Charge-System-:-7---Version-0)
 
