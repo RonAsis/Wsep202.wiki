@@ -15,8 +15,8 @@ User, Trading system.
 The store and buyer's purchase history don't change.
 
 ### Parameters:
-user: User
-Or
+user: User <br>
+Or <br>
 store: Store.
 
 ### Actions:
