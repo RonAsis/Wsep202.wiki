@@ -46,11 +46,11 @@ store: Store.
 
 3. If **store** exists: 
 
-   * The system gets all of **store** purchase history from all buyers (that are connected to **store**).
+   1. The system gets all of **store** purchase history from all buyers (that are connected to **store**).
 
-   * The system returns all of **store** purchase history from all buyers (that are connected to **store**).
+   2. The system returns all of **store** purchase history from all buyers (that are connected to **store**).
 
-4\. Else:
+4. Else:
 
    1. The system returns an error message accordingly.
 
