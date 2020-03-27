@@ -6,7 +6,7 @@
 Administrator can view store and buyer's purchase history.
 
 ### Actors:
-User, Trading system.
+User.
 
 ### Pre-conditions:
 1. The user is an Administrator in the system.
