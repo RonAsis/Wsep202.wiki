@@ -84,7 +84,7 @@ Else an error message will be returned to the owner.
 
 2\. The User asks to purchase the product.
 
-3\. The Users insert his payment details.
+3\. The User insert his payment details.
 
 1. If the purchase was successful:
 
