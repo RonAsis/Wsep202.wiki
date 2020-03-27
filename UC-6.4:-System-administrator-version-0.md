@@ -20,8 +20,7 @@ Or <br>
 store: Store.
 
 ### Actions:
-1\. The system presents 2 options: “view buyer purchase history that performed in all stores” or “view store  
-    purchase history from all buyers”.
+1\. The system presents 2 options: “view buyer purchase history that performed in all stores” or “view store purchase history from all buyers”.
 
 2\. If the User selects “view buyer purchase history that performed in all stores”:
 
