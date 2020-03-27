@@ -48,4 +48,4 @@ The product that the User chose to edit the detail of, will have the new detail.
 ![Screenshot from 2020-03-27 01-40-04](https://user-images.githubusercontent.com/37842801/77706775-fb193980-6fcb-11ea-8620-7fa70960e193.png)
 
 ### System sequence diagram:
-![a](https://user-images.githubusercontent.com/37842801/77706371-e0929080-6fca-11ea-954a-0a9fe5acd07d.jpg)
+![a](https://user-images.githubusercontent.com/37842801/77709878-7afbcf80-6fdd-11ea-8000-1dccfc4fea38.jpg)
