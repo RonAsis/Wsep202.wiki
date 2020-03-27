@@ -18,7 +18,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0)
 
-* [Use Case 1 - System](https://github.com/RonAsis/Wsep202/wiki/Use-Case---System-1.1-version-0)
+* [Use Case 1 - System](https://github.com/RonAsis/Wsep202/wiki/UC-1.1-version-0)
 
 * [Use Case 2 - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC-version-0)
 
