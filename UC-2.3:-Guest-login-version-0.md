@@ -12,7 +12,7 @@
 ### Postconditions:
 1. The user is logged in successfully in the system.
 
-### Parameters: authentication details.
+### Parameters: authentication(identifying) details.
 
 ### Actions:
 1. The Guest choose to login into the system.
