@@ -8,7 +8,7 @@
 [6. Buyer's has a single shopping bag for each store. A buyer's shopping cart contains a collection of all his shopping bags](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0#6-the-buyer-has-a-single-shopping-bag-for-each-store-a-buyers-shopping-cart-contains-a-collection-of-all-his-shopping-bags)\
 [7. Buyer's shopping cart his exclusive property](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0#7-buyers-shopping-cart-guest-or-registered-is-his-exclusive-property-and-is-not-alterable-by-any-other-user)\
 [8. Connection to the charging system](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0#8-there-needs-to-be-at-least-one-connection-to-the-charging-system)\
-[9. Connection to the suppling system](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0#9-there-needs-to-be-at-least-one-connection-to-the-suppling-system)\
+[9. Connection to the suppling system](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0#9-there-needs-to-be-at-least-one-connection-to-the-suppling-system)
 
 ## 1\. At least one system administrator. Administrator must be registered (meaning he has been through registration process):
 
