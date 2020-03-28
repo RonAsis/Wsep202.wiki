@@ -16,7 +16,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Class Diagram Trading System](https://github.com/RonAsis/Wsep202/wiki/Class-Diagram-Trading-System---Version-0) 
 
-* [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0)
+* [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary)
 
 * [Use Case 1 - System](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System-version-0)
 
