@@ -19,11 +19,11 @@
 2. The system ask the User for  inserting authentication details.
 3. The User insert his personal authentication details.
 4. The system apply secured process on the authentication details using the SecuritySystem.
-4. The system validates by checking there is no other already registered user in system with the same inserted  authentication details.
-5. If there is no such conflicted user in the system:
+5. The system validates by checking there is no other already registered user in system with the same inserted  authentication details.
+6. If there is no such conflicted user in the system:
    1. The system saved successfully the user authentication details.
    2. The system displays success indication.
-6. If there is such already registered user with the same details:
+7. If there is such already registered user with the same details:
    1.  The system returns a fail indication.
 
 ### Acceptance Tests UC (positive and negative):
