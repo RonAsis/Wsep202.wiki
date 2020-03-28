@@ -1,5 +1,15 @@
 # For each correctness constraint we’ll show how we will ensure its existence:
 
+[1. At least one system administrator & must be registered](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0#1-at-least-one-system-administrator-administrator-must-be-registered-meaning-he-has-been-through-registration-process)
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
 ## 1\. At least one system administrator. Administrator must be registered (meaning he has been through registration process):
 
 ### a. Checking if there is a system administrator:
