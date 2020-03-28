@@ -11,7 +11,7 @@
 
 ### Postconditions:
 1. The User authentication details are saved successfully in the system.
-2. The system shows a proper success indication
+2. The system returns a proper success indication
 ### Parameters: authentication details.
 
 ### Actions:
@@ -24,7 +24,7 @@
    1. The system saved successfully the user authentication details.
    2. The system displays success indication.
 6. If there is such already registered user with the same details:
-   1.  The system shows a fail indication.
+   1.  The system returns a fail indication.
 
 ### Acceptance Tests UC (positive and negative):
 
