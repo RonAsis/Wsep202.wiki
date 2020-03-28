@@ -3,4 +3,42 @@
 ### General:
 * [Architecture Design](https://github.com/RonAsis/Wsep202/wiki/Architecture-Design-Tradition-System---Version-0)
 * [Class Diagram](https://github.com/RonAsis/Wsep202/wiki/Class-Diagram-Trading-System---Version-0)
-* [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0)
+* [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-1)
+* [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary)
+
+### Use Case 1: System:
+* [1.1 - system]
+
+### Use Case 2: Guest Buyer:
+* [2.2- Guest registration](https://github.com/RonAsis/Wsep202/wiki/UC-2.2:-Guest-registration-version-0)
+* [2.3- Guest login](https://github.com/RonAsis/Wsep202/wiki/UC-2.3:-Guest-login-version-0)
+* [2.4- Guest watch on information](https://github.com/RonAsis/Wsep202/wiki/UC-2.4:-Guest-information-watch-version-0)
+* [2.5- Guest search and filtering](https://github.com/RonAsis/Wsep202/wiki/UC-2.5:-Guest-search-products-and-filtering-results-version-0)
+* [2.6- Guest save in shopping bag](https://github.com/RonAsis/Wsep202/wiki/UC-2.6:-Guest-save-in-shopping-bag-version-0)
+* [2.7- Guest watch and edit shopping cart](https://github.com/RonAsis/Wsep202/wiki/UC-2.7:-Guest-watch-and-edit-shopping-cart-version-0)
+* [2.8- Guest purchase products](https://github.com/RonAsis/Wsep202/wiki/UC-2.8:-Guest-purchase-products-version-0)
+
+### Use Case 3: Buyer Registered:
+* [3.1- Login to system](https://github.com/RonAsis/Wsep202/wiki/UC-3.1:-Login-to-system-version-0)
+* [3.2- Logout from the system](https://github.com/RonAsis/Wsep202/wiki/UC-3.2:-Logout-from-the-system-Version-0)
+* [3.7- File a complaint](https://github.com/RonAsis/Wsep202/wiki/UC-3.7:-File-a-complaint-Version-0)
+
+### Use Case 4: Seller Store Owner:
+* [4.1- Managing store’s products](https://github.com/RonAsis/Wsep202/wiki/UC-4.1:-managing-store%E2%80%99s-products,-version-0)
+* [4.3- Appointing a new store owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.3:-appointing-a-new-store-owner,-version-0)
+* [4.5- Appointing a new store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.5:-appointing-a-new-store-manager,-version-0)
+* [4.6- Setting and editing the management options for an appointed manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager,-version-0)
+* [4.7- Removing a store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.7:-removing-a-store-manager,-version-0)
+* [4.10- Viewing store’s purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history,-version-0)
+
+### Use Case 5.1: Seller Store Manager:
+* [5.1- Validate permissions of Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager-version-0)
+
+### Use Case 6: System Administrator: 
+* [6.4- View store and buyer's purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator-version-0)
+
+### Use Case 7: Money Collection System
+* [7- Charge money](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System-version-0)
+
+### Use Case 8 - Supplying products
+* [8- Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0) 
