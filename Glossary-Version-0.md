@@ -23,10 +23,15 @@ bag](Glossary-Version-0#shopping-bag) for each [store](Glossary-Version-0#store)
 system](Glossary-Version-0#external-service-management) who receive the transaction details
 and returns a confirmation/rejection about the collection.
 
+**<h4> Complete purchase: </h4>** a purchase that ended with the user who made the purchase getting a receipt.
+
 **<h4 id="conditional-discount"> Conditional discount: </h4>** a type of
 possible discount. Consists of discount duration, discount percentage
 and discount terms. This discount presented to [buyer](Glossary-Version-0#buyer)s, but
 defines conditions that they must make in order to receive the discount.
+
+**<h4> Deal details: </h4>** 
+the details about a user purchase. For example: user first name, user last name, products purchased total amount the user payed for the purchase etc.
 
 **<h4 id="discount-policy"> Discount policy: </h4>** determines a variety of
 ways to purchase [product](Glossary-Version-0#product)s. Defines who may receive a
@@ -73,6 +78,9 @@ a type of [store](Glossary-Version-0#store) purchase. The purchase defined by [p
 price and sale period. [Subscribers](Glossary-Version-0#buyer-registered-user) purchase
 chances of winning the [product](Glossary-Version-0#product). The winner of the lottery
 gets the [product](Glossary-Version-0#product).
+
+**<h4> Payment details: </h4>** the details that the user need to enter in aim to perform any type of purchase.
+Payment details are: credit card number, cvv, card holder name and expiration date.
 
 **<h4 id="policy"> Policy: </h4>** contains various rules regarding purchase or discount rules.
 
