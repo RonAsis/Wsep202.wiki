@@ -8,7 +8,7 @@ The user could see his own purchase history in the system.
 ## Actors: User
 
 ## Preconditions:
-1. The user needs to be logged-in to the system. 
+1. The user needs to be registered to the system. 
 
 ## Postconditions:
 1. The user could see his purchase history.
