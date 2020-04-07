@@ -2,7 +2,7 @@
 
 Description: Calling an external system by transferring transaction information to this system and obtaining confirmation that the charging was successful.	
 
-Actors: user, external charging system.
+## Actors: user, external charging system
 
 ## Preconditions:
 1. The user need to purchase a product.
