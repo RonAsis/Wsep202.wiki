@@ -1,5 +1,5 @@
 # Use cases: buyer registered.
-##  UC 3.2: Logout from the system
+##  UC 3.1: Logout from the system
 
 ## Description: 
 A registered user can exit the system by using the logout option in the can log on to the trading system.				
