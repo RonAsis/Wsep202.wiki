@@ -4,7 +4,7 @@ In this Wiki we go to describe the Trading System Project.
 
 ![image](https://user-images.githubusercontent.com/37269047/77144663-26ad9880-6a8f-11ea-9484-4d7f26707882.png)
 
-# The project divide into 5 Version
+# The project is divided into 5 Version
 
 ## Version 0
 
