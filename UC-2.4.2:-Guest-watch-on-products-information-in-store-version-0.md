@@ -28,4 +28,4 @@
 link to the section in the acceptance tests document.
 
 ### System sequence diagram:
-![](https://plantuml-server.kkeisuke.app/png/RP51Yy8m48NlyolcvWfQSF7KWmYUX8KLnDEoXp6POY1DIZBjhl_UQ5E5riiCFDvxty1ier2GjhO0r8ftRNtc04tIZ38DES5J70d7QnIk0G9Nw3iE3yUYLqiyxT3v0Z-BTR42Kc8w4kvBxcEvmS7vHw8kt-uGl6wLn8_8bfMmFeeFF7zbCwzVorHmxocnoRal4wNC9J-_e7aSVClDWRsh_1ESjIcQhE1W6hZ8_maykMhKDOje4WBOHWR4iRiYOvD16qLYl4kEwVdiD6pJI3-w0G00.png)
+![](https://plantuml-server.kkeisuke.app/svg/POzD2i9038NtEKMMkkW5kf3UGA5uW36Jqe7E3pDl56_lb5P4tIJmNhuFCXIOZEeN8bCHG_KtpPHQviGb4y3NyXECpmBrr021knleThAExhItFJyCP3w7Iuws2igXwA82jIDYrkE7VTkstJN3AkevxI2xm5zi2wP8n6prJp9eiEsN5m00.svg)
