@@ -17,8 +17,11 @@
 ### Postconditions:
 1. The information of the products in the store is displayed by the system.
 
+### Parameters:
+1. selectedStore - the store the user wish to view its products information.
+
 ### Action:
-1. The user ask to watch on the store's products information.
+1. The user ask to watch on the selectedStore's products information.
 2. The system returns the information of the products in the store.
 
 ### Acceptance Tests:
