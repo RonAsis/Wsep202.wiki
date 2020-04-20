@@ -16,10 +16,12 @@
 ### Parameters: 
 1. selectedProduct - the current product which its information returned by UC 2.4.2.
 2. quantity - the amount of selectedProduct items the user request to add into the shopping bag.
+3. storeId - the id of the store the product belongs to.
+4. username - the username the user logged in with.
 
 ### Actions:
 1. The user ask to add the selectedProduct to his shopping bag. 
-2. The system checks the amount of selectedProduct in its store's stock.
+2. The system checks the amount of selectedProduct in the store with store id's stock.
 3. If the product is available in the store’s stock:
    1. The system ask the user to enter the requested quantity of the product to add into the shopping bag.
    2. The user enter the quantity to add.
@@ -37,4 +39,4 @@
 
 
 ### System sequence diagram: 
-![](https://plantuml-server.kkeisuke.app/png/VL112W8n3Bpd5Jagh7iGJnv4z0E2-e3OHYbssxL95_oztMLLMCHB83EJp2HRKKgQ6m-KDORSN3W16NKTAUDPIjSMWJEkfQ1uV8fo0ucl63jEWw0QqJMUznXYZSjwLI-Xft2n-P1axIdkw3PxvBB9wRCIzcoKxI55cutElxwZ3P1NdAZGXIbKYyR4VJLtf63nxO1Ei2FlBE2u4XSbKPziZPADOH5WB_oBlvBpmC62vMcklyXmDspBPFdg2m00.png)
+![](https://plantuml-server.kkeisuke.app/svg/VL11YW913Bpd5JcwCCv1zkH1P3rvMr0VaEt4fR6ds-sa1_pzzWoZmY1U0gcgL1NPgb6sqWMWOYcMxaSoa3FVamcUj6xNAl3ENoaQ7cvgqa6MCwPUyYXe9dIDfnt6rEAg_MnNC52ut3n8OZwcB_fTb4f4wgHHIrdstFoLQktjrgW4SIRydHCNPn_F8bCkK32SgT37ETIEpiDq5wJ8U4z0hzXJy0muMUAoLXoghb6BSw8A4bHUyMVo0IGoiCnxlKN6Hy2sNjOt_mC0.svg)
