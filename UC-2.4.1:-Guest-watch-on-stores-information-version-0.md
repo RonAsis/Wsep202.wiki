@@ -27,7 +27,8 @@
 6. If the selectedStore is not exist in the system:
    1. The system indicates that the the proccess for watching of selectedStore's information failed.
 
-![AT2 4 1](https://user-images.githubusercontent.com/37221013/77329678-fbdd7180-6d26-11ea-90ff-0b95400e2d63.png)
+### Acceptance tests:
+link to the acceptance tests document:
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/png/RP2x2iCm34LtVuMsfaD-84F9MYXq29rA1zTMgC2nGwJqyVTL7j2IP97WwbnTePB5Tj8tmHZRIufzSyVEjAgHezP6WGilXEh3WetoJkXf1ITYAFbX7XRmik8UvrX9wf2p_G-UtLFBrJ4O2-0HF15BCNgkD-DnQTeC6V5Zh5F66D09-b5PHzeWKmmG0xur2YX2qBw-vd_JZfMhay70Q02MR6qfAE39MQ4KDyx6w8qfjUgRlm00.png)
