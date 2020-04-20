@@ -12,7 +12,7 @@
 1. The user is a Guest in the system.
 2. There are stores in the Trading system.
 3. There are products in the stores.
-3. UC 2.4.1 ran successfully and the store's info is displayed.
+
 
 ### Postconditions:
 1. The information of the products in the store is displayed by the system.
