@@ -26,7 +26,8 @@
 7. If there is no such user in the system or input is invalid:
 	1. The system returns a fail indication.
 
-![AT2 3](https://user-images.githubusercontent.com/37221013/77661201-fed49e00-6f82-11ea-9604-7ecab1375825.png)
+### Acceptance tests:
+link to the section in the acceptance tests ducument
 
 
 ### System sequence diagram:
