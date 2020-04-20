@@ -1,6 +1,6 @@
 # Seller Store Manager
 
-## UC 5.1: Seller Store Manager
+## UC 5.1: Managing a store
 
 ### Description:  
 May perform store management operations in accordance with the permissions granted to him by the store owner who
