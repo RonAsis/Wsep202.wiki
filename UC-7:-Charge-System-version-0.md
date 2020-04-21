@@ -9,20 +9,20 @@ Description: Calling an external system by transferring transaction information 
 2. UC no. 2.7.1 ran successfully.
 
 ## Postconditions:
-1. The system returns a receipt for the purchased products. 
+1. The user charged by the total purchase price. 
+
+### Parameters: 
+1. paymentDetails - at a purchase, the user gives debit details to charge.
+2. cartList - a list that contains all the products that the user wish to buy.
+3. BillingAddress - the address information of the user where to deliver the purchased product.
 
 ## Actions:
 1. The user ask to purchase his shopping cart with his paymentDetails and BillingDetails.
-2. The system receives a purchase request.
-3. The system pass the request to the external system.
-4. The external system pass the request to the charging system.
-6. if the charging system confirms the purchase and sends to the external system the confirmation.
-   1. The external system send the confirmation to the trading system.
-   2. The trading system creates a receipt and sends it back to the user.
-7. else
-   1. The charging system sends to the external system a rejection message.
-   2. The external system sends to the trading system the rejection message.
-   3. The trading system sends to user the rejection message.  
+2. The system ask the Charge system to charge the user by the products in the cart.
+3. The ChargeSystem charge the user by the total purchase price.
+4. The ChargeSystem tells the tradingSystem which purchases were succeeded.
+
+
 
 ## Acceptance Tests Ucs (positive and negative)
 1. Data: The user picked an item to buy-> inserts credit card information.
