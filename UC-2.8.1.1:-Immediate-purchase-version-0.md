@@ -22,11 +22,11 @@
 ### Parameters: 
 1. paymentDetails - at a purchase, the user gives debit details to charge.
 2. cartList - a list that contains all the products that the user wish to buy.
-3. AuthenticationDetails.
+3. BillingAddress - the address information of the user where to deliver the purchased product.
 
 ### Actions:
 1. The user ask to perform immediate purchase.
-2. The system asks the user to give paymentDetails, authenticationDetails.
+2. The system asks the user to give paymentDetails, BillingAddress, cartlist.
 3. The system apply validations of purchase and discount policies on the user authentication details and on the products in the cartList (see applying discount policy  in UC no. 2.8.2).
 4. The system checks the quantity for each product in cartList is in stock of it's store.
    1. If all of the products are in stock:
