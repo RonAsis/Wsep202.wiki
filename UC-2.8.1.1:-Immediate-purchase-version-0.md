@@ -30,18 +30,20 @@
 3. The system apply validations of purchase and discount policies on the user authentication details and on the products in the cartList (see applying discount policy  in UC no. 2.8.2).
 4. The system checks the quantity for each product in cartList is in stock of it's store.
    1. If all of the products are in stock:
-      1. The system request from ChargeSystem to charge the user by the products price.
+      1. The system request from ChargeSystem to charge the user by the price of the products in stock.
       2. If charge succeeded:
          1. The system requests from the SupplySystem to ship the purchased.
-         2. If the request accepted:
+         2. If the request for delivery accepted:
             1. The system saves a receipt with the proper charged price for each product in the cartList.
-            2. The system returns the receipt to the user.
-            3. The system clears the cart of the user from products (removes).
+            2. The system clears the cart of the user from products (removes).
+            3. The system returns the receipt to the user.
          3. If the request denied:
             1. The system request from the ChargeSystem to cancel the charge.
             2. The system let the user know the shipping couldn't be done.
+            3. All failed to deliver products stays in the shopping cart.
       3. If the charge refused:
          1. The system let the user know the charge couldn't be done.
+         2. All failed to deliver products stays in the shopping cart and not appears in the receipts.
    2. If at least one of the requested products is not in stock at the requested amount:
       1. The system let the user know about it and continue to check for availability of the other products. 
 
