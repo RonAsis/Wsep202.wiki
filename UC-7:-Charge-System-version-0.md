@@ -5,18 +5,17 @@ Description: Calling an external system by transferring transaction information 
 ## Actors: user, external charging system
 
 ## Preconditions:
-1. The user need to purchase a product.
-2. There is a charging system connected to the treading system.
+1. There is a charging system connected to the treading system.
+2. UC no. 2.7.1 ran successfully.
 
 ## Postconditions:
-1. The system returns a receipt for the purchased item. 
+1. The system returns a receipt for the purchased products. 
 
 ## Actions:
-1. The user finds the product that he wants.
-2. The user clicks on purchase option and enters credit card information.
-3. The system receives a purchase request.
-4. The system pass the request to the external system.
-5. The external system pass the request to the charging system.
+1. The user ask to purchase his shopping cart with his paymentDetails and BillingDetails.
+2. The system receives a purchase request.
+3. The system pass the request to the external system.
+4. The external system pass the request to the charging system.
 6. if the charging system confirms the purchase and sends to the external system the confirmation.
    1. The external system send the confirmation to the trading system.
    2. The trading system creates a receipt and sends it back to the user.
