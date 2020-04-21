@@ -5,8 +5,7 @@ This Class Diagram is White Diagram: Describe only classes and dependencies.
 
 # Classes
 
-![Class_Diagram (3)](https://user-images.githubusercontent.com/37269047/77320319-04c74680-6d19-11ea-8736-6b8b4fb0dc6c.jpg)
-
+![Package trading_system_management](https://user-images.githubusercontent.com/37269047/79886299-48d56600-8401-11ea-9268-61050eb19693.png)
 
 ### Notes
 Explains all requirements that need to be met but cannot be drawn.
