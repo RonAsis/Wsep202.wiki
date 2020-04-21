@@ -43,7 +43,7 @@
       3. If the charge refused:
          1. The system let the user know the charge couldn't be done.
    2. If at least one of the requested products is not in stock at the requested amount:
-      1. The system let the user know about it. 
+      1. The system let the user know about it and continue to check for availability of the other products. 
 
 ### Acceptance Tests UC (positive and negative):
 
