@@ -80,6 +80,8 @@ price and sale period. [Subscribers](Glossary#buyer-registered-user) purchase
 chances of winning the [product](Glossary#product). The winner of the lottery
 gets the [product](Glossary#product).
 
+**<h4> Manger store: </h4>** an object in the [system](Glossary#trading-system-management) that represents the connection between appointed [manager](Glossary#seller-store-manager) to a [store permission](Glossary#store-permission).
+
 **<h4> Payment details: </h4>** the details that the user need to enter in aim to perform any type of purchase.
 Payment details are: credit card number, cvv, card holder name and expiration date.
 
@@ -159,7 +161,7 @@ a space that allows the [seller](Glossary#seller) to interact with the [buyer](G
 **<h4> Store management: </h4>** responsible for all issues related to
 [store](Glossary#store) management.
 
-**<h4> Store permission: </h4>** options for managing permissions granted to a
+**<h4 id="store-permission"> Store permission: </h4>** options for managing permissions granted to a
 [store manager](Glossary#seller-store-manager).
 
 **<h4 id="store-rank"> Store rank: </h4>**
