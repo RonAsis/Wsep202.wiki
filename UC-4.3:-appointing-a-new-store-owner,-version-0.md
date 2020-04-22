@@ -25,11 +25,11 @@ The User is a seller store owner in the system.
 
 1\. The User chooses a user to appoint as an owner to his store.
 
-3\. If the chosen user is not registered or is already a one of the store’s owners
+2\. If the chosen user is not registered or is already a one of the store’s owners
 
 1. The system returns an error message to the User. 
 
-4\. Else:
+3\. Else:
 
 1. The system adds the new owner (the chosen user) as one of the store’s owners.
 
