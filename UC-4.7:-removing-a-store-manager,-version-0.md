@@ -6,7 +6,7 @@
 A store owner can remove the managers that he appointed.
 
 ### Actor:
-User, Store
+User.
 
 ### Pre-conditions:
 The User is a seller store owner in the system.
