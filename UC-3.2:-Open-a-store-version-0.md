@@ -14,6 +14,9 @@ A registered consumer can open a store. When a registered consumer opens a store
 2. A proper message is returned to the user.
 3. There will be a new store in the system.
 
+## Parameters:
+1. store details
+
 ## Actions:
 1. The user ask to open a new store with required store details.
 4. The system validates the data.
