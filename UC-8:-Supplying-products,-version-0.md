@@ -14,11 +14,11 @@ Customer.
 
 ### Pre-conditions:
 
-1\. The system started up successfully.
 
-2\. There is a supply system that is connected to the system.
 
-3\. The customer made a purchase.
+1\. There is a supply system that is connected to the system.
+
+2\. The customer made a purchase.
 
 ### Parameters:
 
