@@ -9,6 +9,8 @@ last name, user name, date of birth, password etc.) inserted into the
 [trading system](Glossary#trading-system-management) by the [system
 user](Glossary#user-type) when he register.
 
+**<h4> Billing address: </h4>** represent the details of a billing in the system. Includes: address, city, zipCode etc.
+
 **<h4 id="buyer"> Buyer: </h4>** type of [system user](Glossary#user-type) who can
 shop in the [system](Glossary#trading-system-management). For example:
 [BuyerRegisteredUser](Glossary#buyer-registered-user), [Guest](Glossary#guest), etc.
