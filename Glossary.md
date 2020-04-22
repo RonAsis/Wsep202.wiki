@@ -82,6 +82,8 @@ gets the [product](Glossary#product).
 
 **<h4> Manger store: </h4>** an object in the [system](Glossary#trading-system-management) that represents the connection between appointed [manager](Glossary#seller-store-manager) to a [store permission](Glossary#store-permission).
 
+**<h4> Password salt pair: </h4>** represents a hashed password with its related generated salt.
+
 **<h4> Payment details: </h4>** the details that the user need to enter in aim to perform any type of purchase.
 Payment details are: credit card number, cvv, card holder name and expiration date.
 
