@@ -85,6 +85,9 @@ Payment details are: credit card number, cvv, card holder name and expiration da
 **<h4 id="product"> Product: </h4>**
 describes an item in the [store](Glossary#store). Contains different characteristics (name, price,..).
 
+**<h4> ProductSn: </h4>**
+represents the serial number of a [product](Glossary#product) in the system. It's a unique identifier of a product.
+ 
 **<h4 id="public-purchase"> Public purchase: </h4>**
 a type of [store](Glossary#store) purchase. The purchase defined by the initial bid price
 and the sale duration. The [product](Glossary#product) will be sold to the
