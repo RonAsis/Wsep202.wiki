@@ -12,9 +12,9 @@ User, Store
 The User is a seller store owner in the system.
 
 ### Parameters: 
-1. The store
-2. The owner
-3. The new owner
+1\. The owner.
+2\. The store.
+3\. The new owner.
 
 ### Post-conditions:
 1\. The user that the User appointed, is one of the store’s owners.
