@@ -9,7 +9,7 @@
 ### Actors: User.
 
 ### Precondition:
-1. There are stores in the [Trading system](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-trading-system-management-).
+1. There are stores in the [Trading system](https://github.com/RonAsis/Wsep202/wiki/Glossary#-trading-system-management-).
 
 ### Postconditions:
 1. The information of the selected store is displayed by the system.
