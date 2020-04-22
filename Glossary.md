@@ -103,8 +103,11 @@ routes are, and what rules apply to them.
 represent different options for shopping in the [store](Glossary#store). For example:
 [immediate](Glossary#immediate-purchase)/[public](Glossary#public-purchase)/[lottery](Glossary#lottery-purchase) purchase.
 
-**<h4> Receipt: </h4>** an entity that containing the [user](Glossary#user-type)\'s purchase
+**<h4 id="receipt"> Receipt: </h4>** an entity that containing the [user](Glossary#user-type)\'s purchase
 history from a particular purchase.
+
+**<h4> ReceiptSn: </h4>**
+represents the serial number of a [receipt](Glossary#receipt) in the system. It's a unique identifier of a receipt.
 
 **<h4 id="register"> Register (action): </h4>** a [guest](Glossary#guest) who wants to connect to the
 [trading system](Glossary#trading-system-management) as a known member should enter
