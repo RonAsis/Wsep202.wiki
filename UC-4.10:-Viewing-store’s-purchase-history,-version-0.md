@@ -6,7 +6,7 @@
 A store owner can view his store’s purchase history.
 
 ### Actor:
-User, Store.
+User.
 
 ### Pre-conditions:
 The User is a seller store owner in the system.
