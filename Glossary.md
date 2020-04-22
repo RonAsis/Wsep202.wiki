@@ -156,6 +156,9 @@ a space that allows the [seller](Glossary#seller) to interact with the [buyer](G
 **<h4> Store permission: </h4>** options for managing permissions granted to a
 [store manager](Glossary#seller-store-manager).
 
+**<h4 id="store-rank"> Store rank: </h4>**
+The rating that [the users](Glossary#user-type) gave the [store](Glossary#store). A number between 0 (the lowest rank) and 5 (the highest rank).
+
 **<h4> Supply system: </h4>** type of [external service
 system](Glossary#external-service-management) who receive the package details and
 returns a confirmation/rejection about the request for supply.
