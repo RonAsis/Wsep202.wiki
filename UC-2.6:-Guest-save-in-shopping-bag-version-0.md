@@ -11,7 +11,7 @@
 
 ### Postconditions:
 1. The user is a Guest in the system.
-1. The selected product added successfully into the user's [Shopping Bag](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-shopping-bag-) of the visited store and to the user's [shopping Cart](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-shopping-cart-) as well.
+1. The selected product added successfully into the user's [Shopping Bag](https://github.com/RonAsis/Wsep202/wiki/Glossary#-shopping-bag-) of the visited store and to the user's [shopping Cart](https://github.com/RonAsis/Wsep202/wiki/Glossary#-shopping-cart-) as well.
 
 ### Parameters: 
 1. selectedProduct - the current product which its information returned by UC 2.4.2.
