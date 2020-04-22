@@ -36,3 +36,5 @@ input: products cart.
 output: receipts or nothing.
 
 
+
+* A product can't exists with out a store
