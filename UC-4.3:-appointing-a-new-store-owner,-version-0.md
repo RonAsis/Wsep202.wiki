@@ -6,13 +6,15 @@
 A store owner can appoint a registered user (that is not yet a store owner), to be another owner of his store. The appointed store owner has the same rights as his appointee.
 
 ### Actor: 
-User.
+User, Store
 
 ### Pre-conditions:
 The User is a seller store owner in the system.
 
 ### Parameters: 
-None.
+1. The store
+2. The owner
+3. The new owner
 
 ### Post-conditions:
 1\. The user that the User appointed, is one of the store’s owners.
@@ -21,9 +23,7 @@ None.
 
 ### Actions:
 
-1\. The User chooses to appoint another owner to his store.
-
-2\. The User chooses which user he wants to appoint as an owner of his store.
+1\. The User chooses a user to appoint as an owner to his store.
 
 3\. If the chosen user is not registered or is already a one of the store’s owners
 
