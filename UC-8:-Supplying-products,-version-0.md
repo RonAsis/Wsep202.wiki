@@ -26,7 +26,7 @@ Package details and the buyer’s details.
 
 ### Post-conditions:
 
-The database doesn’t change.
+None.
 
 ### Actions:
 
