@@ -12,9 +12,12 @@ User.
 The User is a seller store owner in the system.
 
 ### Parameters:
-1. The store
-2. Store owner
-3. Store manager
+
+1\. The store
+
+2\. Store owner
+
+3\. Store manager
 
 ### Post-conditions:
 The user/manager that the User chose, is no longer one of the store’s managers.
