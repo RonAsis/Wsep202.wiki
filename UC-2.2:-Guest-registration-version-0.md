@@ -7,7 +7,7 @@
 ### Actors: User
 
 ### Preconditions: 
-1. The user is a [Guest](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-guest-) in the system.
+1. The user is a [Guest](https://github.com/RonAsis/Wsep202/wiki/Glossary#-guest-) in the system.
 
 ### Postconditions:
 1. The User authentication details are saved successfully in the system.
