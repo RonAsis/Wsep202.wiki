@@ -21,7 +21,7 @@
 4. The system performs secured process on the authentication details.
 5. The system validates the input and checks existence of such user in the system.
 6. If found such user in the system with this  authentication details:
-	1. The system login the user as a [BuyerRegisteredUser](https://github.com/RonAsis/Wsep202/wiki/Glossary-Version-0#-buyer-registered-usersubscriber-)
+	1. The system login the user as a [BuyerRegisteredUser](https://github.com/RonAsis/Wsep202/wiki/Glossary#-buyer-registered-usersubscriber-)
 	2. The system returns indication about successful login.
 7. If there is no such user in the system or input is invalid:
 	1. The system returns a fail indication.
