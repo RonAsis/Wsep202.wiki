@@ -3,15 +3,19 @@
 ## UC 4.3: appointing a new store owner. 
 
 ### Description: 
+
 A store owner can appoint a registered user (that is not yet a store owner), to be another owner of his store. The appointed store owner has the same rights as his appointee.
 
-### Actor: 
-User, Store
+### Actor:
+ 
+User.
 
 ### Pre-conditions:
+
 The User is a seller store owner in the system.
 
 ### Parameters: 
+
 1\. The owner.
 
 2\. The store.
@@ -19,6 +23,7 @@ The User is a seller store owner in the system.
 3\. The new owner.
 
 ### Post-conditions:
+
 1\. The user that the User appointed, is one of the store’s owners.
 
 2\. The appointed store owner has the same rights as his appointee.
