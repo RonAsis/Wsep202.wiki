@@ -48,4 +48,3 @@ been received.
 ![Screenshot from 2020-03-22 01-24-04](https://user-images.githubusercontent.com/37842801/77238832-92514c00-6bdc-11ea-82ee-e69cc45b6371.png)
 
 ### System sequence diagram:
-![b](https://user-images.githubusercontent.com/37842801/77712989-53f5cb80-6fe6-11ea-8287-2d931bd6c4e8.jpg)
