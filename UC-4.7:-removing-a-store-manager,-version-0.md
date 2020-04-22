@@ -27,7 +27,7 @@ The user/manager that the User chose, is no longer one of the store’s managers
 
 1. The system returns an error message to the User. 
 
-4\. Else:
+3\. Else:
 
 1. The system removes the chosen user from being one of the store’s appointed managers. 
 
