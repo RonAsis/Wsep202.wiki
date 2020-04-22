@@ -15,6 +15,7 @@ Scenarios to prove it:
       1. Create new product in system and save in store
       2. The system returns a confirmation message
    4. else
+      
       2. The system returns an error message
 
 input: product details.
