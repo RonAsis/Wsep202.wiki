@@ -4,7 +4,7 @@
 ## Description: 
 A registered consumer can open a store. When a registered consumer opens a store he becomes the first store owner, in addition to being a registered consumer.
 
-## Actors: User
+## Actors: User, Store
 
 ## Preconditions:
 1. The user needs to be registered in the System.
@@ -15,12 +15,11 @@ A registered consumer can open a store. When a registered consumer opens a store
 3. There will be a new store in the system.
 
 ## Actions:
-1. The user ask to open a new store.
-2. The user fills in the required store details.
+1. The user ask to open a new store with required store details.
 4. The system validates the data.
 5. if the details are ok
    1. The system will open a new store.
-   2. The system will change the user setting to the owner.
+   2. The system addes the user to owners of store.
    3. The system returns a confirmation message to the user.
 6. else 
    1. The system returns an error message accordingly.
