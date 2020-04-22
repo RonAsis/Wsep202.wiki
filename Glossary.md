@@ -47,7 +47,7 @@ details and returning confirmation or rejection of the service.
 
 **<h4 id="filter-type"> Filter type: </h4>** the required manner to filter results
 of a [product](Glossary#product) search (ex: price range, [product](Glossary#product)
-rank, category, [store](Glossary#store) rank, etc.).
+rank, category, [store rank](Glossary#store-rank) rank, etc.).
 
 **<h4 id="filter-value"> Filter value: </h4>** the actual [product](Glossary#product) the [user](Glossary#user-type) wishes to search for.
 
@@ -157,7 +157,7 @@ a space that allows the [seller](Glossary#seller) to interact with the [buyer](G
 [store manager](Glossary#seller-store-manager).
 
 **<h4 id="store-rank"> Store rank: </h4>**
-The rating that [the users](Glossary#user-type) gave the [store](Glossary#store). A number between 0 (the lowest rank) and 5 (the highest rank).
+The rating that the [user](Glossary#user-type)s gave the [store](Glossary#store). A number between 0 (the lowest rank) and 5 (the highest rank).
 
 **<h4> Supply system: </h4>** type of [external service
 system](Glossary#external-service-management) who receive the package details and
