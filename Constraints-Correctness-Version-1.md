@@ -8,7 +8,7 @@ https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0
 
 ## 10\. At any given moment, there is a non-negative inventory of every product that exists in the system
 Scenarios to prove it:
-###  a. Add new product
+###  a. Add new product to existing store
    1. A store owner addes a new product to his store
    2. The system checks if the given amount is above 0 
    3. if the true
