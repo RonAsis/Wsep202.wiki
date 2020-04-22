@@ -20,7 +20,7 @@ The User is a seller store owner in the system.
 
 2\. The store.
 
-3\. The product
+3\. The product.
 
 ### Post-conditions:
 
