@@ -8,13 +8,17 @@ A store owner can set and edit the management options for his appointed managers
 Each store manager can have his own management options.
 
 ### Actor:
-SellerStoreOwner.
+User, Manager.
 
 ### Pre-conditions:
 The User is a seller store owner in the system.
 
 ### Parameters: 
-None.
+1\. The owner.
+
+2\. The Manager.
+
+3\. The permission.
 
 ### Post-conditions:
 
