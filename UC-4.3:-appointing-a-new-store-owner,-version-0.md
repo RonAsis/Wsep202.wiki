@@ -13,7 +13,9 @@ The User is a seller store owner in the system.
 
 ### Parameters: 
 1\. The owner.
+
 2\. The store.
+
 3\. The new owner.
 
 ### Post-conditions:
