@@ -46,8 +46,7 @@ system (in particular, not the [trading system](Glossary#trading-system-manageme
 details and returning confirmation or rejection of the service.
 
 **<h4 id="filter-type"> Filter type: </h4>** the required manner to filter results
-of a [product](Glossary#product) search (ex: price range, [product](Glossary#product)
-rank, category, [store rank](Glossary#store-rank) rank, etc.).
+of a [product](Glossary#product) search (ex: price range, [product rank](Glossary#product-rank), category, [store rank](Glossary#store-rank) rank, etc.).
 
 **<h4 id="filter-value"> Filter value: </h4>** the actual [product](Glossary#product) the [user](Glossary#user-type) wishes to search for.
 
@@ -84,6 +83,9 @@ Payment details are: credit card number, cvv, card holder name and expiration da
 
 **<h4 id="product"> Product: </h4>**
 describes an item in the [store](Glossary#store). Contains different characteristics (name, price,..).
+
+**<h4 id="product-rank"> Product rank: </h4>**
+The rating that the [user](Glossary#user-type)s gave the [product](Glossary#product). A number between 0 (the lowest rank) and 5 (the highest rank).
 
 **<h4> ProductSn: </h4>**
 represents the serial number of a [product](Glossary#product) in the system. It's a unique identifier of a product.
