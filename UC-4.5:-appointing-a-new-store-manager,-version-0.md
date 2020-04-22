@@ -12,7 +12,9 @@ User.
 The User is a seller store owner in the system.
 
 ### Parameters: 
-None.
+1. The store
+2. Store owner
+3. Store manager
 
 ### Post-conditions:
 1\. The registered user that the User appointed, is one of the store’s managers.
@@ -21,15 +23,13 @@ None.
 
 ### Actions:
 
-1\. The User chooses to appoint a new manager to his store.
+1\.  The User chooses a user to appoint as a manager to his store.
 
-2\. The User chooses which user he wants to appoint as a manager of his store.
-
-3\. If the chosen user is not registered or is already one of the store’s owners or managers:
+2\. If the chosen user is not registered or is already one of the store’s owners or managers:
 
 1. The system returns an error message to the User. 
 
-4\. Else:
+3\. Else:
 
 1. The system adds the new manager (the chosen user) as one of the store’s managers.
 
