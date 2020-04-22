@@ -19,6 +19,8 @@ shop in the [system](Glossary#trading-system-management). For example:
 bag](Glossary#shopping-bag) for each [store](Glossary#store). He can do any action a
 [guest](Glossary#guest) does except re-register.
 
+**<h4> Card action: </h4>** represent the purpose of the card. Can be 'PAY' action or 'CREDIT' action.
+
 **<h4 id="charge-system"> Charge system: </h4>** type of [external service
 system](Glossary#external-service-management) who receive the transaction details
 and returns a confirmation/rejection about the collection.
