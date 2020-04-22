@@ -11,7 +11,7 @@ The user could see his own purchase history in the system.
 1. The user needs to be registered to the system. 
 
 ## Postconditions:
-1. The user could see his purchase history.
+1. The user see's his purchase history.
 
 ## Actions:
 1. The user asks to see his purchase history.
