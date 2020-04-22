@@ -15,9 +15,9 @@ The User is a seller store owner in the system.
 
 1\. The store
 
-2\. Store owner
+2\. The owner
 
-3\. Store manager
+3\. The manager
 
 ### Post-conditions:
 The user/manager that the User chose, is no longer one of the store’s managers.
