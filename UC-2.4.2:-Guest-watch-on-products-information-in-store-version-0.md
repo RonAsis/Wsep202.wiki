@@ -25,7 +25,7 @@
 2. The system returns the information of the products in the store.
 
 ### Acceptance Tests:
-link to the section in the acceptance tests document.
+[UC 2.4.2: Guest watch on products information acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.4.2-Acceptance-Tests-Guest-watch-on-products-in-store-information)
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/svg/POzD2i9038NtEKMMkkW5kf3UGA5uW36Jqe7E3pDl56_lb5P4tIJmNhuFCXIOZEeN8bCHG_KtpPHQviGb4y3NyXECpmBrr021knleThAExhItFJyCP3w7Iuws2igXwA82jIDYrkE7VTkstJN3AkevxI2xm5zi2wP8n6prJp9eiEsN5m00.svg)
