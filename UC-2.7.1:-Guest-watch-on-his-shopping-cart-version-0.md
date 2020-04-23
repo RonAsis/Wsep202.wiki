@@ -22,8 +22,7 @@ None.
 2. The system returns a list of all the products in the cart.
 
 ### Acceptance Tests UC (positive and negative):
-
-![AT2 7 1N](https://user-images.githubusercontent.com/37221013/77624416-7508de80-6f4a-11ea-8d04-b325300fcbae.png)
+UC 2.7.1: Guest watch on his shopping cart acceptance tests
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/svg/NOv12i9034NtEKMMkkW5kf22Hn0FC4wZ1ZgPCCa8thufBGYkFloyzybadfhtiW2axbLwUL03ZOupQnB7k_qLjwyv5KZP-PESTW1W2nmkntb44gTs3Uzq_h67kySGz6QDkB0vrYTggtFFRiY2zgwgB2_CiH7x4yaSVwu0.svg)
