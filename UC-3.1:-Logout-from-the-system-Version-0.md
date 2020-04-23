@@ -22,10 +22,7 @@ A registered user can exit the system by using the logout option in the can log 
 
 ## Acceptance Tests Ucs (positive and negative)
 
-1. Data: The user is logged in to system. 
-Expected Result: Success: user is logged-out 
-2. Data: The user information wasn’t in the logged in list.
-Expected Result: Failure: returns error message 
+[UC 3.1: logout acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-3.1-Acceptance-Tests-Logout-from-the-system)
 
 ## Sequence diagram:
 
