@@ -22,6 +22,9 @@ The user could see his own purchase history in the system.
 4. else 
    1. The system will send an error message back to the user.
 
+## Acceptance Tests Ucs (positive and negative)
+
+[UC 3.7: view purchase history acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-3.7-Acceptance-Tests-View-personal-purchase-history)
 
 ## Sequence diagram:
 
