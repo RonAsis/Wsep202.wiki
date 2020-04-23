@@ -27,7 +27,7 @@
 	1. The system returns a fail indication.
 
 ### Acceptance Tests (negative and positive):
-UC 2.2: Guest registration acceptance tests
+[UC 2.3: Guest Login acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.3-Acceptance-Tests-Guest-login)
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/svg/XP5H3e8m38RVUue-wWCN8D6WyGGQ3p2XmIPZaAqpuVOM612CnfSj_TV_s_gl26AynCO2c2YjYys3F7IgSScTSOBty27S-Y3KW1fAuPSHcbg69JkcqnoZbld1jZMxtIdAavm2Z73hBYI6RTYl_fauxGE4okXP-XbMaumILSdy7xaXmBRCbdTYZc43Xef-COoLSIhaW9vgLb5zWBX2XmpIwEVOaxykRMD4P0FX5uEBrWAvQdDvogHGNR_d3G00.svg)
