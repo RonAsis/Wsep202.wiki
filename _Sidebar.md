@@ -19,9 +19,9 @@
 * [2.8- Guest purchase products](https://github.com/RonAsis/Wsep202/wiki/UC-2.8:-Guest-purchase-products-version-0)
 
 ### Use Case 3: Buyer Registered:
-* [3.1- Logout from the system](https://github.com/RonAsis/Wsep202/wiki/UC-3.1:-Logout-from-the-system-Version-0)
-* [3.2- Open a store](https://github.com/RonAsis/Wsep202/wiki/UC-3.2:-Open-a-store-version-0)
-* [3.7- View personal purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-3.7:-View-personal-purchase-history-Version-0)
+* [3.1- Logout from the system](https://github.com/RonAsis/Wsep202/wiki/UC-3.1:-Logout-from-the-system)
+* [3.2- Open a store](https://github.com/RonAsis/Wsep202/wiki/UC-3.2:-Open-a-store)
+* [3.7- View personal purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-3.7:-View-personal-purchase-history)
 
 ### Use Case 4: Seller Store Owner:
 * [4.1- Managing store’s products](https://github.com/RonAsis/Wsep202/wiki/UC-4.1:-managing-store%E2%80%99s-products,-version-0)
