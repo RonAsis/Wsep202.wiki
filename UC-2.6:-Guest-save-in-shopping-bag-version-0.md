@@ -35,7 +35,8 @@
 4. If the product is not available in the store’s stock:
    1. The system indicates that the product is not available in store's stock so process failed.
 
-![2 6](https://user-images.githubusercontent.com/37221013/77668235-d2714f80-6f8b-11ea-9221-76d35212babd.png)
+### Acceptance Tests UC (positive and negative):
+[UC 2.6: Guest save in shopping bag acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.6:-Guest-save-in-shopping-bag-acceptance-tests)
 
 
 ### System sequence diagram: 
