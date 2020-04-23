@@ -32,8 +32,7 @@ None.
    1. The system  indicate about fail of the search.
 
 ### Acceptance Tests UC (positive and negative):
-
-![2 5 1 3](https://user-images.githubusercontent.com/37221013/77664275-bfa84c00-6f86-11ea-82e9-368ae05dda3e.png)
+[UC 2.5.1.3: Guest search product by keyword acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.3:-Guest-search-product-by-keyword-acceptance-tests)
 
 
 ### System sequence diagram:
