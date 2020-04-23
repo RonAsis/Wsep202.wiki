@@ -22,7 +22,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case 2 - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC-version-0)
 
-* [Use Case 3 - Buyer Registered](https://github.com/RonAsis/Wsep202/wiki/UC-3:-Buyer-Registered-version-0)
+* [Use Case 3 - Buyer Registered](https://github.com/RonAsis/Wsep202/wiki/UC-3:-Buyer-Registered)
 
 * [Use Case 4 - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner,-version-0)
 
