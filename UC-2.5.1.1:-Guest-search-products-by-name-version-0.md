@@ -31,8 +31,7 @@ None.
 
 ### Acceptance Tests (positive and negative):
 
-
-![2 5 1](https://user-images.githubusercontent.com/37221013/77663141-6855ac00-6f85-11ea-9689-7668f46180b1.png)
+[UC 2.5.1.1: Guest search products by name acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.1:-Guest-search-products-by-name-acceptance-tests)
 
 
 
