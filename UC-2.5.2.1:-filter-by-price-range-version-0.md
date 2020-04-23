@@ -33,7 +33,8 @@
    1. The system shows an indication about fail of the filter.
 
 
-![2 5 2 1](https://user-images.githubusercontent.com/37221013/77664800-67257e80-6f87-11ea-9974-3a9d92e337cd.png)
+### Acceptance tests:
+[UC 2.5.2.1: Guest filter by price range acceptance tests.](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.1-Acceptance-Tests-Guest-filter-by-price-range-acceptance-test)
 
 
 ### System sequence diagram:
