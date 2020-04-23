@@ -48,8 +48,7 @@
       1. The system let the user know about it and continue to check for availability of the other products. 
 
 ### Acceptance Tests UC (positive and negative):
-
-![AT2 8 1 1](https://user-images.githubusercontent.com/37221013/77632116-3711b780-6f56-11ea-8a66-58fc79e1db3e.png)
+UC 2.8.1.1: Immediate purchase acceptance tests
 
 ### System sequence diagram:
 ![](https://plantuml-server.kkeisuke.app/svg/ZLFBRi8m4BpxA_O84Y2rbqevL4ZqWjGRuWECim6hZktQQwJyVTT9o0Een2dopkpCUDVPHfA1Kcs4a8cSJVK9W_1SqqfxQGcEyQvmQ29XFIljBZASyGbmIDwRfWU4LAIlah3J35Y1ks9eJwkEKy1n1zPju7tpiNaRAJTKPZdmph01naNAdJwuCYcAIo6oqlfpO9zIiwzhB3LxccQXEDYtZhJYcrxGSaX9sjal9AbDN7dPr5pjZyinxH3V44XZG5k8vDIFW1vYo-a42b3jQJIybmOOn6UZupfxpDaW0y9L6bqo33F-UdBNpX9YKWgnn8uyn9lkeO1uqNxnV0YtoCksVnp1T8yjmZcp30JyJHXvCEphgVU5MSCqvgnd7dQ8o_Iyo89v2hMd5aKJiQUz9bxnVVvLpaolxNdAGfk_sGTUcVIayp5tnI-pLMFDFlb315SZk0fu2t1xmkskhQFnYR40WDZoX__HFm00.svg)
