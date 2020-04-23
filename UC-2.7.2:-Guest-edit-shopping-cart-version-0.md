@@ -30,8 +30,7 @@
    1. The system shows indication that it failed to remove selectedProduct.
 
 ### Acceptance Tests UC (positive and negative):
-
-![2 7 2](https://user-images.githubusercontent.com/37221013/77668841-9ee2f500-6f8c-11ea-9053-1c4e2e10f715.png)
+UC 2.7.2: Guest edit shopping cart acceptance tests
 
 
 ### System sequence diagram:
