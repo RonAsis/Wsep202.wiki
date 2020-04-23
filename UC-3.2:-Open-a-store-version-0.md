@@ -27,6 +27,9 @@ A registered consumer can open a store. When a registered consumer opens a store
 6. else 
    1. The system returns an error message accordingly.
 
+## Acceptance Tests Ucs (positive and negative)
+
+[UC 3.2: open store acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-3.2-Acceptance-Tests-Open-a-store)
 
 ## Sequence diagram:
 
