@@ -30,8 +30,8 @@
    1. The system indicate about fail of the filter process.
 
 ### Acceptance Tests (positive and negative): 
+[UC 2.5.2.2: Guest filter by product rank acceptance tests.](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.2-Acceptance-Tests-Guest-filter-by-product-rank-acceptance-test)
 
-![2 5 2 2f](https://user-images.githubusercontent.com/37221013/77667032-62ae9500-6f8a-11ea-8cc6-560269d95426.png)
 
 
 ### System sequence diagram:
