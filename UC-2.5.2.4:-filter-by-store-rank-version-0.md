@@ -34,7 +34,7 @@
 
 ### Acceptance Tests (positive and negative): 
 
-![2 5 2 4](https://user-images.githubusercontent.com/37221013/77667665-2f203a80-6f8b-11ea-8f23-4961fbb0b399.png)
+[UC 2.5.2.4: Guest filter by store rank acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.4:-Guest-filter-by-store-rank-acceptance-tests)
 
 
 ### System sequence diagram:
