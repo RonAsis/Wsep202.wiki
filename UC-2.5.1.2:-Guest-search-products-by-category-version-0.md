@@ -32,8 +32,8 @@ None.
    1. The system shows an indication about fail of the search.
 
 ### Acceptance Tests (positive and negative):
+[UC 2.5.1.2: Guest search products by category acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.2:-Guest-search-products-by-category-acceptance-tests)
 
-![2 5 1 2](https://user-images.githubusercontent.com/37221013/77663788-21b48180-6f86-11ea-9beb-481a7e5f8bae.png)
 
 
 ### System sequence diagram:
