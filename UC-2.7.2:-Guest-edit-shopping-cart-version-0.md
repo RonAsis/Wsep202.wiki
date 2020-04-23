@@ -30,7 +30,7 @@
    1. The system shows indication that it failed to remove selectedProduct.
 
 ### Acceptance Tests UC (positive and negative):
-UC 2.7.2: Guest edit shopping cart acceptance tests
+[UC 2.7.2: Guest edit shopping cart acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.7.2:-Guest-edit-shopping-cart-acceptance-tests)
 
 
 ### System sequence diagram:
