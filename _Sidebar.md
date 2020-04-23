@@ -38,7 +38,7 @@
 * [6.4- View store and buyer's purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator-version-0)
 
 ### Use Case 7: Money Collection System
-* [7- Charge money](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System-version-0)
+* [7- Charge money](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System)
 
 ### Use Case 8: Supplying products
 * [8- Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0) 
