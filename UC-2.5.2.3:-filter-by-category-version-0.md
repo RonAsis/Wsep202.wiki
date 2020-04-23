@@ -34,7 +34,7 @@
 
 ### Acceptance Tests (positive and negative): 
 
-![2 5 2 3](https://user-images.githubusercontent.com/37221013/77667386-c8028600-6f8a-11ea-865d-196999a1b31f.png)
+[UC 2.5.2.3: Guest filter by category acceptance tests.](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.2.3:-Guest-filter-by-category-acceptance-tests)
 
 
 ### System sequence diagram:
