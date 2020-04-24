@@ -18,7 +18,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary)
 
-* [Use Case 1 - System](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System-version-0)
+* [Use Case 1 - System](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System)
 
 * [Use Case 2 - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC-version-0)
 
@@ -26,9 +26,9 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case 4 - Seller Store Owner](https://github.com/RonAsis/Wsep202/wiki/UC-4:-seller-store-owner,-version-0)
 
-* [Use Case 5 - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager-version-0)
+* [Use Case 5 - Seller Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager)
 
-* [Use Case 6 - System administrator](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator-version-0)
+* [Use Case 6 - System administrator](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator)
 
 * [Use Case 7 - Money collection system](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System)
 
