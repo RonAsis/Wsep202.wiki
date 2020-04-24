@@ -35,7 +35,7 @@
 5. continue from step no. 4 in actions of UC no. 2.8.1.1.
 
 ### Acceptance Tests UC (positive and negative):
-UC 2.8.2.1: Visible discount acceptance tests
+[UC 2.8.2.1: Visible discount acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.8.2.1:-Visible-discount-acceptance-tests)
 
 
 ### System sequence diagram:
