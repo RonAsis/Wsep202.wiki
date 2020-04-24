@@ -46,4 +46,4 @@ Authentication details.
 ![uc1 1](https://user-images.githubusercontent.com/37290904/77804659-287beb00-7091-11ea-85e0-f53afea8e3bc.jpg)
 
 ### System sequence diagram:
-![1 1](https://user-images.githubusercontent.com/37290904/77801864-bd2f1a80-708a-11ea-8c61-9a488ecf3c53.png)
+![plantuml](https://user-images.githubusercontent.com/37290904/80253040-310c1500-8681-11ea-858e-fd0225eac8dd.png)
