@@ -2,7 +2,7 @@
 
 ## UC 6.4:  view store and buyer's purchase history.
 
-### Description: 
+### Description - 6.4.1: 
 Administrator can view store purchase history.
 
 ### Actors:
