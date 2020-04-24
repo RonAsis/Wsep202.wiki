@@ -23,7 +23,7 @@ administratorUsername, storeId.
 
 2. The system check if store exists:
 
-3. If *store* exists:
+3. If store exists:
 
    1. The system gets all of the receipts that are connected to this storeId.
 
