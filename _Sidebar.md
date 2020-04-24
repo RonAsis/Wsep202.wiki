@@ -32,10 +32,10 @@
 * [4.10- Viewing store’s purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history,-version-0)
 
 ### Use Case 5.1: Seller Store Manager:
-* [5.1- Validate permissions of Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager-version-0)
+* [5.1- Validate permissions of Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager)
 
 ### Use Case 6: System Administrator: 
-* [6.4- View store and buyer's purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator-version-0)
+* [6.4- View store and buyer's purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator)
 
 ### Use Case 7: Money Collection System
 * [7- Charge money](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System)
