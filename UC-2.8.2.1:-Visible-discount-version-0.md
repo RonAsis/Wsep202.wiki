@@ -35,8 +35,7 @@
 5. continue from step no. 4 in actions of UC no. 2.8.1.1.
 
 ### Acceptance Tests UC (positive and negative):
-
-![2 8 2 1](https://user-images.githubusercontent.com/37221013/77652317-b911d880-6f76-11ea-9b9f-b732a417efa6.png)
+UC 2.8.2.1: Visible discount acceptance tests
 
 
 ### System sequence diagram:
