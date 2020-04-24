@@ -21,7 +21,7 @@ administratorUsername, storeId.
 
 1\. The User selects “view store purchase history”:
 
-2. The system check if *store* exists:
+2. The system check if store exists:
 
 3. If *store* exists:
 
