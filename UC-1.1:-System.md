@@ -14,7 +14,7 @@ User, External systems (charge system, supply system, security system).
 1. The user is an Administrator in the system.
 
 ### Parameters:
-Authentication details.
+username, password.
 
 ### Post-conditions:
 1. The system started up successfully.
