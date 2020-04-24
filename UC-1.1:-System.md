@@ -28,7 +28,7 @@ Authentication details.
 
 3\. If there were connection problems between the system and the external systems:
 
-1. The system returns an error message accordingly.
+1. The system returns an error message accordingly and not rising.
 
 4\. Else:
 
