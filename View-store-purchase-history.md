@@ -3,7 +3,7 @@
 ## UC 6.4:  view store and buyer's purchase history.
 
 ### Description: 
-Administrator can view store and buyer's purchase history.
+Administrator can view store purchase history.
 
 ### Actors:
 User.
@@ -12,47 +12,27 @@ User.
 1. The user is an Administrator in the system.
 
 ### Post-conditions:
-The store and buyer's purchase history don't change.
+The store purchase history don't change.
 
 ### Parameters:
-user: User <br>
-Or <br>
-store: Store.
+administratorUsername, storeId.
 
 ### Actions:
-1\. The system presents 2 options: “view buyer purchase history that performed in all stores” or “view store purchase history from all buyers”.
 
-2\. If the User selects “view buyer purchase history that performed in all stores”:
-
-1. The User selects buyer (*user: User*).
-
-2. The system check if *user* exists:
-
-3. If *user* exists:
-
-   1. The system gets all of *user* purchase history that performed in all stores (that are connected to *user*).
-
-   2. The system returns all of *user* purchase history that performed in all stores (that are connected to *user*).
-
-4. Else:
-
-   1. The system returns an error message accordingly.
-
-3\. If the User selects “view store purchase history from all buyers”:	
-
-1. The User selects store (*store: Store*).
+1\. The User selects “view store purchase history”:
 
 2. The system check if *store* exists:
 
-3. If *store* exists: 
+3. If *store* exists:
 
-   1. The system gets all of *store* purchase history from all buyers (that are connected to *store*).
+   1. The system gets all of the receipts that are connected to this storeId.
 
-   2. The system returns all of *store* purchase history from all buyers (that are connected to *store*).
+   2. The system returns all of store purchase history(=receipts) that performed in store (that are connected to storeId).
 
 4. Else:
 
    1. The system returns an error message accordingly.
+
 
 ### Acceptance Tests Ucs (positive and negative):
 ![uc6 4](https://user-images.githubusercontent.com/37290904/77807446-e5be1100-7098-11ea-9c84-862bc1845b1e.jpg)
