@@ -27,7 +27,7 @@ administratorUsername, storeId.
 
    1. The system gets all of the receipts that are connected to this storeId.
 
-   2. The system returns all of store purchase history(=receipts) that performed in store (that are connected to storeId).
+   2. The system returns all of store purchase history(=receipts) that performed in store (that is connected to storeId).
 
 4. Else:
 
