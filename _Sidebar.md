@@ -7,7 +7,7 @@
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary)
 
 ### Use Case 1: System:
-* [1.1 - system](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System-version-0)
+* [1.1 - system](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System)
 
 ### Use Case 2: Guest Buyer:
 * [2.2- Guest registration](https://github.com/RonAsis/Wsep202/wiki/UC-2.2:-Guest-registration)
