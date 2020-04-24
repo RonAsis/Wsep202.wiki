@@ -4,7 +4,7 @@
 
 ### UC 2.5.1: Guest search products
 
-[UC 2.5.1.1: Guest search products by name](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.1:-Guest-search-products-by-name-version-0)
+[UC 2.5.1.1: Guest search products by name](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.1:-Guest-search-products-by-name)
 
 [UC 2.5.1.2: Guest search products by category](https://github.com/RonAsis/Wsep202/wiki/UC-2.5.1.2:-Guest-search-products-by-category-version-0)
 
