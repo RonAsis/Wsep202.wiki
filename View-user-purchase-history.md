@@ -38,4 +38,4 @@ administratorUsername, userName.
 ![uc6 4](https://user-images.githubusercontent.com/37290904/77807446-e5be1100-7098-11ea-9c84-862bc1845b1e.jpg)
 
 ### System sequence diagram:
-![6 4](https://user-images.githubusercontent.com/37290904/77807833-1d798880-709a-11ea-9517-d20027915a12.png)
+![plantuml (2)](https://user-images.githubusercontent.com/37290904/80273093-14e79280-86d8-11ea-97d6-1ad9291df6a6.png)
