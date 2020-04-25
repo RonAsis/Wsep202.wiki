@@ -19,7 +19,7 @@ administratorUsername, storeId.
 
 ### Actions:
 
-1\. The User selects “view store purchase history”:
+1. The User selects “view store purchase history”:
 
 2. The system check if store exists:
 
