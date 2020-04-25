@@ -43,7 +43,7 @@ username, password.
 3. The system returns a confirmation message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc1 1](https://user-images.githubusercontent.com/37290904/77804659-287beb00-7091-11ea-85e0-f53afea8e3bc.jpg)
+![Screenshot from 2020-04-25 10-23-41](https://user-images.githubusercontent.com/37290904/80273896-f2a54300-86de-11ea-88d0-efaa8ba8ade9.png)
 
 ### System sequence diagram:
 ![plantuml](https://user-images.githubusercontent.com/37290904/80253040-310c1500-8681-11ea-858e-fd0225eac8dd.png)
