@@ -19,7 +19,7 @@ administratorUsername, userName.
 
 ### Actions:
 
-1\. The User selects “view user purchase history”:
+1. The User selects “view user purchase history”:
 
 2. The system check if user exists:
 
