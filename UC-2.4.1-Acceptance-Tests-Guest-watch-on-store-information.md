@@ -1,2 +1,2 @@
 ## Testing Table for Guest watch on store information:
-![](https://user-images.githubusercontent.com/37221013/80116753-0477d080-858f-11ea-8d41-0a8181768f55.png)
+![](https://user-images.githubusercontent.com/37221013/80349537-0fc14980-8878-11ea-9e33-87d3026396fe.png)
