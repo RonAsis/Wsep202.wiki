@@ -1,2 +1,2 @@
 ## Testing Table for Guest watch on his shopping cart:
-![](https://user-images.githubusercontent.com/37221013/80156035-9ac9e780-85cb-11ea-9e54-74436482fd13.png)
+![](https://user-images.githubusercontent.com/37221013/80350496-7abf5000-8879-11ea-9506-1fbabe1e32d7.png)
