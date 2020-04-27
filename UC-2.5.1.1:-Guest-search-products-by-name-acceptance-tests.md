@@ -1,2 +1,2 @@
 ## Testing Table for Guest search products by name:
-![](https://user-images.githubusercontent.com/37221013/80146455-8b8e6e00-85ba-11ea-8bab-9fef594a5e36.png)
+![](https://user-images.githubusercontent.com/37221013/80350111-e9e87480-8878-11ea-9878-6eddc9a4c5f6.png)
