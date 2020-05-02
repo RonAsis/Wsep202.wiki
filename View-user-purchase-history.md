@@ -35,7 +35,7 @@ administratorUsername, userName.
 
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc6 4](https://user-images.githubusercontent.com/37290904/77807446-e5be1100-7098-11ea-9c84-862bc1845b1e.jpg)
+![Screenshot from 2020-05-02 16-04-53](https://user-images.githubusercontent.com/37290904/80864938-b2b9ff00-8c8e-11ea-9285-d43a20c1ec29.png)
 
 ### System sequence diagram:
 ![plantuml (2)](https://user-images.githubusercontent.com/37290904/80273093-14e79280-86d8-11ea-97d6-1ad9291df6a6.png)
