@@ -35,7 +35,7 @@ userName, storeId
    1. The system returns an error message accordingly.
 
 ### Acceptance Tests Ucs (positive and negative):
-![uc5 1](https://user-images.githubusercontent.com/37290904/77807328-8a8c1e80-7098-11ea-84d5-1764fa6df6b9.jpg)
+![Screenshot from 2020-05-02 14-06-23](https://user-images.githubusercontent.com/37290904/80862474-21429100-8c7e-11ea-8af4-bfe286e2c81e.png)
 
 ### System sequence diagram:
 ![5 1](https://user-images.githubusercontent.com/37290904/77805781-d1c3e080-7093-11ea-9350-2b0988edaa22.png)
