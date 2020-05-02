@@ -35,7 +35,7 @@ administratorUsername, storeId.
 
 
 ### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-05-02 15-56-29](https://user-images.githubusercontent.com/37290904/80864785-8b166700-8c8d-11ea-93a0-a5f22017a10c.png)
+![Screenshot from 2020-05-02 15-57-33](https://user-images.githubusercontent.com/37290904/80864804-b26d3400-8c8d-11ea-9d00-18de7320b71c.png)
 
 ### System sequence diagram:
 ![plantuml (3)](https://user-images.githubusercontent.com/37290904/80273317-dc48b880-86d9-11ea-931c-0f61532c3125.png)
