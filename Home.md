@@ -32,7 +32,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case 7 - Money collection system](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System)
 
-* [Use Case 8 - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0)
+* [Use Case 8 - Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products)
 
 * [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-0)
   
