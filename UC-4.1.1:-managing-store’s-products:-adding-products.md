@@ -44,7 +44,8 @@ The products that the User chose to add are in the store’s products.
 
 1. The system returns a confirmation message to the User.
 
-### Acceptance Tests Ucs (positive and negative):
+### Acceptance Tests:
+https://github.com/RonAsis/Wsep202/wiki/UC-4.1.1:-managing-store%E2%80%99s-products:-adding-products,-acceptance-tests
 ![Screenshot from 2020-03-27 01-13-29](https://user-images.githubusercontent.com/37842801/77705405-416c9980-6fc8-11ea-8e75-459929e8ec45.png)
 
 ### System sequence diagram:
