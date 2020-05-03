@@ -24,12 +24,12 @@
 * [3.7- View personal purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-3.7:-View-personal-purchase-history)
 
 ### Use Case 4: Seller Store Owner:
-* [4.1- Managing store’s products](https://github.com/RonAsis/Wsep202/wiki/UC-4.1:-managing-store%E2%80%99s-products,-version-0)
-* [4.3- Appointing a new store owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.3:-appointing-a-new-store-owner,-version-0)
-* [4.5- Appointing a new store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.5:-appointing-a-new-store-manager,-version-0)
-* [4.6- Setting and editing the management options for an appointed manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager,-version-0)
-* [4.7- Removing a store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.7:-removing-a-store-manager,-version-0)
-* [4.10- Viewing store’s purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history,-version-0)
+* [4.1- Managing store’s products](https://github.com/RonAsis/Wsep202/wiki/UC-4.1:-managing-store%E2%80%99s-products)
+* [4.3- Appointing a new store owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.3:-appointing-a-new-store-owner)
+* [4.5- Appointing a new store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.5:-appointing-a-new-store-manager)
+* [4.6- Setting and editing the management options for an appointed manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager)
+* [4.7- Removing a store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.7:-removing-a-store-manager)
+* [4.10- Viewing store’s purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history)
 
 ### Use Case 5.1: Seller Store Manager:
 * [5.1- Validate permissions of Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager)
@@ -41,4 +41,4 @@
 * [7- Charge money](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System)
 
 ### Use Case 8: Supplying products
-* [8- Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products,-version-0) 
+* [8- Supplying products](https://github.com/RonAsis/Wsep202/wiki/UC-8:-Supplying-products) 
