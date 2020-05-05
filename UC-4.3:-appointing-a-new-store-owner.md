@@ -46,8 +46,8 @@ The User is a seller store owner in the system.
 
 4. The system returns a confirmation message to the User. 
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-03-27 03-03-19](https://user-images.githubusercontent.com/37842801/77707901-99f76300-6fd7-11ea-8fd8-17e6ea41517e.png)
+### Acceptance Tests:
+[UC 4.3: appointing a new store owner, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.3:-appointing-a-new-store-owner,-acceptance-tests)
 
 ### System sequence diagram:
 ![a (1)](https://user-images.githubusercontent.com/37842801/77710597-8d770880-6fdf-11ea-8c25-9152e7344840.jpg)
