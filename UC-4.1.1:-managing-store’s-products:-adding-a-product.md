@@ -1,6 +1,6 @@
 # Use cases: seller store owner.
 
-## UC 4.1.1: managing store’s products - adding products.
+## UC 4.1.1: managing store’s products - adding a product.
 
 ### Description:
 
