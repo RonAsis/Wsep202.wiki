@@ -27,8 +27,8 @@ The store’s purchase history doesn’t change.
 
 3\. The system returns all of the receipt the are connected to store (the store’s purchase history) to the User. 
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-03-27 04-40-04](https://user-images.githubusercontent.com/37842801/77712535-1b092700-6fe5-11ea-9c9d-8be929f88f15.png)
+### Acceptance Tests:
+[UC 4.10: Viewing store’s purchase history, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history,-acceptance-tests)
 
 ### System sequence diagram:
 ![a](https://user-images.githubusercontent.com/37842801/77712670-83580880-6fe5-11ea-8e68-459a53a46670.jpg)
