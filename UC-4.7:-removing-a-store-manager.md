@@ -38,8 +38,8 @@ The user/manager that the User chose, is no longer one of the store’s managers
 
 3. The system returns a confirmation message to the User. 
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-03-27 04-16-27](https://user-images.githubusercontent.com/37842801/77711348-c9ab6880-6fe1-11ea-8130-5dba43869d37.png)
+### Acceptance Tests:
+[UC 4.7: removing a store manager, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.7:-removing-a-store-manager,-acceptance-tests)
 
 ### System sequence diagram:
 ![c](https://user-images.githubusercontent.com/37842801/77713039-6cfe7c80-6fe6-11ea-937a-fa44fe51e09d.jpg)
