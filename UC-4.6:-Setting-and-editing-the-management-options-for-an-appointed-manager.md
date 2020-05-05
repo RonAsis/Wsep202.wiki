@@ -50,8 +50,8 @@ The management options of the user (manager) that the User appointed have been s
 
    1. The system returns a confirmation message to the User. 
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-03-27 04-09-33](https://user-images.githubusercontent.com/37842801/77711037-e7c49900-6fe0-11ea-933a-4317d5caf6b5.png)
+### Acceptance Tests:
+[UC 4.6: Setting and editing the management options for an appointed manager, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager,-acceptance-tests)
 
 ### System sequence diagram:
 ![a](https://user-images.githubusercontent.com/37842801/77709518-6539da80-6fdc-11ea-9bb3-e7859a480c3d.jpg)
