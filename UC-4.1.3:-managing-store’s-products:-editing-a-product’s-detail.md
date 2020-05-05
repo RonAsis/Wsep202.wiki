@@ -48,8 +48,8 @@ The product that the User chose to edit the detail of, will have the new detail.
 
 1. The system returns a confirmation message to the User. 
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-03-27 01-40-04](https://user-images.githubusercontent.com/37842801/77706775-fb193980-6fcb-11ea-8620-7fa70960e193.png)
+### Acceptance Tests:
+[UC 4.1.3: managing store’s products: editing a product’s detail, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.1.3:-managing-store%E2%80%99s-products:-editing-a-product%E2%80%99s-detail,-acceptance-tests)
 
 ### System sequence diagram:
 ![a](https://user-images.githubusercontent.com/37842801/77709878-7afbcf80-6fdd-11ea-8000-1dccfc4fea38.jpg)
