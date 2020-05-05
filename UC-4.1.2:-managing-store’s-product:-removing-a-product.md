@@ -45,7 +45,7 @@ The products that the User chose to remove from his store, are not in the storeâ
 1. The system returns a confirmation message to the User.
 
 ### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-03-27 01-24-01](https://user-images.githubusercontent.com/37842801/77705981-cf954f80-6fc9-11ea-8c31-d4ebf54f58ed.png)
+[UC 4.1.2: managing storeâ€™s products: removing a product, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.1.2:-managing-store%E2%80%99s-products:-removing-a-product,-acceptance-tests)
 
 ### System sequence diagram:
 ![a](https://user-images.githubusercontent.com/37842801/77709803-41c35f80-6fdd-11ea-8e39-450f4b59c3ae.jpg)
