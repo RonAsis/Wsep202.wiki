@@ -1,8 +1,8 @@
-# System administrator
+# Use cases: System administrator
 
-## UC 6.4:  view user purchase history.
+## UC 6.4:  viewing store and buyer's purchase history.
 
-### Description: 
+### Description - 6.4.2: 
 Administrator can view user purchase history.
 
 ### Actors:
@@ -34,8 +34,8 @@ administratorUsername, userName.
    1. The system returns an error message accordingly.
 
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-05-02 16-04-53](https://user-images.githubusercontent.com/37290904/80864938-b2b9ff00-8c8e-11ea-9285-d43a20c1ec29.png)
+### Acceptance Tests:
+[UC 6.4.2: viewing user purchase history, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-6.4.2:-viewing-user-purchase-history,-acceptance-tests)
 
 ### System sequence diagram:
 ![plantuml (2)](https://user-images.githubusercontent.com/37290904/80273093-14e79280-86d8-11ea-97d6-1ad9291df6a6.png)
