@@ -1,4 +1,4 @@
-# Seller Store Manager
+# Use cases: Seller Store Manager
 
 ## UC 5.1: Managing a store
 
@@ -34,8 +34,8 @@ userName, storeId
 
    1. The system returns an error message accordingly.
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-05-02 15-52-12](https://user-images.githubusercontent.com/37290904/80864697-f4e24100-8c8c-11ea-88a6-a5f2697a4f2f.png)
+### Acceptance Tests:
+[UC 5.1: Managing a store, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Managing-a-store,-acceptance-tests)
 
 ### System sequence diagram:
 ![5 1](https://user-images.githubusercontent.com/37290904/77805781-d1c3e080-7093-11ea-9350-2b0988edaa22.png)
