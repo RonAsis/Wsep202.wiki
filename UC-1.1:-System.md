@@ -42,8 +42,8 @@ username, password.
 
 3. The system returns a confirmation message accordingly.
 
-### Acceptance Tests Ucs (positive and negative):
-![Screenshot from 2020-05-02 13-04-55](https://user-images.githubusercontent.com/37290904/80861194-9b224c80-8c75-11ea-8f80-5b8de76ab7e9.png)
+### Acceptance Tests:
+[UC 1.1: system, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-system,-acceptance-tests)
 
 ### System sequence diagram:
 ![plantuml](https://user-images.githubusercontent.com/37290904/80253040-310c1500-8681-11ea-858e-fd0225eac8dd.png)
