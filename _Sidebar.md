@@ -32,7 +32,7 @@
 * [4.10- Viewing store’s purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-4.10:-Viewing-store%E2%80%99s-purchase-history)
 
 ### Use Case 5.1: Seller Store Manager:
-* [5.1- Validate permissions of Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Seller-Store-Manager)
+* [5.1- Validate permissions of Store Manager](https://github.com/RonAsis/Wsep202/wiki/UC-5.1:-Managing-a-store)
 
 ### Use Case 6: System Administrator: 
 * [6.4- View store and buyer's purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator)
