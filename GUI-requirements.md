@@ -22,4 +22,4 @@
  21. The default option at each filter ruler will be the option that is placed in the center of the ruler.
  22. There should be a clear button to make it easier to the user to enter new details to the same form again.
  23. Each page will contains a proper title that describes the current page.
- 
+ 24. If there is a long list of item the system will allow a search option with key words in order to help the user.
