@@ -24,11 +24,11 @@ A new discount policy is added to the store
 
 ### Actions:
 
-1\. The User chooses to add a new policy to his store.
+1\. The User chooses to add a new visible policy to his store.
 
 2\. The User chooses the products for this discount.
 
-3\. The User inserts the precentage of discount and end date.
+3\. The User inserts the precentage of discount, end date and condition.
 
 4\. The system creates a new policy.
 
@@ -53,7 +53,7 @@ The discount is updated
 
 ### Actions:
 
-1\. The User chooses to edit an existing policy.
+1\. The User chooses to edit an existing visible policy.
 
 2\. The User inserts the changes.
 
