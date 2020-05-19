@@ -41,6 +41,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 * [constraint number 10](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-1)
 
 ## Version 2
+* [GUI Requirements](https://github.com/RonAsis/Wsep202/wiki/GUI-requirements)
 
 ## Version 3
 
