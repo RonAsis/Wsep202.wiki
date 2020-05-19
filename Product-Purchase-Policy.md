@@ -1,5 +1,5 @@
 ### Description:
-limits the amount the buyer can buy
+limits the days the buyer can buy
 
 ### Actor:
 User, Product, Store
