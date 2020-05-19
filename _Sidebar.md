@@ -25,6 +25,7 @@
 
 ### Use Case 4: Seller Store Owner:
 * [4.1- Managing store’s products](https://github.com/RonAsis/Wsep202/wiki/UC-4.1:-managing-store%E2%80%99s-products)
+* [4.2 - Defining and editing store's purchases and discounts types & products' purchases and discounts policies ](https://github.com/RonAsis/Wsep202/wiki/UC-4.2:-defining-and-editing-store's-purchases-and-discounts-types-&-products'-purchases-and-discounts-policies)
 * [4.3- Appointing a new store owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.3:-appointing-a-new-store-owner)
 * [4.5- Appointing a new store manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.5:-appointing-a-new-store-manager)
 * [4.6- Setting and editing the management options for an appointed manager](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager)
