@@ -1,3 +1,3 @@
 ## Testing Table for open store:
 
-![image](https://user-images.githubusercontent.com/37842196/80145947-b2987000-85b9-11ea-9ef5-6ba5b5c6e139.png)
+![image](https://user-images.githubusercontent.com/37842196/82365713-afa66900-9a19-11ea-88a3-a2b0fcbd6c31.png)
