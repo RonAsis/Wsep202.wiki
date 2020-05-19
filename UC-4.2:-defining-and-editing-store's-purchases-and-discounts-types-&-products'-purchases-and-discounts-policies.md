@@ -16,14 +16,15 @@ User, Store, Products, Other users
 
 The User must be an owner of a store.
 
-### Parameters:
+### Discount:
+[Visible](https://github.com/RonAsis/Wsep202/wiki/Visible-Discount) \
+[Conditional](https://github.com/RonAsis/Wsep202/wiki/Conditional-Discount)\
+[Composed](https://github.com/RonAsis/Wsep202/wiki/Composed-Discount)
 
-1\. The User.
+### Purchase:
+[Product](https://github.com/RonAsis/Wsep202/wiki/Product-Purchase-Policy)\
+[User](https://github.com/RonAsis/Wsep202/wiki/User-Purchse-Policy)\
+[Store](https://github.com/RonAsis/Wsep202/wiki/Store-Purchase-Policy)\
+[System](https://github.com/RonAsis/Wsep202/wiki/System-Purchase-Policy)\
+[Composed](https://github.com/RonAsis/Wsep202/wiki/Composed-Purchase-Policy)
 
-2\. The store.
-
-3\. different from policy to policy
-
-### Post-conditions:
-
-The products that the User chose to remove from his store, are not in the store’s products.
