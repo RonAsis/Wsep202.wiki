@@ -1,5 +1,5 @@
 ### Description:
-Composed from simple purchase policies as store, system, shopping cart, product and product.
+Composed from simple purchase policies as store, system, user and product.
 
 ### Actor:
 User, Purchase Policies, Store
