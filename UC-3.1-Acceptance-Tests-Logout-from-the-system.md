@@ -1,3 +1,3 @@
 ## Testing Table for logout:
 
-![](https://user-images.githubusercontent.com/37842196/80138396-6fd09b00-85ad-11ea-9259-163bc7cbd49c.png)
+![](https://user-images.githubusercontent.com/37842196/82365608-8c7bb980-9a19-11ea-8c15-847a4a2c8ca0.png)
