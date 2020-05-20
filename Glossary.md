@@ -29,6 +29,9 @@ and returns a confirmation/rejection about the collection.
 
 **<h4> Composed discount: </h4>** a purchase that is composed from simple discounts as visible and conditional discounts.
 
+**<h4> Composed purchase policy: </h4>**
+a [purchase policy](Glossary#purchase-policy) that composed from simple purchase policies as [store](Glossary#store-purchase-policy), [system](Glossary#system-purchase-policy), [user](Glossary#user-purchase-policy) and [product](Glossary#product-purchase-policy).
+
 **<h4 id="conditional-discount"> Conditional discount: </h4>** a type of
 possible discount. Consists of discount duration, discount percentage
 and discount terms. This discount presented to [buyer](Glossary#buyer)s, but
@@ -94,10 +97,13 @@ Payment details are: credit card number, cvv, card holder name and expiration da
 **<h4 id="product"> Product: </h4>**
 describes an item in the [store](Glossary#store). Contains different characteristics (name, price,..).
 
+**<h4 id="product-purchase-policy"> product purchase policy: </h4>**
+a [purchase policy](Glossary#purchase-policy) that limits the days the buyer can buy the [product](Glossary#product).
+
 **<h4 id="product-rank"> Product rank: </h4>**
 The rating that the [user](Glossary#user-type)s gave the [product](Glossary#product). A number between 0 (the lowest rank) and 5 (the highest rank).
 
-**<h4> ProductSn: </h4>**
+**<h4> productSn: </h4>**
 represents the serial number of a [product](Glossary#product) in the system. It's a unique identifier of a product.
  
 **<h4 id="public-purchase"> Public purchase: </h4>**
@@ -168,12 +174,21 @@ a space that allows the [seller](Glossary#seller) to interact with the [buyer](G
 **<h4 id="store-permission"> Store permission: </h4>** options for managing permissions granted to a
 [store manager](Glossary#seller-store-manager).
 
+**<h4 id="store-purchase-policy"> Store purchase policy: </h4>**
+a [purchase policy](Glossary#purchase-policy) that limits the amount of [product](Glossary#product)s the [buyer](Glossary#buyer) can buy in [store](Glossary#store).
+
 **<h4 id="store-rank"> Store rank: </h4>**
 The rating that the [user](Glossary#user-type)s gave the [store](Glossary#store). A number between 0 (the lowest rank) and 5 (the highest rank).
 
 **<h4> Supply system: </h4>** type of [external service
 system](Glossary#external-service-management) who receive the package details and
 returns a confirmation/rejection about the request for supply.
+
+**<h4 id="system-purchase-policy"> System purchase policy: </h4>**
+a [purchase policy](Glossary#purchase-policy) that limits the days that the [store](Glossary#store) does not work in.
+
+**<h4 id="user-purchase-policy"> User purchase policy: </h4>**
+a [purchase policy](Glossary#purchase-policy) that limits the countries that the [store](Glossary#store) can deliver to.
 
 **<h4 id="user-type"> System user (user type): </h4>**
 represent different entities (roles) in the [trading system](Glossary#trading-system-management) as
