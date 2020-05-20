@@ -1,6 +1,6 @@
 # Acceptance Tests
 
-## Use Case 2: Guest Buyer:
+## Use Case 2: Guest Buyer
 ###  UC 2.2 - Register(positive case):
 1. Navigate to "Register" page.
 2. Insert valid authentication details.
@@ -67,4 +67,121 @@ OUTCOME: show shopping-cart information.
 4. Press "Purchase" button.
 OUTCOME: show success message. (DIDN'T WORK)
 
+###  UC 2.8 - Purchase products(negative case):
+1. Navigate to "Sopping-cart" page.
+2. Press "Purchase Shopping Cart" button.
+3. Insert invalid authentication details.
+4. Press "Purchase" button.
+OUTCOME: show error message.
 
+## Use Case 3 : Buyer Registered
+###  UC 3.1 - Logout(positive case):
+<u>Scenario 1(NO):</u>
+1. Navigate to "Logout" page.
+2. Press "No" button.
+OUTCOME: navigate back to "Products" page.
+<u>Scenario 1(YES):</u>
+1. Navigate to "Logout" page.
+2. Press "Yes" button.
+OUTCOME: navigate back to "Login" page.
+
+###  UC 3.2 - Open store(positive case):
+1. Navigate to "Open-Store" page.
+2. Insert valid authentication details.
+3. Press "Open Store" button.
+OUTCOME: navigate to "Owned Stores" page which contains the new store we opened.
+
+###  UC 3.7 - View personal purchase history(positive case):
+1. Navigate to "History-purchase" page.
+OUTCOME: show receipts information. 
+
+## Use Case 4: Seller Store Owner
+###  UC 4.1 - Managing store’s products(positive case):
+<u>Scenario 1(adding a product):</u>
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Add new product" button.
+5. Insert valid authentication details.
+6. Press "Add product" button.
+OUTCOME: show success message. (DIDN'T WORK)
+<u>Scenario 2(editing a product’s detail):</u>
+<u>Scenario 3(remove a product):</u>
+
+###  UC 4.2 - Managing store’s policies(positive case):
+
+###  UC 4.3 - Appointing a new store owner(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Owners" button.
+5. Choose an owner from the scrolled list of user names.
+6. Press "Add owner" button.
+OUTCOME: show success message and the name of the new owner in the "Username" list.
+
+###  UC 4.5 - Appointing a new store manager(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Managers" button.
+5. Choose a manager from the scrolled list of user names.
+6. Press "Add manager" button.
+OUTCOME: show success message and the name of the new owner in the "Username" list.
+
+###  UC 4.6 - Setting and editing the permissions for an appointed manager(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Managers" button.
+5. Navigate to a manager from "Username" list.
+6. Choose a permission to add from the scrolled list of permissions.
+7. Press "Add permission" button.
+OUTCOME: the permission was added to the list of permissions under the specific manager name.
+
+###  UC 4.7 - Removing a store manager(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Managers" button.
+5. Navigate to a manager from "Username" list.
+6. Press "Remove manager" button.
+OUTCOME: the permission was added to the list of permissions under the specific manager name.
+
+###  UC 4.10 - Viewing store’s purchase history(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "View Purchase History" button.
+OUTCOME: show receipts information. 
+
+## Use Case 5.1: Seller Store Manager
+###  UC 5.1 - Validate permissions of Store Manager(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Managers" button.
+5. Navigate to a manager from "Username" list.
+6. See what permissions this manager has.
+(DIDN'T WORK)
+
+## Use Case 6: System Administrator
+###  UC 6.4 - View store and buyer's purchase history
+(DIDN'T WORK)
+
+## Use Case 7: Money Collection System
+###  UC 7 - Charge money(positive case):
+1. Navigate to "Sopping-cart" page.
+2. Press "Purchase Shopping Cart" button.
+3. Insert valid authentication details.
+4. Press "Purchase" button.
+OUTCOME: show success message. (DIDN'T WORK)
+
+###  UC 7 - Charge money(negative case):
+1. Navigate to "Sopping-cart" page.
+2. Press "Purchase Shopping Cart" button.
+3. Insert invalid authentication details.
+4. Press "Purchase" button.
+OUTCOME: show error message.
+
+## Use Case 8: Supplying products
+###  UC 8 - Supplying products(positive case):
+(DIDN'T WORK)
