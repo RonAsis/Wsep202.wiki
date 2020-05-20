@@ -7,6 +7,7 @@
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary)
 * [GUI Requirements](https://github.com/RonAsis/Wsep202/wiki/GUI-requirements)
 * [Acceptance Tests](https://github.com/RonAsis/Wsep202/wiki/AcceptanceTests)
+* [State Charts](https://github.com/RonAsis/Wsep202/wiki/State-Charts)
 
 ### Use Case 1: System:
 * [1.1 - system](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System)
