@@ -13,7 +13,7 @@ User.
 1. The user is a SellerStoreManager in the system.
 
 ### Parameters:
-userName, storeId
+username, storeId
 
 ### Post-conditions:
 1. The store's purchase history doesn't change.
