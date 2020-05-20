@@ -11,11 +11,11 @@ This Class Diagram is White Diagram: Describe only classes and dependencies.
 
 ![image](https://user-images.githubusercontent.com/37269047/82411441-705c3480-9a7a-11ea-84c0-ce28ea09ad3a.png)
 
-# discounts
+# discounts policy
 
 ![image](https://user-images.githubusercontent.com/37269047/82411590-bc0ede00-9a7a-11ea-9b18-7346289e50ad.png)
 
-# policy
+# purchase policy
 
 ![image](https://user-images.githubusercontent.com/37269047/82411770-114aef80-9a7b-11ea-8b22-88a877862f4d.png)
 
