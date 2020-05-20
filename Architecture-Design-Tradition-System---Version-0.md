@@ -4,7 +4,15 @@ In this documentation we go to present the Architecture Design of Trading System
 ![image](https://user-images.githubusercontent.com/37269047/82408746-f1183200-9a74-11ea-890e-97bee6769647.png)
 
 
-The Architecture divide into Two Layers:
+The Architecture divide into 4 Layers:
+
+## Pretension Layer 
+The interface API of the user with the system
+
+## Communication Layer 
+enable to Pretension Layer communication with the server
+### Controllers
+for each service we create controller for communication with this service.
 
 ## Service Layer 
 This layer is use for to get service from the Server.
@@ -92,3 +100,4 @@ Its use as API to the components.
 
 ### The Facades
 * **TradingSystemFacade** - Used to allow communication with the component TradingSystemManagement.
+* **ServiceFacade** - Used to allow send notification from the server to the client, the domain create communication with service with the ServiceFacade.
