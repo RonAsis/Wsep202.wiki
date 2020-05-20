@@ -1,6 +1,6 @@
 # Acceptance Tests
 
-## Use Case 2: Guest Buyer
+<id="UC2">## Use Case 2: Guest Buyer
 ###  UC 2.2 - Register(positive case):
 1. Navigate to "Register" page.
 2. Insert valid authentication details.
