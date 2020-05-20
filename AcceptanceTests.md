@@ -1,10 +1,16 @@
 # Acceptance Tests
 [Use Case 2: Guest Buyer](AcceptanceTests#UC2)
+
 [Use Case 3: Buyer Registered](AcceptanceTests#UC3)
+
 [Use Case 4: Seller Store Owner](AcceptanceTests#UC4)
+
 [Use Case 5: Seller Store Manager](AcceptanceTests#UC5)
+
 [Use Case 6: System Administrator](AcceptanceTests#UC6)
+
 [Use Case 7: Money Collection System](AcceptanceTests#UC7)
+
 [Use Case 8: Supplying products](AcceptanceTests#UC8)
 
 **<h2 id="UC2">Use Case 2: Guest Buyer</h2>**
