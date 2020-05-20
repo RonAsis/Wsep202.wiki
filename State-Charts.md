@@ -29,4 +29,4 @@
 ![OwnedStores](https://user-images.githubusercontent.com/37290904/82392341-4be96380-9a4c-11ea-83b2-4d9a3a5b279d.jpg)
 
 ### Edit Stores pasge:
-[EditStores-eeeddddiittttt.pdf](https://github.com/RonAsis/Wsep202/files/4653978/EditStores-eeeddddiittttt.pdf)
+![EditStores](https://user-images.githubusercontent.com/37290904/82392410-74715d80-9a4c-11ea-8ac4-1da43c53dd8f.jpg)
