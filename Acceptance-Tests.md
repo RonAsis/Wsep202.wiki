@@ -74,7 +74,7 @@ OUTCOME: show success message. (DIDN'T WORK)
 4. Press "Purchase" button.
 OUTCOME: show error message.
 
-<h2 id="UC3">Use Case 3 : Buyer Registered</h2>
+**<h2 id="UC3">Use Case 3 : Buyer Registered</h2>**
 ###  UC 3.1 - Logout(positive case):
 <u>Scenario 1(NO):</u>
 1. Navigate to "Logout" page.
@@ -95,7 +95,7 @@ OUTCOME: navigate to "Owned Stores" page which contains the new store we opened.
 1. Navigate to "History-purchase" page.
 OUTCOME: show receipts information. 
 
-<h2 id="UC4">Use Case 4: Seller Store Owner</h2>
+**<h2 id="UC4">Use Case 4: Seller Store Owner</h2>**
 ###  UC 4.1 - Managing store’s products(positive case):
 <u>Scenario 1(adding a product):</u>
 1. Navigate to "Owned-stores" page.
@@ -153,7 +153,7 @@ OUTCOME: the permission was added to the list of permissions under the specific 
 3. Press "View Purchase History" button.
 OUTCOME: show receipts information. 
 
-<h2 id="UC5">Use Case 5: Seller Store Manager</h2>
+**<h2 id="UC5">Use Case 5: Seller Store Manager</h2>**
 ###  UC 5.1 - Validate permissions of Store Manager(positive case):
 1. Navigate to "Owned-stores" page.
 2. Choose a store.
@@ -163,11 +163,11 @@ OUTCOME: show receipts information.
 6. See what permissions this manager has.
 (DIDN'T WORK)
 
-<h2 id="UC6">Use Case 6: System Administrator</h2>
+**<h2 id="UC6">Use Case 6: System Administrator</h2>**
 ###  UC 6.4 - View store and buyer's purchase history
 (DIDN'T WORK)
 
-<h2 id="UC7">Use Case 7: Money Collection System</h2>
+**<h2 id="UC7">Use Case 7: Money Collection System</h2>**
 ###  UC 7 - Charge money(positive case):
 1. Navigate to "Sopping-cart" page.
 2. Press "Purchase Shopping Cart" button.
@@ -182,6 +182,6 @@ OUTCOME: show success message. (DIDN'T WORK)
 4. Press "Purchase" button.
 OUTCOME: show error message.
 
-<h2 id="UC8">Use Case 8: Supplying products</h2>
+**<h2 id="UC8">Use Case 8: Supplying products</h2>**
 ###  UC 8 - Supplying products(positive case):
 (DIDN'T WORK)
