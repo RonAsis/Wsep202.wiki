@@ -5,6 +5,7 @@
 * [Class Diagram](https://github.com/RonAsis/Wsep202/wiki/Class-Diagram-Trading-System---Version-0)
 * [Constraints Correctness](https://github.com/RonAsis/Wsep202/wiki/Constraints-Correctness-Version-1)
 * [Glossary](https://github.com/RonAsis/Wsep202/wiki/Glossary)
+* [GUI Requirements](https://github.com/RonAsis/Wsep202/wiki/GUI-requirements)
 * [Acceptance Tests](https://github.com/RonAsis/Wsep202/wiki/AcceptanceTests)
 
 ### Use Case 1: System:
