@@ -185,14 +185,14 @@ OUTCOME: show receipts information.
 
 **<h2 id="UC7">Use Case 7: Money Collection System</h2>**
 ###  UC 7 - Charge money(positive case):
-1. Navigate to "Sopping-cart" page.
+1. Navigate to "Shopping-cart" page.
 2. Press "Purchase Shopping Cart" button.
 3. Insert valid authentication details.
 4. Press "Purchase" button.
 OUTCOME: show success message. (DIDN'T WORK)
 
 ###  UC 7 - Charge money(negative case):
-1. Navigate to "Sopping-cart" page.
+1. Navigate to "Shopping-cart" page.
 2. Press "Purchase Shopping Cart" button.
 3. Insert invalid authentication details.
 4. Press "Purchase" button.
