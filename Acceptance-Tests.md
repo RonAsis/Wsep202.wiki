@@ -1,13 +1,13 @@
 # Acceptance Tests
 
 <h2 id="UC2">Use Case 2: Guest Buyer</h2>
-###  UC 2.2 - Register(positive case):
+<h3 UC 2.2 - Register(positive case):</h3>
 1. Navigate to "Register" page.
 2. Insert valid authentication details.
 3. Press "Register" button.
 OUTCOME: show success message.
 
-###  UC 2.2 - Register(negative case):
+###  UC 2.2 - Register(negative case):</h2>
 1. Navigate to "Register" page.
 2. Insert invalid authentication details.
 3. Press "Register" button.
