@@ -42,6 +42,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 ## Version 2
 * [GUI Requirements](https://github.com/RonAsis/Wsep202/wiki/GUI-requirements)
+* [Acceptance Tests](https://github.com/RonAsis/Wsep202/wiki/AcceptanceTests)
 * [Use Case 4.2 - define & edit Policies](https://github.com/RonAsis/Wsep202/wiki/UC-4.2:-defining-and-editing-store's-purchases-and-discounts-types-&-products'-purchases-and-discounts-policies)
 
 ## Version 3
