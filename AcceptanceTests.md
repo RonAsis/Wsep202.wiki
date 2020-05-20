@@ -56,6 +56,7 @@ OUTCOME: show the relevant products.
 4. Choose products' amount.
 5. Press "Add to shopping-cart" button.
 OUTCOME: navigates to "Sopping-cart" page and shows the chosen product with it's proper amount in the cart.
+
 <u>Scenario 2:</u>
 1. Navigate to "Products" page.
 2. Choose a product to add to cart.
@@ -69,6 +70,7 @@ OUTCOME: navigates to "Sopping-cart" page and shows the chosen product with it's
 2. Choose a product to edit it's amount.
 3. Edit products' amount.
 OUTCOME: products' amount changed in the shopping-cart.
+
 <u>Scenario 2(watch):</u>
 1. Navigate to "Sopping-cart" page.
 OUTCOME: show shopping-cart information. 
@@ -93,6 +95,7 @@ OUTCOME: show error message.
 1. Navigate to "Logout" page.
 2. Press "No" button.
 OUTCOME: navigate back to "Products" page.
+
 <u>Scenario 1(YES):</u>
 1. Navigate to "Logout" page.
 2. Press "Yes" button.
@@ -110,16 +113,16 @@ OUTCOME: show receipts information.
 
 **<h2 id="UC4">Use Case 4: Seller Store Owner</h2>**
 ###  UC 4.1 - Managing store’s products(positive case):
-<u>Scenario 1(adding a product):</u>
+<u>Scenario 1(adding/editing a product):</u>
 1. Navigate to "Owned-stores" page.
 2. Choose a store.
 3. Press "Edit Store" button.
 4. Press "Add new product" button.
 5. Insert valid authentication details.
-6. Press "Add product" button.
+6. Press "Add/Edit product" button.
 OUTCOME: show success message. (DIDN'T WORK)
-<u>Scenario 2(editing a product’s detail):</u>
-<u>Scenario 3(remove a product):</u>
+
+<u>Scenario 2(remove a product):</u>
 
 ###  UC 4.2 - Managing store’s policies(positive case):
 
