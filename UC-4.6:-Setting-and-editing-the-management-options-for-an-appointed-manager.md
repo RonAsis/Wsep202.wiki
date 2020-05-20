@@ -26,27 +26,26 @@ The management options of the user (manager) that the User appointed have been s
 
 ### Actions:
 
-1\. The User chooses to set/edit the management options for an appointed manager.
+1\. The User chooses which user he wants to edit/set the management options of.
 
-2\. The User chooses which user he wants to edit/set the management options of.
-
-3\. If the chosen user wasn’t appointed as store manager by the User: 
+2\. If the chosen user wasn’t appointed as store manager by the User: 
 
 1. The system returns an error message to the User. 
 
-4\. Else:
+3\. Else:
+1. The User chooses to set/edit the management options for an appointed manager.
 
-1. The User chooses the management option that he wants to edit/set.
+2. The User chooses the management option that he wants to edit/set.
 
-2. The User enters the new management option.
+3. The User enters the new management option.
 
-3. The system changes the management option of the chosen user.
+4. The system changes the management option of the chosen user.
 
-4. If there was a problem changing the management option of the chosen user:
+5. If there was a problem changing the management option of the chosen user:
 
    1. The system returns an error message to the User. 
 
-5. Else:
+6. Else:
 
    1. The system returns a confirmation message to the User. 
 
