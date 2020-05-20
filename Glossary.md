@@ -27,6 +27,8 @@ and returns a confirmation/rejection about the collection.
 
 **<h4> Complete purchase: </h4>** a purchase that ended with the user who made the purchase getting a receipt.
 
+**<h4> Composed discount: </h4>** a purchase that is composed from simple discounts as visible and conditional discounts.
+
 **<h4 id="conditional-discount"> Conditional discount: </h4>** a type of
 possible discount. Consists of discount duration, discount percentage
 and discount terms. This discount presented to [buyer](Glossary#buyer)s, but
