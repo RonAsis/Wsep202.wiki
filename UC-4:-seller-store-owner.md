@@ -5,6 +5,8 @@
 
 [UC 4.2: defining and editing store's purchases and discounts types & products' purchases and discounts policies.](https://github.com/RonAsis/Wsep202/wiki/UC-4.2:-defining-and-editing-store's-purchases-and-discounts-types-&-products'-purchases-and-discounts-policies)
 
+[UC 4.4 - remove appointed owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.4:-removing-a-store-owner)
+
 [UC 4.5: appointing a new store manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.5:-appointing-a-new-store-manager)
 
 [UC 4.6: Setting and editing the management options for an appointed manager.](https://github.com/RonAsis/Wsep202/wiki/UC-4.6:-Setting-and-editing-the-management-options-for-an-appointed-manager)
