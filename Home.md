@@ -47,5 +47,6 @@ Documents for the system according by the [requirements](https://github.com/RonA
 * [Use Case 4.2 - define & edit Policies](https://github.com/RonAsis/Wsep202/wiki/UC-4.2:-defining-and-editing-store's-purchases-and-discounts-types-&-products'-purchases-and-discounts-policies)
 
 ## Version 3
+* [Use case 4.4 - remove appointed owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.4:-removing-a-store-owner)
 
 ## Version 4
