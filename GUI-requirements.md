@@ -45,4 +45,4 @@ correspond to boolean values).
  43. Links should have an explanation of where they go.
  44. Visted links shopuld appear in a different color.
  45. Add navigation controls (Back, Forward, Home).
- 56. 
+ 46. Text should be scannable (can be read quickly).
