@@ -33,7 +33,7 @@ The user/removedOwner that the User/owner chose, is no longer one of the storeâ€
 
 2\. If the chosen user wasnâ€™t appointed as store owner by the User: 
 
-1. The system indicates it.
+1. The system indicates that an error occurred.
 
 3\. Else:
 
@@ -45,7 +45,7 @@ The user/removedOwner that the User/owner chose, is no longer one of the storeâ€
 
 4. The system removes the store from being one of the storeâ€™s that the removed owners and managers own\manage.
 
-3. The system indicates it.
+3. The system indicates that the removal succeeded.
 
 ### Acceptance Tests:
 [UC 4.4: removing a store owner, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.4:-removing-a-store-owner,-acceptance-tests)
