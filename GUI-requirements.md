@@ -32,4 +32,17 @@
 correspond to boolean values).
  31. Use radio buttons radio buttons for related choices when only one for related choices, when only one choice can be activated at a time (often corresponds to enum / constant values).
  32. Use text fields (usually with a label) when the user may type in anything they want.
- 33. use lists when thene are many fixed choices (too many for radio buttons to be practical) and you want all choices visible on the screen at once.
+ 33. Use lists when thene are many fixed choices (too many for radio buttons to be practical) and you want all choices visible on the screen at once.
+ 34. Use combo boxes (with scrolls) when there are many fixed choices, but you don't want to take up screen real estate by showing them all at once.
+ 35. Use a tabbed pane (same as in chrom) when there are many screens that the user may want to switch between at any moment.
+ 36. Use dialog boxes or option panes to present temporary screens or options.
+ 37. Use feedback- response from the control to the user before, during, or after an interaction.
+ 38. Make sure it's easy for user to find controls that are meant to be interacted with (visibility).
+ 39. Make sure that evey object on the screen has a physical property that indicates or influences how it is to be used (affordance).
+ 40. Use text that is not too small for elderly / visually impaired users.
+ 41. Use alternative text or add images visually impaired users.
+ 42. Add site map or other means to navigate the site.
+ 43. Links should have an explanation of where they go.
+ 44. Visted links shopuld appear in a different color.
+ 45. Add navigation controls (Back, Forward, Home).
+ 56. 
