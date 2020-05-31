@@ -26,15 +26,9 @@ The User is a seller store owner in the system.
 
 ### Post-conditions:
 
-If all of the store's owners approved the appointing of the new owner:
-
 1\. The user that the User appointed, is one of the store’s owners.
 
 2\. The appointed store owner has the same rights as his appointee.
-
-Else
-
-1\.  The user that the User appointed, is not one of the store’s owners.
 
 ### Actions:
 
