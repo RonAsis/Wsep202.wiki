@@ -34,9 +34,9 @@ The User is a seller store owner in the system.
 
 1\. The User chooses a user to appoint as an owner to his store.
 
-2\. If the chosen user is not registered or is already a one of the store’s owners
+2\. If the chosen user is not registered or is already a one of the store’s owners:
 
-1. The system returns an error message to the User. 
+1. The system indicates that an error occurred.
 
 3\. Else:
 
@@ -52,13 +52,13 @@ The User is a seller store owner in the system.
 
    3. The system sets the new owner’s (the user’s) appointee to be the User.
 
-   4. The system returns a confirmation message to the User. 
+   4. The system indicates that the appointing succeeded.
 
 4. Else:
 
    1. The system doesn't add the new owner as one of the store's owners.
 
-   2. The system returns an error message to the the User.
+   2. The system indicates that an error occurred.
 
 ### Acceptance Tests:
 [UC 4.3: appointing a new store owner, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-4.3:-appointing-a-new-store-owner,-acceptance-tests)
