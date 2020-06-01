@@ -1,6 +1,6 @@
-### Guest page:
-[Guest](https://github.com/RonAsis/Wsep202/files/4654008/Guest.pdf)
-![Guest](https://user-images.githubusercontent.com/37290904/82392461-94088600-9a4c-11ea-9e1c-dd8d485ba291.jpg)
+### Guest and Logged In User page:
+[LoggedInUserAndGuest.pdf](https://github.com/RonAsis/Wsep202/files/4708724/LoggedInUserAndGuest.pdf)
+![LoggedInUserAndGuest](https://user-images.githubusercontent.com/37842801/83366004-f9e1ff80-a3b4-11ea-8e94-183c75b63ad5.png)
 
 ### Login page:
 [Login](https://github.com/RonAsis/Wsep202/files/4654012/Login.pdf)
@@ -22,10 +22,6 @@
 [Register](https://github.com/RonAsis/Wsep202/files/4654021/Register.pdf)
 ![Register](https://user-images.githubusercontent.com/37290904/82392664-20b34400-9a4d-11ea-8943-7dd7e678565c.jpg)
 
-### Logged In User page:
-[Logged In User](https://github.com/RonAsis/Wsep202/files/4654009/LoggedInUser-eddiiiiittttttt.pdf)
-![LoggedInUser](https://user-images.githubusercontent.com/37290904/82392499-a97db000-9a4c-11ea-86f5-a10b57ef9bab.jpg)
-
 ### Logout page:
 [Logout](https://github.com/RonAsis/Wsep202/files/4654013/Logout.pdf)
 ![Logout](https://user-images.githubusercontent.com/37290904/82392551-d5993100-9a4c-11ea-9f80-59169a137613.jpg)
@@ -34,10 +30,10 @@
 [Open Store](https://github.com/RonAsis/Wsep202/files/4654015/OpenStore.pdf)
 ![OpenStore](https://user-images.githubusercontent.com/37290904/82392588-f3ff2c80-9a4c-11ea-956a-b83e90dc5e64.jpg)
 
-### Owned Stores page:
-[Owned Stores](https://github.com/RonAsis/Wsep202/files/4654017/OwnedStores.pdf)
-![OwnedStores](https://user-images.githubusercontent.com/37290904/82392341-4be96380-9a4c-11ea-83b2-4d9a3a5b279d.jpg)
+### Owned and Managed Stores page:
+[OwnedStoresAndManagedStores.pdf](https://github.com/RonAsis/Wsep202/files/4708726/OwnedStoresAndManagedStores.pdf)
+![OwnedStoresAndManagedStores](https://user-images.githubusercontent.com/37842801/83366035-1da54580-a3b5-11ea-9f80-b19ed7b04e34.jpg)
 
 ### Edit Stores page:
-[Edit Stores](https://github.com/RonAsis/Wsep202/files/4654007/EditStores-eeeddddiittttt.pdf)
-![EditStores](https://user-images.githubusercontent.com/37290904/82392410-74715d80-9a4c-11ea-8ac4-1da43c53dd8f.jpg)
+[EditStores.pdf](https://github.com/RonAsis/Wsep202/files/4708727/EditStores.pdf)
+![EditStores](https://user-images.githubusercontent.com/37842801/83366049-37468d00-a3b5-11ea-92e6-2ce211cb027c.jpg)
