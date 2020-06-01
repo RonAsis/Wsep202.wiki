@@ -120,9 +120,14 @@ OUTCOME: show receipts information.
 4. Press "Add new product" button.
 5. Insert valid authentication details.
 6. Press "Add/Edit product" button.
-OUTCOME: show success message. (DIDN'T WORK)
+OUTCOME: show success message. 
 
 <u>Scenario 2(remove a product):</u>
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Choose a product.
+4. Press "X" button.
+OUTCOME: the product is deleted. 
 
 ###  UC 4.2 - Managing store’s policies(positive case):
 
@@ -177,11 +182,11 @@ OUTCOME: show receipts information.
 4. Press "Managers" button.
 5. Navigate to a manager from "Username" list.
 6. See what permissions this manager has.
-(DIDN'T WORK)
 
 **<h2 id="UC6">Use Case 6: System Administrator</h2>**
 ###  UC 6.4 - View store and buyer's purchase history
-(DIDN'T WORK)
+1. Navigate to "purchase-history" page.
+OUTCOME: show receipts information.
 
 **<h2 id="UC7">Use Case 7: Money Collection System</h2>**
 ###  UC 7 - Charge money(positive case):
@@ -200,4 +205,3 @@ OUTCOME: show error message.
 
 **<h2 id="UC8">Use Case 8: Supplying products</h2>**
 ###  UC 8 - Supplying products(positive case):
-(DIDN'T WORK)
