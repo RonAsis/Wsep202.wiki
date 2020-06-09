@@ -3,7 +3,11 @@ In this documentation we go to present the Architecture Design of Trading System
 
 ![image](https://user-images.githubusercontent.com/37269047/84199726-511b5a80-aaae-11ea-91af-bb35d6c0630b.png)
 
-The Architecture divide into 4 Layers:
+The Architecture divide into 6 Layers:
+
+## Data Layer 
+
+## Data Base
 
 ## Pretension Layer 
 The interface API of the user with the system
