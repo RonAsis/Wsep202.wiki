@@ -1,7 +1,7 @@
 # General
 In this documentation we go to present the Architecture Design of Trading System.
 
-![image](https://user-images.githubusercontent.com/37269047/84199726-511b5a80-aaae-11ea-91af-bb35d6c0630b.png)
+![image](https://user-images.githubusercontent.com/37269047/84240376-9a979400-ab06-11ea-964b-69ac2b515843.png)
 
 The Architecture divide into 6 Layers:
 
