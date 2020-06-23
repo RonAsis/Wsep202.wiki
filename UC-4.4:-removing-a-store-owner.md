@@ -33,7 +33,7 @@ The user/removedOwner that the User/owner chose, is no longer one of the storeâ€
 
 2\. If the chosen user wasnâ€™t appointed as store owner by the User: 
 
-1. The system indicates that an error occurred.
+1. The system indicates that and error occurred.
 
 3\. Else:
 
