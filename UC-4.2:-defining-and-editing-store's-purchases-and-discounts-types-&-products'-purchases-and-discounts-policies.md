@@ -1,6 +1,6 @@
 # Use cases: seller store owner.
 
-## UC 4.2: managing store’s policies - defined, edit and remove purchase & discount policies.
+## UC 4.2: managing store’s policies - defined and edit purchase & discount policies.
 
 ### Description:
 
