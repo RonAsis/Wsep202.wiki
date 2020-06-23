@@ -30,4 +30,4 @@
 [UC 2.3: Guest Login acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-2.3-Acceptance-Tests-Guest-login)
 
 ### System sequence diagram:
-![](https://plantuml-server.kkeisuke.app/svg/XP5H3e8m38RVUue-wWCN8D6WyGGQ3p2XmIPZaAqpuVOM612CnfSj_TV_s_gl26AynCO2c2YjYys3F7IgSScTSOBty27S-Y3KW1fAuPSHcbg69JkcqnoZbld1jZMxtIdAavm2Z73hBYI6RTYl_fauxGE4okXP-XbMaumILSdy7xaXmBRCbdTYZc43Xef-COoLSIhaW9vgLb5zWBX2XmpIwEVOaxykRMD4P0FX5uEBrWAvQdDvogHGNR_d3G00.svg)
+![](https://plantuml-server.kkeisuke.app/png/TP0n2iCm34LtdK9ZE-G26KeeEK5B3w36QX0uDjXo8RUluv0cfdInqKVlwqjTL0gQ9Wj0IRrBqvC3qA3o9cLyn5p1yc9pmViSbQSMhH_5dL9MUrOI6y-m8siJh5-XU4X1TDxeaRL8R7gcWjTMkrC50jGrDeT4SJCi7W26_xgGLLpceKGCF4fMCma7qsNT5gzfvd3xDfGR0Dl8o27uy0kyycWKPsGW5U-0dQc3h04EIhbkb_lo_Jy0.png)
