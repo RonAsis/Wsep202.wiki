@@ -41,6 +41,7 @@
 
 ### Use Case 6: System Administrator: 
 * [6.4- View store and buyer's purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4:-System-administrator)
+* [6.5: view system behavior information](https://github.com/RonAsis/Wsep202/wiki/UC-6.5:-View-system-behavior-information)
 
 ### Use Case 7: Money Collection System
 * [7- Charge money](https://github.com/RonAsis/Wsep202/wiki/UC-7:-Charge-System)
