@@ -9,7 +9,8 @@ A store owner can appoint a registered user (that is not yet a store owner or a 
 User.
 
 ### Pre-conditions:
-The User is a seller store owner in the system.
+1. The User is a seller store owner in the system.
+2. The new manager needs to be registered in system.
 
 ### Parameters: 
 
