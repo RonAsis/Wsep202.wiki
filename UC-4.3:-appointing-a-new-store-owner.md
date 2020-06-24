@@ -12,7 +12,8 @@ User.
 
 ### Pre-conditions:
 
-The User is a seller store owner in the system.
+1. The User is a seller store owner in the system.
+2. The new owner needs to be a registered user in the system.
 
 ### Parameters: 
 
