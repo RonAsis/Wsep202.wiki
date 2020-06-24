@@ -50,3 +50,4 @@ Documents for the system according by the [requirements](https://github.com/RonA
 * [Use case 4.4 - remove appointed owner](https://github.com/RonAsis/Wsep202/wiki/UC-4.4:-removing-a-store-owner)
 
 ## Version 4
+* [UC 6.5: view system behavior information](https://github.com/RonAsis/Wsep202/wiki/UC-6.5:-View-system-behavior-information)
