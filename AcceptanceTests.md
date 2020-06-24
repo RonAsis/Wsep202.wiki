@@ -213,6 +213,11 @@ OUTCOME: show receipts information.
 1. Navigate to "purchase-history" page.
 OUTCOME: show receipts information.
 
+###  UC 6.5 - View system behavior information
+1. Navigate to "Visitor-Daily" page.
+2. Choose the start date and end date.
+OUTCOME: show a table of 10 users (press next for next 10)  
+
 **<h2 id="UC7">Use Case 7: Money Collection System</h2>**
 ###  UC 7 - Charge money(positive case):
 1. Navigate to "Shopping-cart" page.
