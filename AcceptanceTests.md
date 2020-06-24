@@ -235,3 +235,8 @@ OUTCOME: show error message.
 
 **<h2 id="UC8">Use Case 8: Supplying products</h2>**
 ###  UC 8 - Supplying products(positive case):
+1. Navigate to "Shopping-cart" page.
+2. Press "Purchase Shopping Cart" button.
+3. Insert valid authentication details (billing address, payment details).
+4. Press "Purchase" button.
+OUTCOME: show a confirmation message.
