@@ -20,7 +20,7 @@ Documents for the system according by the [requirements](https://github.com/RonA
 
 * [Use Case 1 - System](https://github.com/RonAsis/Wsep202/wiki/UC-1.1:-System)
 
-* [Use Case 2 - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC-version-0)
+* [Use Case 2 - Buyer-Guest](https://github.com/RonAsis/Wsep202/wiki/UC-2:-Guest-Buyer-ALL-UC)
 
 * [Use Case 3 - Buyer Registered](https://github.com/RonAsis/Wsep202/wiki/UC-3:-Buyer-Registered)
 
