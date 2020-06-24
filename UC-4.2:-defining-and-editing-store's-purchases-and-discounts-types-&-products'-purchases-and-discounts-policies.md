@@ -28,3 +28,7 @@ The User must be an owner of a store.
 [System](https://github.com/RonAsis/Wsep202/wiki/System-Purchase-Policy)\
 [Composed](https://github.com/RonAsis/Wsep202/wiki/Composed-Purchase-Policy)
 
+
+
+###  Acceptance Tests:
+![image](https://user-images.githubusercontent.com/37842196/85533512-41a52100-b619-11ea-970e-45c5bd338c2e.png)
