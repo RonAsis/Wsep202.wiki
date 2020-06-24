@@ -129,7 +129,23 @@ OUTCOME: show success message.
 4. Press "X" button.
 OUTCOME: the product is deleted. 
 
-###  UC 4.2 - Managing store’s policies(positive case):
+###  UC 4.2 - Managing store’s purchase policy(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Edit purchase" button.
+5. Press "Add\Edit" button.
+6. Choose the policy you want to add or edit.
+OUTCOME: a Page with the needed policy opens.
+
+###  UC 4.2 - Managing store’s discount policy(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Edit discount" button.
+5. Press "Add\Edit" button.
+6. Choose the policy you want to add or edit.
+OUTCOME: a Page with the needed policy opens.
 
 ###  UC 4.3 - Appointing a new store owner(positive case):
 1. Navigate to "Owned-stores" page.
