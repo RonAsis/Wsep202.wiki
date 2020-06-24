@@ -1,6 +1,6 @@
 # Use cases: System administrator
 
-## UC 6.5: Can view system behavior information.
+## UC 6.5: View system behavior information.
 
 ### Description: 
 1. The administrator can view the number of daily visitors to the system, across populations: guests, non-admin users or store owners, non-store owner managers, store owners and administrators. 
