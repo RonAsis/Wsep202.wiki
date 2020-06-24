@@ -35,5 +35,6 @@
 ![OwnedStoresAndManagedStores](https://user-images.githubusercontent.com/37842801/83366035-1da54580-a3b5-11ea-9f80-b19ed7b04e34.jpg)
 
 ### Edit Stores page:
-![EditStores](https://user-images.githubusercontent.com/37290904/85524733-19192900-b611-11ea-92aa-d82effbd92d6.jpg)
+![EditStores (1)](https://user-images.githubusercontent.com/37290904/85524853-36e68e00-b611-11ea-86d9-29c0f079862e.jpg)
+
 
