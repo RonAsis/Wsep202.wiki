@@ -140,6 +140,15 @@ OUTCOME: the product is deleted.
 6. Press "Add owner" button.
 OUTCOME: show success message and the name of the new owner in the "Username" list.
 
+### UC 4.4 - remove appointed owner(positive case):
+1. Navigate to "Owned-stores" page.
+2. Choose a store.
+3. Press "Edit Store" button.
+4. Press "Owners" button.
+5. Choose one of the owners that was appointed by you.
+6. Press "Remove owner" button.
+OUTCOME: show success message and the name of the new owner in the "Username" list.
+
 ###  UC 4.5 - Appointing a new store manager(positive case):
 1. Navigate to "Owned-stores" page.
 2. Choose a store.
@@ -147,7 +156,7 @@ OUTCOME: show success message and the name of the new owner in the "Username" li
 4. Press "Managers" button.
 5. Choose a manager from the scrolled list of user names.
 6. Press "Add manager" button.
-OUTCOME: show success message and the name of the new owner in the "Username" list.
+OUTCOME: show success message and the chosen owner is removed and his appointed owners and managers. 
 
 ###  UC 4.6 - Setting and editing the permissions for an appointed manager(positive case):
 1. Navigate to "Owned-stores" page.
