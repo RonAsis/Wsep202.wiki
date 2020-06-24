@@ -1,8 +1,8 @@
 # GUI Requirements
- 1. The written notifications to the user should be clear and well defined, meaning that it should be unambiguous and written in simple words.
+ 1. The written notifications to the user should be clear and well defined, meaning that it should be clearly expressed, explained, described, unambiguous and written in simple words.
  2. The written notifications to the user should catch the attention of the user, can be done by making the notification flicker.
  3. The written notifications should not hide other information that is present in the screen. 
- 4. The written error/success messages to the user should be clear and well defined, meaning that it should be unambiguous and written in simple words.
+ 4. The written error/success messages to the user should be clear and well defined, meaning that it should be clearly expressed, explained, described, unambiguous and written in simple words.
  5. If there are hyper-links in the web then they should be colored blue, marked with an underline and viewed to the user as a button that can be pressed.
  6. When a table is presented, there should be equal length and height to each row and column and they should be arraigned one under another or one at the side of the other in hierarchically order.  
  7. Before some high-value action that performed in the system, the user will get a validation message.
@@ -20,7 +20,7 @@
  19. The buttons should be placed near each other.
  20. The most common buttons should be placed first at the buttons' list.
  21. The default option at each filter ruler will be the option that is placed in the center of the ruler.
- 22. There should be a clear button to make it easier to the user to enter new details to the same form again.
+ 22. There should be a 'clear' button to make it easier to the user to enter new details to the same form again.
  23. Each page will contains a proper title that describes the current page.
  24. If there is a long list of item the system will allow a search option with key words in order to help the user.
  25. There should be five different colors at most, at every screen.
@@ -39,10 +39,11 @@ correspond to boolean values).
  37. Use feedback- response from the control to the user before, during, or after an interaction.
  38. Make sure it's easy for user to find controls that are meant to be interacted with (visibility).
  39. Make sure that evey object on the screen has a physical property that indicates or influences how it is to be used (affordance).
- 40. Use text that is not too small for elderly / visually impaired users.
- 41. Use alternative text or add images visually impaired users.
- 42. Add site map or other means to navigate the site.
- 43. Links should have an explanation of where they go.
- 44. Visted links shopuld appear in a different color.
- 45. Add navigation controls (Back, Forward, Home).
- 46. Text should be scannable (can be read quickly).
+ 40. Use text that is not too small for elderly / visually impaired users, the size should be. Font size 16 is recommended for large print documents. If this is not practical, font size 14 is the best compromise. Avoid stylised typefaces, which may look attractive but they can be illegible to the visually impaired. Use bold or semi-bold style, not light fonts.
+ 41. add the option to change the size of the text for elderly / visually impaired users.
+ 42. Use alternative text or add images visually impaired users.
+ 43. Add site map or other means to navigate the site.
+ 44. Links should have an explanation of where they go.
+ 45. Visted links shopuld appear in a different color.
+ 46. Add navigation controls (Back, Forward, Home).
+ 47. Text should be scannable (can be read quickly).
