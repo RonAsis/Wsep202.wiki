@@ -9,6 +9,8 @@ last name, user name, date of birth, password etc.) inserted into the
 [trading system](Glossary#trading-system-management) by the [system
 user](Glossary#user-type) when he register.
 
+**<h4> Appointing agreement: </h4>** when an [owner](https://github.com/RonAsis/Wsep202/wiki/Glossary/_edit#-seller-store-owner-) wants to add a new owner to his store a new appointing agreement is created. The appointing agreement is deleted when all of the previous owners approve him or when one doesn't approve him.
+
 **<h4> Billing address: </h4>** represent the details of a billing in the [system](Glossary#trading-system-management). Includes: address, city, zipCode etc.
 
 **<h4 id="buyer"> Buyer: </h4>** type of [system user](Glossary#user-type) who can
