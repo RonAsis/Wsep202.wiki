@@ -5,7 +5,7 @@ This Class Diagram is White Diagram: Describe only classes and dependencies.
 
 # Classes
 
-![image](https://user-images.githubusercontent.com/37269047/82410724-15760d80-9a79-11ea-9b8b-309015a09a74.png)
+![image](https://user-images.githubusercontent.com/37269047/85525123-72815800-b611-11ea-8a90-be4d4ef4eded.png)
 
 # notification
 
@@ -13,11 +13,11 @@ This Class Diagram is White Diagram: Describe only classes and dependencies.
 
 # discounts policy
 
-![image](https://user-images.githubusercontent.com/37269047/82411590-bc0ede00-9a7a-11ea-9b18-7346289e50ad.png)
+![image](https://user-images.githubusercontent.com/37269047/85525252-9349ad80-b611-11ea-974f-9e9205a13669.png)
 
 # purchase policy
 
-![image](https://user-images.githubusercontent.com/37269047/82411770-114aef80-9a7b-11ea-8b22-88a877862f4d.png)
+![image](https://user-images.githubusercontent.com/37269047/85525203-85942800-b611-11ea-9690-28815f6c5a2e.png)
 
 
 ### Notes
