@@ -6,4 +6,4 @@
 
 ### [UC 6.4.2:  view user purchase history](https://github.com/RonAsis/Wsep202/wiki/UC-6.4.2:-viewing-user-purchase-history) 
 
-### [UC 6.5: Can view system behavior information](https://github.com/RonAsis/Wsep202/wiki/UC-6.5:-Can-view-system-behavior-information)
+### [UC 6.5: view system behavior information](https://github.com/RonAsis/Wsep202/wiki/UC-6.5:-View-system-behavior-information)
