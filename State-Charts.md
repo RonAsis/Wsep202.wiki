@@ -35,5 +35,5 @@
 ![OwnedStoresAndManagedStores](https://user-images.githubusercontent.com/37842801/83366035-1da54580-a3b5-11ea-9f80-b19ed7b04e34.jpg)
 
 ### Edit Stores page:
-[EditStores.pdf](https://github.com/RonAsis/Wsep202/files/4708727/EditStores.pdf)
-![EditStores](https://user-images.githubusercontent.com/37842801/83366049-37468d00-a3b5-11ea-92e6-2ce211cb027c.jpg)
+![EditStores](https://user-images.githubusercontent.com/37290904/85524733-19192900-b611-11ea-92aa-d82effbd92d6.jpg)
+
