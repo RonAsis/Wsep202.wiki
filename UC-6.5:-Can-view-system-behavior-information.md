@@ -15,23 +15,22 @@ User.
 info about the system dispalyed.
 
 ### Parameters:
-administratorUsername.
+administratorUsername, dates.
 
 ### Actions:
 
-1. The User selects “view store purchase history”:
+1. The User chooses to watch the number of visitor in the system.
 
-2. The system check if store exists:
+2. The User choose wich visitor he wants to see (guests, registered, owners, etc) and required dates.
 
-3. If store exists:
+3. if the input is valid:
 
-   1. The system gets all of the receipts that are connected to this storeId.
-
-   2. The system returns all of store purchase history(=receipts) that performed in store (that is connected to storeId).
+    1. The system desplays the info.
 
 4. Else:
 
-   1. The system returns an error message accordingly.
+    1. an error message is sent.
+
 
 
 ### Acceptance Tests:
