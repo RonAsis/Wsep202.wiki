@@ -37,4 +37,4 @@ administratorUsername, dates.
 [UC 6.5: Can view system behavior information, acceptance tests](https://github.com/RonAsis/Wsep202/wiki/UC-6.5:-Can-view-system-behavior-information,-acceptance-tests)
 
 ### System sequence diagram:
-![plantuml (3)](https://user-images.githubusercontent.com/37290904/80273317-dc48b880-86d9-11ea-931c-0f61532c3125.png)
+![plantuml (3)](https://plantuml-server.kkeisuke.app/png/PO_D2i8m3CVlUOeS5RONy20JzWQYzsxD8D2rqgILlRsPKnIz1FB_o8zqeYvhcGE0AvfYcGVAu4RbwfJm8hR1Eh4zudaHfVc0bUdUEmxBbOKrPTaLI_IafadZhIXDVLbx-5pR-c1AKEHuAuhL1VQm6TWQOsKTp9pIQKX5tmG42a98EQVy7vyCR1tFerDE4IXw04-_u2_b-LXdENlz0G00.png)
