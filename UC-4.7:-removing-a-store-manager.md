@@ -10,7 +10,7 @@ User.
 
 ### Pre-conditions:
 1. The User is a seller store owner in the system.
-2. Thee user that needs to be removed is a manager in the store.
+2. The user that needs to be removed is a manager in the store.
 
 ### Parameters:
 
