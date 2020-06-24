@@ -19,9 +19,9 @@ administratorUsername, dates.
 
 ### Actions:
 
-1. The User chooses to watch the number of visitor in the system.
+1. The User chooses to watch the daily visitors in the system.
 
-2. The User choose wich visitor he wants to see (guests, registered, owners, etc) and required dates.
+2. The User chooses the required dates.
 
 3. if the input is valid:
 
