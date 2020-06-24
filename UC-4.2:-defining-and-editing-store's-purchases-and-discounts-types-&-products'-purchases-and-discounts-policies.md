@@ -14,7 +14,7 @@ User, Store, Products, Other users
 
 ### Pre-conditions:
 
-The User must be an owner of a store.
+The User must be an owner of a store or manager with right permission.
 
 ### Discount:
 [Visible](https://github.com/RonAsis/Wsep202/wiki/Visible-Discount) \
