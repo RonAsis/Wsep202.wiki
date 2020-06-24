@@ -9,7 +9,8 @@ A store owner can remove the managers that he appointed.
 User.
 
 ### Pre-conditions:
-The User is a seller store owner in the system.
+1. The User is a seller store owner in the system.
+2. Thee user that needs to be removed is a manager in the store.
 
 ### Parameters:
 
